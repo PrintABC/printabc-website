@@ -302,7 +302,7 @@
                             </svg>
                         </span>
                         <div class="contact-list__body">
-                            <span class="contact-list__label">@L["address_label"]</span><span>@L["address_value"]</span><a class="link-more" href="https://waze.com/ul?q=Shtampfer%205%20Netanya">
+                            <span class="contact-list__label">@L["address_label"]</span><span>@L["address_value"]</span><a class="link-more" href="https://waze.com/ul?q=PrintABC Yehoshu'a Shtampfer St 5, Netanya, Israel">
                             @L["waze_nav"]
                             <span class="arrow" aria-hidden="true">←</span>
                         </a>
@@ -356,13 +356,44 @@
                 </li>
             </ul>
         </div>
+        @{
+            const string MapQuery = "PrintABC Yehoshu'a Shtampfer St 5, Netanya, Israel";
+            var mapHl = System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "he" ? "iw" : "ru";
+            var mapEmbedUrl = $"https://maps.google.com/maps?q={Uri.EscapeDataString(MapQuery)}&hl={mapHl}&z=17&output=embed";
+            var mapLinkUrl = $"https://www.google.com/maps/search/?api=1&query={Uri.EscapeDataString(MapQuery)}";
+        }
         <div class="map">
             <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
                 <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" />
                 <circle cx="12" cy="9.5" r="2.5" />
             </svg><span>@L["map_caption"]</span>
+            <iframe src="@mapEmbedUrl" title="@L["map_caption"]" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <a class="btn btn--secondary map__open" href="@mapLinkUrl" target="_blank" rel="noopener">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" />
+                    <circle cx="12" cy="9.5" r="2.5" />
+                </svg>@L["map_open"]
+            </a>
         </div>
     </div>
 </div>
+</section>
+
+<section class="section" id="cancel" aria-labelledby="cancel-h">
+    <div class="container">
+        <div class="cancel-card">
+            <h2 id="cancel-h">@L["cancel_header"]</h2>
+            <p>@L["cancel_intro"]</p>
+            <ul class="cancel-list">
+                <li><span class="contact-list__label">@L["whatsapp_label"]</span> <a class="ltr" href="https://wa.me/@(PHONE_NUMBER)">050-849-4172</a></li>
+                <li><span class="contact-list__label">@L["phone_label"]</span> <a class="ltr" href="tel:+@(LANDLINE)">09-887-4680</a></li>
+                <li><span class="contact-list__label">@L["email_label"]</span> <a href="mailto:print@printabc.co.il">print@printabc.co.il</a></li>
+                <li><span class="contact-list__label">@L["cancel_mail"]</span> <span>@L["cancel_mail_value"]</span></li>
+            </ul>
+            <p>@L["cancel_id"] @L["cancel_more"] <a href="/terms#tos-10">@L["cancel_terms_link"]</a>.</p>
+        </div>
+    </div>
 </section>
