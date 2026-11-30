@@ -1341,3 +1341,49 @@
     .legal ol {
         list-style: decimal;
     }
+
+
+.order-note {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 12px;
+    color: var(--c-muted);
+    font-size: var(--fs-hint);
+    line-height: 1.5;
+}
+
+    .order-note a {
+        color: var(--c-accent);
+        text-decoration: underline;
+    }
+
+/* Как отменить заказ (главная) */
+.cancel-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: clamp(24px, 4vw, 48px);
+    border: 2px solid var(--c-accent);
+    border-radius: 24px;
+}
+
+    .cancel-card h2 {
+        font-size: clamp(1.5rem, 3vw, 2rem);
+    }
+
+    .cancel-card a {
+        color: var(--c-accent);
+        text-decoration: underline;
+    }
+
+.cancel-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 28px;
+}
+
+    .cancel-list .contact-list__label {
+        font-weight: 600;
+    }
