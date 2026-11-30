@@ -153,4 +153,7 @@
   <data name="terms" xml:space="preserve">
     <value>Условия использования</value>
   </data>
+  <data name="privacy" xml:space="preserve">
+    <value>Политика конфиденциальности</value>
+  </data>
 </root>
