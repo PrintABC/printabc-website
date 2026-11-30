@@ -132,6 +132,9 @@
   <data name="business_cards" xml:space="preserve">
     <value>Визитки</value>
   </data>
+  <data name="business_id" xml:space="preserve">
+    <value>דפוס איי בי סי, עוסק מורשה 323419580</value>
+  </data>
   <data name="catalogs" xml:space="preserve">
     <value>Каталоги</value>
   </data>
@@ -185,8 +188,5 @@
   </data>
   <data name="tos" xml:space="preserve">
     <value>Условия использования</value>
-  </data>
-  <data name="business_id" xml:space="preserve">
-    <value>&lt;bdi lang='he' dir='rtl'&gt;דפוס איי בי סי, עוסק מורשה 323419580&lt;/bdi&gt;</value>
   </data>
 </root>

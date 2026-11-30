@@ -1342,7 +1342,7 @@
         list-style: decimal;
     }
 
-/* Обязательная информация у кнопки заказа (_OrderNote) */
+
 .order-note {
     display: flex;
     flex-direction: column;
