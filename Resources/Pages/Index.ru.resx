@@ -402,4 +402,25 @@
   <data name="map_open" xml:space="preserve">
     <value>Открыть в Google Maps</value>
   </data>
+  <data name="cancel_header" xml:space="preserve">
+    <value>Как отменить заказ</value>
+  </data>
+  <data name="cancel_intro" xml:space="preserve">
+    <value>До утверждения макета заказ можно отменить бесплатно:</value>
+  </data>
+  <data name="cancel_mail" xml:space="preserve">
+    <value>Письмом</value>
+  </data>
+  <data name="cancel_mail_value" xml:space="preserve">
+    <value>ул. Штампфер 5, Нетания</value>
+  </data>
+  <data name="cancel_id" xml:space="preserve">
+    <value>Укажите имя и номер &lt;bdi lang='he'&gt;ת״ז&lt;/bdi&gt;.</value>
+  </data>
+  <data name="cancel_more" xml:space="preserve">
+    <value>Подробнее:</value>
+  </data>
+  <data name="cancel_terms_link" xml:space="preserve">
+    <value>Условия использования, п. 10</value>
+  </data>
 </root>

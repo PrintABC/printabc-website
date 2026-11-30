@@ -186,4 +186,7 @@
   <data name="tos" xml:space="preserve">
     <value>Условия использования</value>
   </data>
+  <data name="business_id" xml:space="preserve">
+    <value>&lt;bdi lang='he' dir='rtl'&gt;דפוס איי בי סי, עוסק מורשה 323419580&lt;/bdi&gt;</value>
+  </data>
 </root>
