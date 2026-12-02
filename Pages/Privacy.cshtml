@@ -1,0 +1,110 @@
+﻿@page
+@using System.Globalization
+@{
+    ViewData["Title"] = L["meta_title"];
+    ViewData["MetaDescription"] = L["meta_description"];
+
+    var isRu = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "ru";
+}
+
+<div class="container page-head">
+    <h1>@L["h1"]</h1>
+    <p>@L["updated"] <bdi dir="ltr">30.11.2026</bdi></p>
+    @if (isRu)
+    {
+        <p>@L["lang_note"]</p>
+    }
+</div>
+
+<div class="container legal">
+    <p>@L["intro"]</p>
+
+    <section aria-labelledby="pp-1">
+        <h2 id="pp-1">@L["s1_title"]</h2>
+        <p>@L["s1_text"]</p>
+    </section>
+
+    <section aria-labelledby="pp-2">
+        <h2 id="pp-2">@L["s2_title"]</h2>
+        <p>@L["s2_text"]</p>
+        <ul>
+            <li>@L["s2_cookie"]</li>
+            <li>@L["s2_storage"]</li>
+            <li>@L["s2_logs"]</li>
+            <li>@L["s2_none"]</li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="pp-3">
+        <h2 id="pp-3">@L["s3_title"]</h2>
+        <p>@L["s3_text"]</p>
+        <ul>
+            <li>@L["s3_item1"]</li>
+            <li>@L["s3_item2"]</li>
+            <li>@L["s3_item3"]</li>
+        </ul>
+        <p>@L["s3_voluntary"]</p>
+    </section>
+
+    <section aria-labelledby="pp-4">
+        <h2 id="pp-4">@L["s4_title"]</h2>
+        <ul>
+            <li>@L["s4_item1"]</li>
+            <li>@L["s4_item2"]</li>
+            <li>@L["s4_item3"]</li>
+            <li>@L["s4_item4"]</li>
+        </ul>
+        <p>@L["s4_text"]</p>
+    </section>
+
+    <section aria-labelledby="pp-5">
+        <h2 id="pp-5">@L["s5_title"]</h2>
+        <p>@L["s5_text"]</p>
+    </section>
+
+    <section aria-labelledby="pp-6">
+        <h2 id="pp-6">@L["s6_title"]</h2>
+        <p>@L["s6_text"]</p>
+        <ul>
+            <li>@L["s6_item1"]</li>
+            <li>@L["s6_item2"]</li>
+            <li>@L["s6_item3"]</li>
+            <li>@L["s6_item4"]</li>
+            <li>@L["s6_item5"]</li>
+            <li>@L["s6_item6"]</li>
+        </ul>
+        <p>@L["s6_abroad"]</p>
+    </section>
+
+    <section aria-labelledby="pp-7">
+        <h2 id="pp-7">@L["s7_title"]</h2>
+        <p>@L["s7_text"]</p>
+    </section>
+
+    <section aria-labelledby="pp-8">
+        <h2 id="pp-8">@L["s8_title"]</h2>
+        <p>@L["s8_text"]</p>
+    </section>
+
+    <section aria-labelledby="pp-9">
+        <h2 id="pp-9">@L["s9_title"]</h2>
+        <p>@L["s9_text"]</p>
+    </section>
+
+    <section aria-labelledby="pp-10">
+        <h2 id="pp-10">@L["s10_title"]</h2>
+        <p>@L["s10_text"]</p>
+    </section>
+
+    <section aria-labelledby="pp-11">
+        <h2 id="pp-11">@L["s11_title"]</h2>
+        <address>
+            <ul>
+                <li>@L["contact_name"]</li>
+                <li>@L["contact_address"]</li>
+                <li>WhatsApp: <a href="https://wa.me/@(PHONE_NUMBER)"><span class="ltr">050-849-4172</span></a></li>
+                <li>@L["contact_email"] <a href="mailto:print@printabc.co.il">print@printabc.co.il</a></li>
+            </ul>
+        </address>
+    </section>
+</div>
