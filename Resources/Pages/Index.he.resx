@@ -399,4 +399,28 @@
   <data name="meta_description" xml:space="preserve">
     <value>בוחרים חומר, צורה, גודל וכמות — ורואים מחיר כולל מע״מ מיד. הזמנה באתר 24/7.</value>
   </data>
+  <data name="map_open" xml:space="preserve">
+    <value>פתיחה ב-Google Maps</value>
+  </data>
+  <data name="cancel_header" xml:space="preserve">
+    <value>ביטול הזמנה</value>
+  </data>
+  <data name="cancel_intro" xml:space="preserve">
+    <value>עד אישור ההגהה ניתן לבטל את ההזמנה ללא חיוב:</value>
+  </data>
+  <data name="cancel_mail" xml:space="preserve">
+    <value>בדואר</value>
+  </data>
+  <data name="cancel_mail_value" xml:space="preserve">
+    <value>רח׳ שטמפפר 5, נתניה</value>
+  </data>
+  <data name="cancel_id" xml:space="preserve">
+    <value>יש לציין שם ומספר תעודת זהות.</value>
+  </data>
+  <data name="cancel_more" xml:space="preserve">
+    <value>פרטים:</value>
+  </data>
+  <data name="cancel_terms_link" xml:space="preserve">
+    <value>תנאי שימוש, סעיף 10</value>
+  </data>
 </root>
