@@ -15,6 +15,13 @@ html {
     scroll-padding-bottom: 16px;
 }
 
+/* Телефон: фокус не должен уходить под нижнюю панель (высота --bar-h). */
+@media (max-width: 767.98px) {
+    html {
+        scroll-padding-bottom: calc(var(--bar-h) + 16px);
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;

@@ -1,4 +1,4 @@
-﻿@page "/Banners"
+@page "/Banners"
 @using System.Globalization
 @model PrintABC.Pages.BannersModel
 @{
@@ -7,7 +7,14 @@
 
     var currentCulture = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
     var isRtl = CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft;
-    var dir = isRtl ? "rtl" : "ltr";
+
+    // Б1: нижняя панель телефона «Итого … | Заказать →» вместо «Рассчитать цену наклеек».
+    ViewData["BottomBar"] = new PrintABC.Utils.BottomBarModel(L["bar_order"].Value, isRtl ? "←" : "→");
+
+    // М4: значения по умолчанию (100 × 70 см, с люверсами, 1 шт. = 165 ₪) видны и до загрузки JS.
+    var defSummary = L["summary_line"].Value.Replace("{w}", "100").Replace("{h}", "70")
+        .Replace("{finish}", L["sum_fin_e"].Value).Replace("{qty}", "1");
+    var defArea = L["area_val"].Value.Replace("{a}", 0.70.ToString("0.00", CultureInfo.CurrentUICulture)) + " · " + L["area_min"].Value;
 }
 
 <div class="container page-head">
@@ -46,7 +53,7 @@
                 <label class="field__label" for="bn-q">@L["qty_title"]</label>
                 <input class="field__input field__input--num" id="bn-q" name="qty" type="number" inputmode="numeric" min="1" max="10" step="1" value="1" autocomplete="off" aria-describedby="bn-qty-err">
                 <p class="field__error" id="bn-qty-err" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5v5.5M12 16.5v.01"></path></svg><span data-err></span></p>
-                <a class="calc__ask" id="bn-more" href="@(WHATSAPP_URL + L["wa_more"].Value)" target="_blank" rel="noopener noreferrer">@L["qty_more"]</a>
+                <a class="calc__ask" id="bn-more" href="@(WHATSAPP_URL + Uri.EscapeDataString(L["wa_more"].Value))" target="_blank" rel="noopener noreferrer">@L["qty_more"]</a>
             </div>
         </div>
         <section class="info-card bn-incl" aria-labelledby="incl-h">
@@ -62,16 +69,16 @@
     <section class="product-layout__side product-layout__side--narrow panel panel--raised summary-panel is-sticky" aria-labelledby="sum-h">
         <h2 id="sum-h">@L["your_order"]</h2>
         <div class="price-box">
-            <p class="cat-summary"><strong id="bn-sum-text"></strong></p>
-            <div class="price-box__row"><span>@L["area_label"]</span><span id="bn-area"></span></div>
-            <div class="price-box__row"><span>@L["unit_label"]</span><span id="bn-unit">165 ₪</span></div>
-            <div class="price-box__row price-box__row--total"><span>@L["total"]</span><output class="price-box__total" id="bn-total" aria-live="polite">165 ₪</output></div>
+            <p class="cat-summary" data-summary id="bn-sum-text">@defSummary</p>
+            <div class="price-box__row"><span>@L["area_label"]</span><span id="bn-area" data-area>@defArea</span></div>
+            <div class="price-box__row"><span>@L["unit_label"]</span><span id="bn-unit" data-unit>@Money(165)</span></div>
+            <div class="price-box__row price-box__row--total"><span>@L["total"]</span><output class="price-box__total" id="bn-total" aria-live="polite">@Money(165)</output></div>
             <p class="field__hint">@L["inc_vat"]</p>
             <div class="price-box__row"><span>@L["price_ready"]</span><span>@L["prep_time"]</span></div>
         </div>
-        <a class="btn btn--whatsapp btn--lg" id="bn-next" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg><span>@L["next_load_file"]</span></a>
+        <a class="btn btn--whatsapp btn--lg" id="bn-next" href="@WHATSAPP_URL" target="_blank" rel="noopener noreferrer"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg><span>@L["next_load_file"]</span></a>
         <partial name="_OrderNote" />
-        <a class="calc__ask" href="https://wa.me/@(PHONE_NUMBER)"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg>@L["question_write_us"]</a>
+        <a class="calc__ask" href="@WHATSAPP_URL" target="_blank" rel="noopener noreferrer"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg>@L["question_write_us"]</a>
     </section>
 </div>
 
@@ -110,14 +117,14 @@
 
 @section Scripts {
     <script>
-        const messageTemplate = @Json.Serialize(L["whatsapp_template"]);
-        const finishTexts = {
-            e: @Json.Serialize(L["wa_fin_e"]),
-            n: @Json.Serialize(L["wa_fin_n"]),
-        };
-        const priceLines = {
-            one: @Json.Serialize(L["wa_price_one"]),
-            many: @Json.Serialize(L["wa_price_many"]),
+        // В2: текст WhatsApp — отдельные строки resx (ТЗ §5.1, §8), склейка через "\n",
+        // кодирование одним encodeURIComponent. Никаких %0a в resx.
+        const t = {
+            hello: @Json.Serialize(L["wa_hello"].Value), mat: @Json.Serialize(L["wa_mat"].Value),
+            size: @Json.Serialize(L["wa_size"].Value), finE: @Json.Serialize(L["wa_fin_eyelets"].Value),
+            finN: @Json.Serialize(L["wa_fin_none"].Value), qty: @Json.Serialize(L["wa_qty"].Value),
+            price: @Json.Serialize(L["wa_price"].Value), priceN: @Json.Serialize(L["wa_price_n"].Value),
+            file: @Json.Serialize(L["wa_file"].Value),
         };
         const bigTemplate = @Json.Serialize(L["wa_big"]);
         const summaryLine = @Json.Serialize(L["summary_line"]);
@@ -132,6 +139,13 @@
         };
 
         const whatsappUrl = @Json.Serialize(WHATSAPP_URL);
+        const isRtl = document.documentElement.dir === "rtl";
+        // В1: в иврите LRM вокруг цены, иначе ₪ встаёт слева («₪ 165»). Как Helpers.Money на сервере.
+        const money = p => isRtl ? "\u200E" + p + " ₪\u200E" : p + " ₪";
+        const fill = (s, o) => Object.entries(o).reduce((a, [k, v]) => a.replaceAll("{" + k + "}", v), s);
+        // Б1: нижняя панель телефона (её выводит _BottomBar при ViewData["BottomBar"]).
+        const barTotal = document.querySelector("[data-bar-total]");
+        const barOk = document.querySelector("[data-bar-ok]");
         const calc = document.getElementById("bn-calc");
         const rates = {
             print: Number(calc.dataset.printM2),
@@ -259,7 +273,7 @@
             const show = sizeErrorShown && sel.sizeError && sel.sizeError.code === "max";
             bigLink.hidden = !show;
             if (show)
-                bigLink.href = whatsappUrl + bigTemplate.value.replaceAll("{w}", sel.w).replaceAll("{h}", sel.h);
+                bigLink.href = whatsappUrl + encodeURIComponent(fill(bigTemplate.value, { w: sel.w, h: sel.h }));
         }
 
         function updateSummary(sel) {
@@ -270,28 +284,45 @@
                 .replace("{qty}", sel.qty);
         }
 
+        // Кнопка «Заказать в WhatsApp» и кнопка нижней панели всегда ведут на одну ссылку.
+        // При ошибке ввода обе неактивны: без href и с aria-disabled.
+        function setOrder(href) {
+            [whatsappButton, barOk].forEach(a => {
+                if (!a) return;
+                if (href) { a.href = href; a.removeAttribute("aria-disabled"); }
+                else { a.removeAttribute("href"); a.setAttribute("aria-disabled", "true"); }
+            });
+        }
+
         function updateWhatsappLink(sel, unit, total) {
-            if (unit === null) {
-                whatsappButton.removeAttribute("href");
-                whatsappButton.setAttribute("aria-disabled", "true");
-                return;
-            }
-            let template = messageTemplate.value;
-            const priceLine = (Number(sel.qty) > 1 ? priceLines.many : priceLines.one).value
-                .replaceAll("{unit}", unit)
-                .replaceAll("{total}", total);
-            const data = {
-                w: sel.w,
-                h: sel.h,
-                finish: finishTexts[sel.finish].value,
-                qty: Number(sel.qty),
-                price: priceLine,
-            };
-            for (const [key, value] of Object.entries(data)) {
-                template = template.replaceAll(`{${key}}`, value);
-            }
-            whatsappButton.href = whatsappUrl + template;
-            whatsappButton.removeAttribute("aria-disabled");
+            if (unit === null) return setOrder(null);
+            const v = { w: sel.w, h: sel.h, n: Number(sel.qty) };
+            const msg = [
+                t.hello,
+                t.mat,
+                fill(t.size, v),
+                sel.finish === "e" ? t.finE : t.finN,
+                fill(t.qty, v),
+                v.n > 1 ? fill(t.priceN, { unit: money(unit), total: money(total) }) : fill(t.price, { price: money(total) }),
+                t.file,
+            ].join("\n");
+            setOrder(whatsappUrl + encodeURIComponent(msg));
+        }
+
+        // В3: выбор переживает F5 и «Назад» (ТЗ §3). Храним только верный выбор "w|h|e|q",
+        // e = 1 с люверсами / 0 без. Мусор или ошибка в хранилище — значения по умолчанию.
+        const KEY = "printabc-banners", DEF = ["100", "70", "1", "1"];
+        function save(sel) {
+            try { sessionStorage.setItem(KEY, [sel.w, sel.h, sel.finish === "e" ? "1" : "0", sel.qty].join("|")); } catch (e) { }
+        }
+        function restore() {
+            let s = null;
+            try { s = sessionStorage.getItem(KEY); } catch (e) { }
+            let v = (s || "").split("|");
+            if (v.length !== 4 || !/^[01]$/.test(v[2]) || validateSize(v[0], v[1]) || validateQty(v[3])) v = DEF;
+            widthInput.value = v[0]; heightInput.value = v[1]; qtyInput.value = v[3];
+            finishRadios.forEach(r => r.checked = (r.value === "e") === (v[2] === "1"));
+            updateDisplayPrice(false, false);
         }
 
         function updateDisplayPrice(showSizeError, showQtyError) {
@@ -302,9 +333,10 @@
             updateSummary(sel);
 
             if (sel.sizeError || sel.qtyError) {
-                areaText.textContent = sel.sizeError ? "—" : getAreaText(sel);
+                areaText.textContent = "—"; // М5: при любой ошибке площадь «—»
                 unitPrice.textContent = "—";
                 totalPrice.textContent = "—";
+                if (barTotal) barTotal.textContent = "—";
                 updateWhatsappLink(sel, null, null);
                 return;
             }
@@ -312,11 +344,14 @@
             const unit = getUnitPrice(sel);
             const total = unit * Number(sel.qty);
             areaText.textContent = getAreaText(sel);
-            unitPrice.textContent = "" + unit + " ₪";
-            totalPrice.textContent = "" + total + " ₪";
+            unitPrice.textContent = money(unit);
+            totalPrice.textContent = money(total);
+            if (barTotal) barTotal.textContent = money(total);
             updateWhatsappLink(sel, unit, total);
+            save(sel);
         }
 
-        updateDisplayPrice(false, false);
+        window.addEventListener("pageshow", e => { if (e.persisted) restore(); });
+        restore();
     </script>
 }

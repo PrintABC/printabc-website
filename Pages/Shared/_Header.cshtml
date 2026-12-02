@@ -4,6 +4,10 @@
 @{
     var currentCulture = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
     var isRtl = CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft;
+    // Текущая страница без префикса /ru — для aria-current="page" в меню ☰.
+    var page = (Context.Request.Path.Value ?? "/").ToLowerInvariant();
+    if (page == "/ru" || page.StartsWith("/ru/")) page = page.Substring(3);
+    string? Cur(string href) => page == href ? "page" : null; // null — Razor не выводит атрибут
 }
 
 <header class="site-header">
@@ -51,9 +55,14 @@
         </div>
     </div>
     <nav class="mobile-menu" id="mobile-menu" aria-label="@L["main_navigation"]" hidden>
-        <a href="/stickers">@L["stickers"]</a>
-        <a href="/business-cards">@L["business_cards"]</a>
-        <a href="/catalogs">@L["catalogs"]</a>
+        <a href="/stickers" aria-current="@Cur("/stickers")">@L["stickers"]</a>
+        <a href="/business-cards" aria-current="@Cur("/business-cards")">@L["business_cards"]</a>
+        <a href="/catalogs" aria-current="@Cur("/catalogs")">@L["catalogs"]</a>
+        <a href="/pinkasim" aria-current="@Cur("/pinkasim")">@L["pinkasim"]</a>
+        <a href="/envelopes" aria-current="@Cur("/envelopes")">@L["envelopes"]</a>
+        <a href="/events" aria-current="@Cur("/events")">@L["events"]</a>
+        <a href="/rollup" aria-current="@Cur("/rollup")">@L["rollups"]</a>
+        <a href="/banners" aria-current="@Cur("/banners")">@L["banners"]</a>
         <a href="/#products">@L["all_products"]</a>
         <a href="/#how">@L["how_order"]</a>
         <a href="/#reviews">@L["reviews"]</a>

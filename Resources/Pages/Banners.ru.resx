@@ -270,31 +270,40 @@
   <data name="after_4" xml:space="preserve">
     <value>Забираете в типографии</value>
   </data>
-  <data name="whatsapp_template" xml:space="preserve">
-    <value>Здравствуйте! Хочу заказать баннер.%0a
-Материал: PVC, печать с одной стороны%0a
-Размер: {w} × {h} см%0a
-Обработка: {finish}%0a
-Количество: {qty} шт.%0a
-{price}%0a
-Файл для печати пришлю следом через %0a📎 → «Документ» (не «Галерея»).</value>
-  </data>
-  <data name="wa_fin_e" xml:space="preserve">
-    <value>люверсы по периметру</value>
-  </data>
-  <data name="wa_fin_n" xml:space="preserve">
-    <value>без обработки (обрезка)</value>
-  </data>
-  <data name="wa_price_one" xml:space="preserve">
-    <value>Цена: {total} ₪ с НДС</value>
-  </data>
-  <data name="wa_price_many" xml:space="preserve">
-    <value>Цена: {unit} ₪ за шт., итого {total} ₪ с НДС</value>
-  </data>
   <data name="wa_more" xml:space="preserve">
     <value>Здравствуйте! Нужно больше 10 баннеров PVC. Сколько будет стоить?</value>
   </data>
   <data name="wa_big" xml:space="preserve">
     <value>Здравствуйте! Нужен баннер PVC {w} × {h} см. Сколько будет стоить?</value>
+  </data>
+  <data name="wa_hello" xml:space="preserve">
+    <value>Здравствуйте! Хочу заказать баннер.</value>
+  </data>
+  <data name="wa_mat" xml:space="preserve">
+    <value>Материал: PVC, печать с одной стороны</value>
+  </data>
+  <data name="wa_size" xml:space="preserve">
+    <value>Размер: {w} × {h} см</value>
+  </data>
+  <data name="wa_fin_eyelets" xml:space="preserve">
+    <value>Обработка: люверсы по периметру</value>
+  </data>
+  <data name="wa_fin_none" xml:space="preserve">
+    <value>Обработка: без обработки (обрезка)</value>
+  </data>
+  <data name="wa_qty" xml:space="preserve">
+    <value>Количество: {n} шт.</value>
+  </data>
+  <data name="wa_price" xml:space="preserve">
+    <value>Цена: {price} с НДС</value>
+  </data>
+  <data name="wa_price_n" xml:space="preserve">
+    <value>Цена: {unit} за шт., итого {total} с НДС</value>
+  </data>
+  <data name="wa_file" xml:space="preserve">
+    <value>Файл для печати пришлю следом через 📎 → «Документ» (не «Галерея»).</value>
+  </data>
+  <data name="bar_order" xml:space="preserve">
+    <value>Заказать</value>
   </data>
 </root>

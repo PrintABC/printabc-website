@@ -124,7 +124,7 @@
     <value>הצהרת נגישות</value>
   </data>
   <data name="banners" xml:space="preserve">
-    <value>באנרים</value>
+    <value>שמשונית</value>
   </data>
   <data name="branding" xml:space="preserve">
     <value>מיתוג ודפוס לאירועים</value>
@@ -178,7 +178,7 @@
     <value>מוצרים</value>
   </data>
   <data name="rollups" xml:space="preserve">
-    <value>רול-אפים</value>
+    <value>רול אפ</value>
   </data>
   <data name="since" xml:space="preserve">
     <value>מאז 2001</value>

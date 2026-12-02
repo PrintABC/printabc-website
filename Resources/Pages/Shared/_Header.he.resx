@@ -183,4 +183,19 @@
   <data name="catalogs" xml:space="preserve">
     <value>קטלוגים</value>
   </data>
+  <data name="pinkasim" xml:space="preserve">
+    <value>פנקסים</value>
+  </data>
+  <data name="envelopes" xml:space="preserve">
+    <value>מעטפות</value>
+  </data>
+  <data name="events" xml:space="preserve">
+    <value>הדפסה לאירועים</value>
+  </data>
+  <data name="rollups" xml:space="preserve">
+    <value>רול אפ</value>
+  </data>
+  <data name="banners" xml:space="preserve">
+    <value>שמשונית</value>
+  </data>
 </root>
