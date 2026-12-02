@@ -1,0 +1,76 @@
+ru default | total="1346₪" unit="13.46₪" vatRow=false errors=[] next=on href=https://api.whatsapp.com/send/?phone=972 manual=false minNote=- scrollW=390
+ru WA:
+Здравствуйте! Хочу заказать каталог.
+Формат: A4, скоба
+Блок: 12 стр., 130 г
+Обложка: Мелованная матовая 250 г, печать 4+4, без ламинации
+Количество: 100 шт.
+Цена: 1346₪ с НДС
+Файл макета пришлю следом через 
+ 📎  → «Документ» (не «Галерея»).
+ru host: https://api.whatsapp.com/send/
+ru qty 100001 | total="—" unit="—" vatRow=false errors=[generic: Проверьте значения в форме.] next=off href=https://api.whatsapp.com/send/?phone=972 manual=false minNote=- scrollW=390
+ru qty 6 | total="118₪" unit="19.67₪" vatRow=false errors=[] next=on href=https://api.whatsapp.com/send/?phone=972 manual=false minNote=Минимальный заказ 118 ₪ с НДС scrollW=390
+ru manual 32p x1000 | total="118₪" unit="19.67₪" vatRow=false errors=[] next=on href=https://api.whatsapp.com/send/?phone=972 manual=true minNote=Минимальный заказ 118 ₪ с НДС scrollW=650
+ru manual -> 7 pages | total="—" unit="—" vatRow=false errors=[pages_step: Такое число страниц не подходит по шагу. Выберите значение стрелками.] next=off href=https://api.whatsapp.com/send/?phone=972 manual=false minNote=Минимальный заказ 118 ₪ с НДС scrollW=390
+ru back to 12/100 | total="1346₪" unit="13.46₪" vatRow=false errors=[] next=on href=https://api.whatsapp.com/send/?phone=972 manual=false minNote=- scrollW=390
+ru orderNote="Самовывоз бесплатно: ул. Штампфер 5, Нетания. Срок: до 3 рабочих дней после утверждения макета, если на странице не указано иначе. Оплата при получении: наличные, карта, Bit, PayBox, перевод. Цена действительна 7 дней со дня расчёта. После утверждения макета заказ отменить нельзя, кроме случаев, предусмотренных законом. Подробнее: Условия использования.
+
+Нажимая кнопку, вы переходите в WhatsApp. Ваши данные нужны только для выполнения заказа: Политика конфиденциальности." links=/ru/terms#tos-3,/ru/privacy preview=block 358x28 bottomBar=/ru/stickers calcAsk=https://wa.me/972508494172
+ru console errors: []
+ru API {"CoverPaper":999} -> 500 
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-
+ru API {"CoverPaper":150} -> 500 
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-
+ru API {"CoverPaper":130} -> 200 ready  1262 +wpmessage
+ru API {"CoverPrint":"10"} -> 200 ready  1268 +wpmessage
+ru API {"HasCover":"false","Lamination":"Shiny"} -> 200 validation_error bad_lamination 
+ru API {"HasCover":"true","Lamination":"Shiny"} -> 200 validation_error bad_lamination 
+ru API {"InnerPaper":999} -> 200 validation_error bad_paper  +wpmessage
+ru API {"InnerPageCount":7,"Quantity":3} -> 200 validation_error qty_min 
+he default | total="1346₪" unit="13.46₪" vatRow=false errors=[] next=on href=https://api.whatsapp.com/send/?phone=972 manual=false minNote=- scrollW=390
+he WA:
+שלום! אני רוצה להזמין קטלוג.
+גודל: A4, סיכות
+פנים: 12 עמ׳, 130 גרם
+כריכה: כרומו מט 250 גרם, הדפסה 4+4, ללא למינציה
+כמות: 100 יח׳
+מחיר: 1346₪ כולל מע״מ
+את קובץ ההדפסה אשלח מיד דרך 
+ 📎 ← "מסמך" (לא "גלריה").
+he host: https://api.whatsapp.com/send/
+he qty 100001 | total="—" unit="—" vatRow=false errors=[generic: בדקו את הערכים בטופס] next=off href=https://api.whatsapp.com/send/?phone=972 manual=false minNote=- scrollW=390
+he qty 6 | total="118₪" unit="19.67₪" vatRow=false errors=[] next=on href=https://api.whatsapp.com/send/?phone=972 manual=false minNote=מינימום הזמנה — 118 ₪ כולל מע״מ scrollW=390
+he manual 32p x1000 | total="118₪" unit="19.67₪" vatRow=false errors=[] next=on href=https://api.whatsapp.com/send/?phone=972 manual=true minNote=מינימום הזמנה — 118 ₪ כולל מע״מ scrollW=390
+he manual -> 7 pages | total="—" unit="—" vatRow=false errors=[pages_step: מספר העמודים לא מתאים לשלב. בחרו ערך בעזרת החצים.] next=off href=https://api.whatsapp.com/send/?phone=972 manual=false minNote=מינימום הזמנה — 118 ₪ כולל מע״מ scrollW=390
+he back to 12/100 | total="1346₪" unit="13.46₪" vatRow=false errors=[] next=on href=https://api.whatsapp.com/send/?phone=972 manual=false minNote=- scrollW=390
+he orderNote="איסוף עצמי ללא תשלום: רח׳ שטמפפר 5, נתניה. זמן ייצור: עד 3 ימי עבודה מאישור ההגהה, אלא אם צוין אחרת בעמוד. תשלום בעת האיסוף: מזומן, אשראי, Bit, PayBox או העברה בנקאית. המחיר תקף ל-7 ימים מיום החישוב. לאחר אישור ההגהה לא ניתן לבטל את ההזמנה, למעט במקרים שנקבעו בחוק. פרטים: תנאי שימוש.
+
+בלחיצה על הכפתור תועבר/י ל-WhatsApp. המידע ישמש לטיפול בהזמנה בלבד: מדיניות פרטיות." links=/terms#tos-3,/privacy preview=block 358x28 bottomBar=/stickers calcAsk=https://wa.me/972508494172
+he console errors: []
+he API {"CoverPaper":999} -> 500 
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-
+he API {"CoverPaper":150} -> 500 
+
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="utf-
+he API {"CoverPaper":130} -> 200 ready  1262 +wpmessage
+he API {"CoverPrint":"10"} -> 200 ready  1268 +wpmessage
+he API {"HasCover":"false","Lamination":"Shiny"} -> 200 validation_error bad_lamination 
+he API {"HasCover":"true","Lamination":"Shiny"} -> 200 validation_error bad_lamination 
+he API {"InnerPaper":999} -> 200 validation_error bad_paper  +wpmessage
+he API {"InnerPageCount":7,"Quantity":3} -> 200 validation_error qty_min 
