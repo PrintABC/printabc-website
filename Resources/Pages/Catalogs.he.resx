@@ -223,7 +223,7 @@
     <value>מחיר ליחידה</value>
   </data>
   <data name="quantity_hint" xml:space="preserve">
-    <value>מ-6 יח׳. הזמנה מעל 2,360 ₪ — הצעת מחיר אישית.</value>
+    <value>מ-6 עד 100 יח׳. מעל 100 יח׳ או מעל 2,360 ₪ — הצעת מחיר אישית.</value>
   </data>
   <data name="quantity_label" xml:space="preserve">
     <value>כמות (יח׳)</value>

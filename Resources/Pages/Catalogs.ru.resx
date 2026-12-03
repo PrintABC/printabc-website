@@ -223,7 +223,7 @@
     <value>Цена за экземпляр</value>
   </data>
   <data name="quantity_hint" xml:space="preserve">
-    <value>От 6 шт. Заказ дороже 2 360 ₪ — рассчитаем индивидуально.</value>
+    <value>От 6 до 100 шт. Больше 100 шт. или дороже 2 360 ₪ — рассчитаем индивидуально.</value>
   </data>
   <data name="quantity_label" xml:space="preserve">
     <value>Количество (шт.)</value>
