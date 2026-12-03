@@ -129,4 +129,7 @@
   <data name="total" xml:space="preserve">
     <value>סה״כ</value>
   </data>
+  <data name="quick_contact" xml:space="preserve">
+    <value>יצירת קשר מהירה</value>
+  </data>
 </root>

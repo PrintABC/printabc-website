@@ -129,4 +129,7 @@
   <data name="total" xml:space="preserve">
     <value>Итого</value>
   </data>
+  <data name="quick_contact" xml:space="preserve">
+    <value>Быстрая связь</value>
+  </data>
 </root>
