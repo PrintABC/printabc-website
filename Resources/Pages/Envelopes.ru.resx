@@ -124,12 +124,12 @@
     <value>Печать на конвертах в Нетании — PrintABC</value>
   </data>
   <data name="whatsapp_template" xml:space="preserve">
-    <value>Здравствуйте! Хочу заказать печать на конвертах.%0a
-Размер: {size}%0a
-Печать: {print}%0a
-Тираж: {qty} шт.%0a
-Цена: {price} ₪ с НДС%0a
-Файл для печати пришлю следом через %0a📎 → «Документ» (не «Галерея»).</value>
+    <value>Здравствуйте! Хочу заказать печать на конвертах.
+Размер: {size}
+Печать: {print}
+Тираж: {qty} шт.
+Цена: {price} ₪ с НДС
+Файл для печати пришлю следом через 📎 → «Документ» (не «Галерея»).</value>
   </data>
   <data name="tab_s" xml:space="preserve">
     <value>11 × 23 см</value>
@@ -228,7 +228,7 @@
     <value>Только самовывоз: ул. Штампфер 5, Нетания — бесплатно. Доставки нет.</value>
   </data>
   <data name="pay" xml:space="preserve">
-    <value>Оплата при получении: наличные, карта, Bit или перевод</value>
+    <value>Оплата при получении: наличные, карта, Bit, PayBox или перевод</value>
   </data>
   <data name="file_1" xml:space="preserve">
     <value>PDF, PNG или JPEG до 100 МБ, 300 dpi, в размер конверта</value>

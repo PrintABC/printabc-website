@@ -124,21 +124,21 @@
     <value>הדפסת מעטפות בנתניה — דפוס ABC</value>
   </data>
   <data name="whatsapp_template" xml:space="preserve">
-    <value>שלום! אני רוצה להזמין הדפסה על מעטפות.%0a
-גודל: {size}%0a
-הדפסה: {print}%0a
-כמות: {qty} יח׳%0a
-מחיר: {price} ₪ כולל מע״מ%0a
-את קובץ ההדפסה אשלח מיד דרך %0a📎 ← "מסמך" (לא "גלריה").</value>
+    <value>שלום! אני רוצה להזמין הדפסה על מעטפות.
+גודל: {size}
+הדפסה: {print}
+כמות: {qty} יח׳
+מחיר: ‎{price} ₪‎ כולל מע״מ
+את קובץ ההדפסה אשלח מיד דרך 📎 ← "מסמך" (לא "גלריה").</value>
   </data>
   <data name="tab_s" xml:space="preserve">
-    <value>11×23 ס״מ</value>
+    <value>⁦11×23⁩ ס״מ</value>
   </data>
   <data name="tab_m" xml:space="preserve">
-    <value>18×25 ס״מ</value>
+    <value>⁦18×25⁩ ס״מ</value>
   </data>
   <data name="tab_l" xml:space="preserve">
-    <value>24×34 ס״מ</value>
+    <value>⁦24×34⁩ ס״מ</value>
   </data>
   <data name="wa_print_bw" xml:space="preserve">
     <value>שחור-לבן, צד קדמי</value>
@@ -228,7 +228,7 @@
     <value>איסוף עצמי בלבד: רח׳ שטמפפר 5, נתניה — ללא תשלום. אין משלוחים.</value>
   </data>
   <data name="pay" xml:space="preserve">
-    <value>תשלום באיסוף: מזומן, אשראי, Bit או העברה בנקאית</value>
+    <value>תשלום באיסוף: מזומן, אשראי, Bit, PayBox או העברה בנקאית</value>
   </data>
   <data name="file_1" xml:space="preserve">
     <value>PDF, PNG או JPEG עד 100MB, ‏300 dpi, בגודל המעטפה</value>

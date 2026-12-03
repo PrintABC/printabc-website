@@ -183,4 +183,13 @@
   <data name="catalogs" xml:space="preserve">
     <value>Каталоги</value>
   </data>
+  <data name="pinkasim" xml:space="preserve">
+    <value>Бухгалтерские книжки</value>
+  </data>
+  <data name="envelopes" xml:space="preserve">
+    <value>Конверты</value>
+  </data>
+  <data name="rollups" xml:space="preserve">
+    <value>Ролл-апы</value>
+  </data>
 </root>

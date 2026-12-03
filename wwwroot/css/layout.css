@@ -134,6 +134,8 @@
   }
   /* keep last content visible above the fixed bar */
   body.has-bottom-bar { padding-bottom: calc(var(--bar-h) + env(safe-area-inset-bottom)); }
+  /* focused element must not hide under the fixed bar */
+  html { scroll-padding-bottom: calc(var(--bar-h) + 16px); }
 }
 
 @media (max-width: 1099.98px) {
