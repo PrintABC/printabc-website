@@ -129,9 +129,6 @@
   <data name="updated" xml:space="preserve">
     <value>Обновлено:</value>
   </data>
-  <data name="lang_note" xml:space="preserve">
-    <value>При расхождении с версией на иврите действует версия на иврите.</value>
-  </data>
   <data name="s1_title" xml:space="preserve">
     <value>1. Общее</value>
   </data>
@@ -269,5 +266,11 @@
   </data>
   <data name="contact_email" xml:space="preserve">
     <value>Эл. почта:</value>
+  </data>
+  <data name="lang_note" xml:space="preserve">
+    <value>При расхождении с версией на иврите действует версия на иврите.</value>
+  </data>
+  <data name="s14_privacy_link" xml:space="preserve">
+    <value>Политика конфиденциальности</value>
   </data>
 </root>

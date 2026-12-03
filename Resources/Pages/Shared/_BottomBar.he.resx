@@ -132,4 +132,7 @@
   <data name="order" xml:space="preserve">
     <value>להזמנה</value>
   </data>
+  <data name="quick_contact" xml:space="preserve">
+    <value>יצירת קשר מהירה</value>
+  </data>
 </root>

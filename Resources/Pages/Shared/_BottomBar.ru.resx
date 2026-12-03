@@ -132,4 +132,7 @@
   <data name="order" xml:space="preserve">
     <value>Заказать</value>
   </data>
+  <data name="quick_contact" xml:space="preserve">
+    <value>Быстрая связь</value>
+  </data>
 </root>
