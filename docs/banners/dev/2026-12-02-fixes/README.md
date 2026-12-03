@@ -38,8 +38,8 @@
 - Было: один шаблон `whatsapp_template` с `%0a` и переводами строк, без `encodeURIComponent`; строка про 📎 разрывалась; `&`, `#`, `%` в тексте сломали бы ссылку.
 - Сделано: удалены `whatsapp_template`, `wa_fin_e/_n`, `wa_price_one/_many`; добавлены 9 ключей ТЗ §8: `wa_hello, wa_mat, wa_size, wa_fin_eyelets, wa_fin_none, wa_qty, wa_price, wa_price_n, wa_file`. Скрипт склеивает строки через `"\n"` и кодирует один раз `encodeURIComponent`. Ссылки «больше 10» (`Uri.EscapeDataString` в Razor) и «большой размер» (`encodeURIComponent`) тоже кодируются.
 
-### В3. Выбор терялся после F5 и «Назад»
-- `save()` / `restore()` с `sessionStorage["printabc-banners"] = "w|h|e|q"` (ТЗ §3): сохраняется только верный выбор, мусор → 100×70, с люверсами, 1 шт. Восстановление при загрузке и на `pageshow` (bfcache). Доступ к хранилищу в `try/catch`.
+### В3. Выбор после F5 и «Назад»
+- Не делаем: решение владельца 03.12 — на этом этапе «Назад» оставляем как есть, выбор не сохраняется (для всех страниц).
 
 ### М1. «Вопрос?» вёл на wa.me
 - `href="@WHATSAPP_URL"` + `target="_blank" rel="noopener noreferrer"`.
@@ -59,7 +59,7 @@
 
 ## Проверка (сделано 02.12)
 - `dotnet build`: 0 предупреждений, 0 ошибок.
-- Тесты ТЗ §7 T01–T20 (включая T17a–e, T18, T18b, T18c, T19 ×3), he и ru, 390 px: все прошли. Скрипт Playwright — `tests-banners.js` (сайт на `http://localhost:5211`).
+- Тесты ТЗ §7 T01–T20 (включая T17a–e; T18–T19 не проверялись — «Назад» оставлен как есть), he и ru, 390 px: все прошли. Скрипт Playwright — `tests-banners.js` (сайт на `http://localhost:5211`).
 - Раскодированный текст WhatsApp T01/T02/T11 совпадает с ТЗ §5.1 построчно, he «מחיר: ‎165 ₪‎».
 - Меню ☰: пункт «שמשונית» / «Баннеры» с `aria-current`; футер → `/banners`, `/ru/banners`.
 - Нижняя панель: на /stickers как раньше; на /, /ru, /banners, /ru/envelopes, /rollup — только иконки WhatsApp и телефона. Ошибок в консоли нет, горизонтальной прокрутки на 390 нет.

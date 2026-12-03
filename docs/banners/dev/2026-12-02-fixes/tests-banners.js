@@ -28,16 +28,6 @@ for(const lang of ['he','ru']){
   if(['T01','T02','T11'].includes(id)) log.push('  WA: '+decodeURIComponent(r.next.split('text=')[1]).replace(/\n/g,' ⏎ '));
   if(id=='T14') log.push('  BIG: '+decodeURIComponent(r.big.split('text=')[1]));
  }
- // T18b F5
- await p.evaluate(()=>sessionStorage.clear());await p.goto(url);await p.fill('#bn-h','200');await p.locator('#bn-h').blur();
- await p.reload();let t=await p.textContent('#bn-total');log.push(`${lang} T18b ${t.includes('319')?'OK':'FAIL'} ${t}`);if(!t.includes('319'))fail++;
- // T18 back
- await p.goto(BASE+(lang=='ru'?'ru':''));await p.goBack();await p.waitForTimeout(300);t=await p.textContent('#bn-total');log.push(`${lang} T18 ${t.includes('319')?'OK':'FAIL'} ${t}`);if(!t.includes('319'))fail++;
- // T18c
- await p.fill('#bn-w','49');await p.locator('#bn-w').blur();await p.goto(BASE+(lang=='ru'?'ru':''));await p.goBack();await p.waitForTimeout(300);
- t=await p.textContent('#bn-total');const wv=await p.inputValue('#bn-w');log.push(`${lang} T18c ${t.includes('319')&&wv=='100'?'OK':'FAIL'} ${t} w=${wv}`);if(!(t.includes('319')&&wv=='100'))fail++;
- // T19
- for(const v of ['300|70|1|1','abc','']){await p.evaluate(v=>sessionStorage.setItem('printabc-banners',v),v);await p.reload();t=await p.textContent('#bn-total');const ok=t.includes('165')&&await p.inputValue('#bn-w')=='100';log.push(`${lang} T19 "${v}" ${ok?'OK':'FAIL'} ${t}`);if(!ok)fail++;}
  // links
  const links=await p.evaluate(()=>({more:document.querySelector('#bn-more').getAttribute('href'),ask:[...document.querySelectorAll('.summary-panel .calc__ask')].map(a=>a.getAttribute('href')),
    bar:document.querySelector('.bottom-bar').innerText.replace(/\s+/g,' '),menu:[...document.querySelectorAll('#mobile-menu > a')].map(a=>a.getAttribute('href')+(a.getAttribute('aria-current')?'*':'')).join(' '),

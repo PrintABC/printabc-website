@@ -299,22 +299,6 @@
             setOrder(whatsappUrl + encodeURIComponent(msg));
         }
 
-        // В3: выбор переживает F5 и «Назад» (ТЗ §3). Храним только верный выбор "w|h|e|q",
-        // e = 1 с люверсами / 0 без. Мусор или ошибка в хранилище — значения по умолчанию.
-        const KEY = "printabc-banners", DEF = ["100", "70", "1", "1"];
-        function save(sel) {
-            try { sessionStorage.setItem(KEY, [sel.w, sel.h, sel.finish === "e" ? "1" : "0", sel.qty].join("|")); } catch (e) { }
-        }
-        function restore() {
-            let s = null;
-            try { s = sessionStorage.getItem(KEY); } catch (e) { }
-            let v = (s || "").split("|");
-            if (v.length !== 4 || !/^[01]$/.test(v[2]) || validateSize(v[0], v[1]) || validateQty(v[3])) v = DEF;
-            widthInput.value = v[0]; heightInput.value = v[1]; qtyInput.value = v[3];
-            finishRadios.forEach(r => r.checked = (r.value === "e") === (v[2] === "1"));
-            updateDisplayPrice(false, false);
-        }
-
         function updateDisplayPrice(showSizeError, showQtyError) {
             const sel = getSelection();
             sizeErrorShown = showError(sizeError, [widthInput, heightInput], sel.sizeError, showSizeError);
@@ -336,10 +320,8 @@
             unitPrice.textContent = money(unit);
             totalPrice.textContent = money(total);
             updateWhatsappLink(sel, unit, total);
-            save(sel);
         }
 
-        window.addEventListener("pageshow", e => { if (e.persisted) restore(); });
-        restore();
+        updateDisplayPrice(false, false);
     </script>
 }
