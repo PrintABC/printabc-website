@@ -192,4 +192,10 @@
   <data name="rollups" xml:space="preserve">
     <value>Ролл-апы</value>
   </data>
+  <data name="events" xml:space="preserve">
+    <value>Печать для мероприятий</value>
+  </data>
+  <data name="banners" xml:space="preserve">
+    <value>Баннеры</value>
+  </data>
 </root>

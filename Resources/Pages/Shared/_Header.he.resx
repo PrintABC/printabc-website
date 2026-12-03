@@ -192,4 +192,10 @@
   <data name="rollups" xml:space="preserve">
     <value>רול-אפים</value>
   </data>
+  <data name="events" xml:space="preserve">
+    <value>הדפסה לאירועים</value>
+  </data>
+  <data name="banners" xml:space="preserve">
+    <value>שמשונית</value>
+  </data>
 </root>
