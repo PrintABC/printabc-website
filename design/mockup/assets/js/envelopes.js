@@ -2,6 +2,7 @@
    Prices and rules = docs/envelopes/tz.md v1.0 §2–§5.
    The price is calculated in the browser (as on business cards and pinkasim):
    the total is the data-price of the selected cell; there is no server calculation.
+   Bottom bar on phones: WhatsApp and phone icons only, no total (owner decision 03.12).
    In the product this script goes INLINE into Pages/Envelopes.cshtml (@section Scripts),
    texts come from resx; WhatsApp link = shared WHATSAPP_URL (api.whatsapp.com). */
 (function () {
@@ -15,7 +16,6 @@
   var total = document.getElementById('env-total'), next = document.getElementById('env-next');
   var summary = root.querySelector('[data-summary]'), sizeName = root.querySelector('[data-size-name]');
   var errBox = root.querySelector('[data-error]');
-  var bar = document.querySelector('.bottom-bar');
   var DEF = { size: 's', print: 'bw', q: 500 };   // tz §3: 11x23, b/w, 500 pcs = 200 ₪
   var sel = DEF;
 
@@ -55,10 +55,6 @@
     var href = WHATSAPP_URL + encodeURIComponent(msg);
     next.href = href;
     next.toggleAttribute('aria-disabled', !ok);
-    if (bar) {
-      bar.querySelector('[data-bar-total]').textContent = money;
-      bar.querySelector('[data-bar-ok]').href = href;
-    }
     store.set('sessionStorage', KEY, JSON.stringify(sel));
   }
 
