@@ -3,15 +3,12 @@
 @model PrintABC.Pages.PinkasimModel
 @*
     Страница «Бухгалтерские книжки». На сервере логики нет (решение 15.11): цены — в data-price кнопок таблицы,
-    итог, сводку «Ваш заказ», ссылку WhatsApp и нижнюю панель собирает скрипт внизу страницы.
+    итог, сводку «Ваш заказ» и ссылку WhatsApp собирает скрипт внизу страницы.
     Классы, id и data-* — как в макете design/mockup/{he,ru}/pinkasim.html: на них завязаны CSS и JS.
 *@
 @{
     ViewData["Title"] = L["meta_title"];
     ViewData["MetaDescription"] = L["meta_description"];
-    // Нижняя панель на телефоне: вместо «Рассчитать цену наклеек» показать «Итого … Заказать →».
-    // Смотрите Pages/Shared/_BottomBar.cshtml.
-    ViewData["BottomBar"] = "order";
 
     var isRtl = CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft;
 
@@ -193,7 +190,7 @@
 
 @section Scripts {
     <script>
-        /* Бухгалтерские книжки: выбор в таблице → итог, «Ваш заказ», ссылка WhatsApp, нижняя панель.
+        /* Бухгалтерские книжки: выбор в таблице → итог, «Ваш заказ», ссылка WhatsApp.
          *
          * Как работает:
          *   1. Клиент нажимает цену в таблице → запоминаем выбор sel = {kind, copies, q}.
@@ -242,9 +239,6 @@
             const errBox = root.querySelector('[data-error]');       // строка ошибки (ТЗ §4)
             const total = document.getElementById('pk-total');       // «Итого»
             const next = document.getElementById('pk-next');         // кнопка «Заказать в WhatsApp»
-            // Нижняя панель на телефоне (разметка в _BottomBar.cshtml, режим "order").
-            const barTotal = document.querySelector('.bottom-bar [data-bar-total]');
-            const barOk = document.querySelector('.bottom-bar [data-bar-ok]');
 
             // Текущий выбор. По умолчанию (ТЗ §3): A5, 3 листа, 4 книжки.
             //   kind — 'a5' или 'six' (data-kind таблицы), copies — 3 или 2 (data-copies), q — книжек (data-qty).
@@ -329,9 +323,6 @@
                 next.href = href;
                 next.toggleAttribute('aria-disabled', !ok); // серая некликабельная кнопка (.btn[aria-disabled] в pages.css)
 
-                // 4.6. Нижняя панель на телефоне: тот же итог и та же ссылка.
-                if (barTotal) barTotal.textContent = money;
-                if (barOk) { barOk.href = href; barOk.toggleAttribute('aria-disabled', !ok); }
 
                 save(); // для кнопки «Назад»
             }
