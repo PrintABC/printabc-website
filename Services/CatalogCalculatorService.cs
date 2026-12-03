@@ -12,8 +12,8 @@ namespace PrintABC.Services
         public enum LaminationType { None, Matte, Gloss }
         const decimal ClickColorIls = 0.13325m, UsdRateIls = 3.3m, StaplesPerCopyIls = 0.5m;
         const decimal MarkupThresholdIls = 200, MarkupLow = 5, MarkupHigh = 4.5m;
-        const decimal LaminationUsdPerM2 = 0.37m, SheetAreaM2 = 0.16104m, WasteRate = 0.1m, VatRate = 0.18m;
-        const int PunchSec = 30, SpiralCloseSec = 30, LaborRateIlsPerHour = 200, MinOrderIls = 100, MaxAutoPriceIls = 2000;
+        const decimal LaminationUsdPerM2 = 0.37m, SheetAreaM2 = 0.16104m, WasteRate = 0.1m, VatRate = 0.18m, MinOrderIls = 127.12m;
+        const int PunchSec = 30, SpiralCloseSec = 30, LaborRateIlsPerHour = 200, MaxAutoPriceIls = 2000, MaxAutoQuantity = 100;
         const int StaplePageStep = 4, SpiralPageStep = 2, CoverPages = 4;
         const int StapleMinPagesNoCover = 8, StapleMinPagesWithCover = 4, SpiralMinPages = 20;
 
@@ -146,7 +146,7 @@ namespace PrintABC.Services
             decimal calculatedPrice = Math.Round(costWithWaste * markup, 2, MidpointRounding.AwayFromZero);
             bool minApplied = calculatedPrice < MinOrderIls;
             decimal priceExVat = minApplied ? MinOrderIls : calculatedPrice;
-            if (priceExVat > MaxAutoPriceIls)
+            if (priceExVat > MaxAutoPriceIls || req.Quantity > MaxAutoQuantity)
                 return new CatalogQuoteResponse() { Status = ValidationStatus.ManualQuote, ErrorCode = "" };
             decimal vat = Math.Round(priceExVat * VatRate, 2, MidpointRounding.AwayFromZero);
             decimal priceIncVat = Math.Round(priceExVat + vat, 0, MidpointRounding.AwayFromZero);

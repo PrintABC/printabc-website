@@ -223,7 +223,7 @@
     <value>מחיר ליחידה</value>
   </data>
   <data name="quantity_hint" xml:space="preserve">
-    <value>מ-6 יח׳. הזמנה מעל 2,360 ₪ — הצעת מחיר אישית.</value>
+    <value>מ-6 עד 100 יח׳. מעל 100 יח׳ או מעל 2,360 ₪ — הצעת מחיר אישית.</value>
   </data>
   <data name="quantity_label" xml:space="preserve">
     <value>כמות (יח׳)</value>
@@ -325,7 +325,7 @@
     <value>תשלום מחוץ לאתר: מזומן, אשראי, Bit או העברה בנקאית</value>
   </data>
   <data name="file_min_order" xml:space="preserve">
-    <value>מינימום הזמנה — 118 ₪ כולל מע״מ</value>
+    <value>מינימום הזמנה — 150 ₪ כולל מע״מ</value>
   </data>
   <data name="unit_mm" xml:space="preserve">
     <value>מ״מ</value>
@@ -436,6 +436,9 @@
     <value>בלי כריכה נפרדת</value>
   </data>
   <data name="order_minimum_hint" xml:space="preserve">
-    <value>מינימום הזמנה — 118 ₪ כולל מע״מ</value>
+    <value>מינימום הזמנה — 150 ₪ כולל מע״מ</value>
+  </data>
+  <data name="error_qty_max" xml:space="preserve">
+    <value>הכמות שהוזנה גדולה מדי</value>
   </data>
 </root>

@@ -143,6 +143,9 @@ namespace PrintABC.Services
 
             decimal unitPriceExVat = Math.Round(priceExVat / request.Quantity, 4, MidpointRounding.AwayFromZero);
 
+            decimal totalShown = Math.Round(priceIncVat, 0, MidpointRounding.AwayFromZero); // то, что на экране
+            decimal unitIncVat = totalShown > 0 ? Math.Round(totalShown / request.Quantity, 4, MidpointRounding.AwayFromZero) : 0;
+
             return new StickerQuoteResponse
             {
                 Status = status,
@@ -153,8 +156,9 @@ namespace PrintABC.Services
                 CutTimeSec = Math.Round((double)cutTimeSec, 2),
                 PriceExVatIls = priceExVat,
                 VatIls = vat,
-                PriceIncVatIls = Math.Round(priceIncVat, 0, MidpointRounding.AwayFromZero),
-                UnitPriceExVatIls = unitPriceExVat
+                UnitPriceExVatIls = unitPriceExVat,
+                PriceIncVatIls = totalShown,
+                UnitPriceIncVatIls = unitIncVat
             };
         }
 
