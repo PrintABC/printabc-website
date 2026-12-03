@@ -107,7 +107,6 @@
         };
         const isRtl = @Json.Serialize(isRtl);
         const whatsappUrl = @Json.Serialize(WHATSAPP_URL);
-        const KEY = "printabc-rollup"; // ТЗ §3: значение "1" | "2" | "3"
 
         const qtyRadios = document.querySelectorAll('#ru-calc input[name="qty"]');
         const sumText = document.querySelector("#ru-calc [data-summary]");
@@ -117,7 +116,6 @@
         // В2: в иврите LRM вокруг «280 ₪», иначе ₪ встаёт слева. То же, что Helpers.Money.
         function money(p) { return isRtl ? "\u200E" + p + " ₪\u200E" : p + " ₪"; }
         function fill(s, n, price) { return s.split("{n}").join(n).split("{qty}").join(n).split("{price}").join(price); }
-        function radioFor(v) { return Array.from(qtyRadios).find(r => r.value === v) || null; }
 
         function render() {
             const radio = document.querySelector('#ru-calc input[name="qty"]:checked') || qtyRadios[0];
@@ -129,20 +127,11 @@
             const msg = [T.hello, T.size, T.kit, fill(T.qty, n, price), fill(T.price, n, price), T.file].join("\n");
             const href = whatsappUrl + encodeURIComponent(msg);
             whatsappButton.href = href;
-            // В4: выбор сохраняется для кнопки «Назад» и F5.
-            try { sessionStorage.setItem(KEY, n); } catch (e) { }
-        }
-
-        function restore() {
-            let s = null;
-            try { s = sessionStorage.getItem(KEY); } catch (e) { }
-            const r = radioFor(s === "1" || s === "2" || s === "3" ? s : "1");
-            if (r) r.checked = true;
-            render();
         }
 
         qtyRadios.forEach(x => x.addEventListener("change", e => { if (e.target.checked) render(); }));
-        window.addEventListener("pageshow", restore);
-        restore();
+        // «Назад» не сохраняет выбор (решение владельца 03.12); pageshow — чтобы итог совпал с отмеченной кнопкой.
+        window.addEventListener("pageshow", render);
+        render();
     </script>
 }
