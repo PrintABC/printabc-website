@@ -2,15 +2,8 @@
     <a class="wa-float" href="https://wa.me/@(PHONE_NUMBER)" aria-label="@L["write_us"]">
         <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z" /><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6" /></svg>
     </a>
-    @{
-        // Кнопка «Рассчитать цену наклеек» — только на странице Наклеек (решение владельца 03.12, вариант C).
-        // На остальных страницах в панели только иконки WhatsApp и телефона.
-        var path = (Context.Request.Path.Value ?? "/").ToLowerInvariant().TrimEnd('/');
-        if (path == "/ru" || path.StartsWith("/ru/")) path = path.Substring(3);
-        var isStickers = path == "/stickers";
-    }
     <div class="bottom-bar">
-        @if (isStickers)
+        @if (string.Equals(ViewContext.RouteData.Values["page"]?.ToString(), "/stickers", StringComparison.OrdinalIgnoreCase))
         {
             <a class="btn btn--primary" href="/stickers">@L["calculate_stickers"]</a>
         }

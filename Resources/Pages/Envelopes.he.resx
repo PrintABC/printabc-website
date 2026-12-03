@@ -228,7 +228,7 @@
     <value>איסוף עצמי בלבד: רח׳ שטמפפר 5, נתניה — ללא תשלום. אין משלוחים.</value>
   </data>
   <data name="pay" xml:space="preserve">
-    <value>תשלום באיסוף: מזומן, אשראי, Bit או העברה בנקאית</value>
+    <value>תשלום באיסוף: מזומן, אשראי, Bit, PayBox או העברה בנקאית</value>
   </data>
   <data name="file_1" xml:space="preserve">
     <value>PDF, PNG או JPEG עד 100MB, ‏300 dpi, בגודל המעטפה</value>
