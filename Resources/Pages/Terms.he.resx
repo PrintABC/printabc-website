@@ -268,6 +268,9 @@
     <value>דוא״ל:</value>
   </data>
   <data name="lang_note" xml:space="preserve">
-    <value></value>
+    <value />
+  </data>
+  <data name="s14_privacy_link" xml:space="preserve">
+    <value>מדיניות פרטיות</value>
   </data>
 </root>
