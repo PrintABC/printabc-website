@@ -121,13 +121,13 @@
     <value>רול אפ ⁦85×200⁩ ס״מ בנתניה — דפוס ABC</value>
   </data>
   <data name="meta_description" xml:space="preserve">
-    <value>רול אפ ⁦85×200⁩ ס״מ כולל הדפסה ותיק: 280 ₪ כולל מע״מ, 3 יח׳ — 250 ₪ ליחידה. עד 3 ימי עבודה, איסוף עצמי בנתניה.</value>
+    <value>רול אפ ⁦85×200⁩ ס״מ כולל הדפסה ותיק: ‎280 ₪‎ כולל מע״מ, 3 יח׳ — ‎250 ₪‎ ליחידה. עד 3 ימי עבודה, איסוף עצמי בנתניה.</value>
   </data>
   <data name="rollup_header" xml:space="preserve">
     <value>רול אפ</value>
   </data>
   <data name="rollup_description" xml:space="preserve">
-    <value>רול אפ ⁦85×200⁩ ס״מ · מתקן, הדפסה ותיק · החל מ-250 ₪ ליחידה · מחירים כולל מע״מ</value>
+    <value>רול אפ ⁦85×200⁩ ס״מ · מתקן, הדפסה ותיק · החל מ-‎250 ₪‎ ליחידה · מחירים כולל מע״מ</value>
   </data>
   <data name="rollup_img_alt" xml:space="preserve">
     <value>רול אפ ⁦85×200⁩ ס״מ שהודפס בדפוס ABC</value>
@@ -205,7 +205,7 @@
     <value>איסוף עצמי בלבד: רח׳ שטמפפר 5, נתניה — ללא תשלום. אין משלוחים.</value>
   </data>
   <data name="pay" xml:space="preserve">
-    <value>תשלום באיסוף: מזומן, אשראי, Bit או העברה בנקאית</value>
+    <value>תשלום באיסוף: מזומן, אשראי, Bit, PayBox או העברה בנקאית</value>
   </data>
   <data name="after_order" xml:space="preserve">
     <value>מה קורה אחרי ההזמנה</value>
@@ -222,18 +222,31 @@
   <data name="after_4" xml:space="preserve">
     <value>אוספים מבית הדפוס</value>
   </data>
-  <data name="whatsapp_template" xml:space="preserve">
-    <value>שלום! אני רוצה להזמין רול אפ.%0a
-גודל: ⁦85×200⁩ ס״מ%0a
-ערכה: מתקן %2B הדפסה %2B תיק נשיאה%0a
-כמות: {qty} יח׳%0a
-מחיר: {price} ₪ כולל מע״מ%0a
-את קובץ ההדפסה אשלח מיד דרך %0a📎 ← "מסמך" (לא "גלריה").</value>
-  </data>
   <data name="wa_more" xml:space="preserve">
     <value>שלום! יש צורך ביותר מ-3 רול אפ ⁦85×200⁩ ס״מ. כמה זה יעלה?</value>
   </data>
   <data name="summary_line" xml:space="preserve">
     <value>{qty} רול אפ ⁦85×200⁩ ס״מ</value>
+  </data>
+  <data name="wa_hello" xml:space="preserve">
+    <value>שלום! אני רוצה להזמין רול אפ.</value>
+  </data>
+  <data name="wa_size" xml:space="preserve">
+    <value>גודל: ⁦85×200⁩ ס״מ</value>
+  </data>
+  <data name="wa_kit" xml:space="preserve">
+    <value>ערכה: מתקן + הדפסה + תיק נשיאה</value>
+  </data>
+  <data name="wa_qty" xml:space="preserve">
+    <value>כמות: {n} יח׳</value>
+  </data>
+  <data name="wa_price" xml:space="preserve">
+    <value>מחיר: {price} כולל מע״מ</value>
+  </data>
+  <data name="wa_file" xml:space="preserve">
+    <value>את קובץ ההדפסה אשלח מיד דרך 📎 ← "מסמך" (לא "גלריה").</value>
+  </data>
+  <data name="bar_order" xml:space="preserve">
+    <value>להזמנה</value>
   </data>
 </root>

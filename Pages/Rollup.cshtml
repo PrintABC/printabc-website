@@ -1,13 +1,13 @@
-﻿@page "/Rollup"
+@page "/Rollup"
 @using System.Globalization
 @model PrintABC.Pages.RollupModel
 @{
     ViewData["Title"] = L["meta_title"];
     ViewData["MetaDescription"] = L["meta_description"];
 
-    var currentCulture = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
     var isRtl = CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft;
-    var dir = isRtl ? "rtl" : "ltr";
+    // Б1: нижняя панель телефона «Итого … | Заказать →» (общий _BottomBar, PR #22).
+    ViewData["BottomBar"] = new PrintABC.Utils.BottomBarModel(L["bar_order"].Value, isRtl ? "←" : "→");
 }
 
 <div class="container page-head">
@@ -23,19 +23,19 @@
             <div class="opt-list">
                 <label class="pill ru-qty">
                     <input autocomplete="off" type="radio" name="qty" value="1" data-price="280" checked>
-                    <span class="ru-qty__name">1 @L["units"]</span><span class="ru-qty__total">280 ₪</span><span class="ru-qty__unit">280 ₪ @L["qty_unit"]</span>
+                    <span class="ru-qty__name">1 @L["units"]</span><span class="ru-qty__total">@Money(280)</span><span class="ru-qty__unit">@Money(280) @L["qty_unit"]</span>
                 </label>
                 <label class="pill ru-qty">
                     <input autocomplete="off" type="radio" name="qty" value="2" data-price="540">
-                    <span class="ru-qty__name">2 @L["units"]</span><span class="ru-qty__total">540 ₪</span><span class="ru-qty__unit">270 ₪ @L["qty_unit"]</span>
+                    <span class="ru-qty__name">2 @L["units"]</span><span class="ru-qty__total">@Money(540)</span><span class="ru-qty__unit">@Money(270) @L["qty_unit"]</span>
                 </label>
                 <label class="pill ru-qty">
                     <input autocomplete="off" type="radio" name="qty" value="3" data-price="750">
-                    <span class="ru-qty__name">3 @L["units"]</span><span class="ru-qty__total">750 ₪</span><span class="ru-qty__unit">250 ₪ @L["qty_unit"]</span>
+                    <span class="ru-qty__name">3 @L["units"]</span><span class="ru-qty__total">@Money(750)</span><span class="ru-qty__unit">@Money(250) @L["qty_unit"]</span>
                 </label>
             </div>
         </fieldset>
-        <a class="calc__ask ru-more" id="ru-more" href="@(WHATSAPP_URL + L["wa_more"].Value)" target="_blank" rel="noopener noreferrer">@L["qty_more"]</a>
+        <a class="calc__ask ru-more" id="ru-more" href="@(WHATSAPP_URL + Uri.EscapeDataString(L["wa_more"].Value))" target="_blank" rel="noopener noreferrer">@L["qty_more"]</a>
         <section class="info-card ru-incl" aria-labelledby="incl-h">
             <h2 id="incl-h">@L["what_included"]</h2>
             <ul class="check-list">
@@ -49,14 +49,14 @@
     <section class="product-layout__side product-layout__side--narrow panel panel--raised summary-panel is-sticky" aria-labelledby="sum-h">
         <h2 id="sum-h">@L["your_order"]</h2>
         <div class="price-box">
-            <p class="cat-summary"><strong id="ru-sum-text"></strong></p>
-            <div class="price-box__row price-box__row--total"><span>@L["total"]</span><output class="price-box__total" id="ru-total" aria-live="polite">280 ₪</output></div>
+            <p class="cat-summary"><strong id="ru-sum-text" data-summary></strong></p>
+            <div class="price-box__row price-box__row--total"><span>@L["total"]</span><output class="price-box__total" id="ru-total" aria-live="polite">@Money(280)</output></div>
             <p class="field__hint">@L["inc_vat"]</p>
             <div class="price-box__row"><span>@L["price_ready"]</span><span>@L["prep_time"]</span></div>
         </div>
-        <a class="btn btn--whatsapp btn--lg" id="ru-next" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg><span>@L["next_load_file"]</span></a>
+        <a class="btn btn--whatsapp btn--lg" id="ru-next" href="@WHATSAPP_URL" target="_blank" rel="noopener noreferrer"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg><span>@L["next_load_file"]</span></a>
         <partial name="_OrderNote" />
-        <a class="calc__ask" href="https://wa.me/@(PHONE_NUMBER)"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg>@L["question_write_us"]</a>
+        <a class="calc__ask" href="@WHATSAPP_URL" target="_blank" rel="noopener noreferrer"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg>@L["question_write_us"]</a>
     </section>
 </div>
 
@@ -96,63 +96,60 @@
 
 @section Scripts {
     <script>
-        const messageTemplate = @Json.Serialize(L["whatsapp_template"]);
-        const summaryLine = @Json.Serialize(L["summary_line"]);
-
+        // Ролл-апы: цена берётся из data-price выбранной радиокнопки (ТЗ §2), сервер не считает.
+        // Текст WhatsApp — строки wa_* из resx, соединённые "\n", кодирование одним encodeURIComponent (ТЗ §5).
+        const T = {
+            hello: @Json.Serialize(L["wa_hello"].Value),
+            size: @Json.Serialize(L["wa_size"].Value),
+            kit: @Json.Serialize(L["wa_kit"].Value),
+            qty: @Json.Serialize(L["wa_qty"].Value),
+            price: @Json.Serialize(L["wa_price"].Value),
+            file: @Json.Serialize(L["wa_file"].Value),
+            summary: @Json.Serialize(L["summary_line"].Value)
+        };
+        const isRtl = @Json.Serialize(isRtl);
         const whatsappUrl = @Json.Serialize(WHATSAPP_URL);
+        const KEY = "printabc-rollup"; // ТЗ §3: значение "1" | "2" | "3"
+
         const qtyRadios = document.querySelectorAll('#ru-calc input[name="qty"]');
-        const sumText = document.getElementById("ru-sum-text");
+        const sumText = document.querySelector("#ru-calc [data-summary]");
         const totalPrice = document.getElementById("ru-total");
         const whatsappButton = document.getElementById("ru-next");
+        // Б1: нижняя панель телефона (её выводит _BottomBar при ViewData["BottomBar"]).
+        const barTotal = document.querySelector("[data-bar-total]");
+        const barOk = document.querySelector("[data-bar-ok]");
 
-        qtyRadios.forEach(x => {
-            x.addEventListener('change', (e) => {
-                if (e.target.checked)
-                    updateDisplayPrice();
-            });
-        });
+        // В2: в иврите LRM вокруг «280 ₪», иначе ₪ встаёт слева. То же, что Helpers.Money.
+        function money(p) { return isRtl ? "\u200E" + p + " ₪\u200E" : p + " ₪"; }
+        function fill(s, n, price) { return s.split("{n}").join(n).split("{qty}").join(n).split("{price}").join(price); }
+        function radioFor(v) { return Array.from(qtyRadios).find(r => r.value === v) || null; }
 
-        function getCheckedRadio() {
-            let checked = document.querySelector('#ru-calc input[name="qty"]:checked');
-            if (!checked) {
-                checked = qtyRadios[0];
-                checked.checked = true;
-            }
-            return checked;
+        function render() {
+            const radio = document.querySelector('#ru-calc input[name="qty"]:checked') || qtyRadios[0];
+            radio.checked = true;
+            const n = radio.value;
+            const price = money(Number(radio.dataset.price));
+            sumText.textContent = fill(T.summary, n, price);
+            totalPrice.textContent = price;
+            const msg = [T.hello, T.size, T.kit, fill(T.qty, n, price), fill(T.price, n, price), T.file].join("\n");
+            const href = whatsappUrl + encodeURIComponent(msg);
+            whatsappButton.href = href;
+            if (barTotal) barTotal.textContent = price;
+            if (barOk) barOk.href = href;
+            // В4: выбор сохраняется для кнопки «Назад» и F5.
+            try { sessionStorage.setItem(KEY, n); } catch (e) { }
         }
 
-        function getSelection() {
-            const radio = getCheckedRadio();
-            return {
-                qty: Number(radio.value),
-                price: Number(radio.dataset.price)
-            };
+        function restore() {
+            let s = null;
+            try { s = sessionStorage.getItem(KEY); } catch (e) { }
+            const r = radioFor(s === "1" || s === "2" || s === "3" ? s : "1");
+            if (r) r.checked = true;
+            render();
         }
 
-        function updateSummary(sel) {
-            sumText.textContent = summaryLine.value
-                .replace("{qty}", sel.qty);
-        }
-
-        function updateWhatsappLink(sel) {
-            let template = messageTemplate.value;
-            const data = {
-                qty: sel.qty,
-                price: sel.price,
-            };
-            for (const [key, value] of Object.entries(data)) {
-                template = template.replaceAll(`{${key}}`, value);
-            }
-            whatsappButton.href = whatsappUrl + template;
-        }
-
-        function updateDisplayPrice() {
-            const sel = getSelection();
-            totalPrice.textContent = "" + sel.price + " ₪";
-            updateSummary(sel);
-            updateWhatsappLink(sel);
-        }
-
-        updateDisplayPrice();
+        qtyRadios.forEach(x => x.addEventListener("change", e => { if (e.target.checked) render(); }));
+        window.addEventListener("pageshow", restore);
+        restore();
     </script>
 }

@@ -205,7 +205,7 @@
     <value>Только самовывоз: ул. Штампфер 5, Нетания — бесплатно. Доставки нет.</value>
   </data>
   <data name="pay" xml:space="preserve">
-    <value>Оплата при получении: наличные, карта, Bit или перевод</value>
+    <value>Оплата при получении: наличные, карта, Bit, PayBox или перевод</value>
   </data>
   <data name="after_order" xml:space="preserve">
     <value>Что происходит после заказа</value>
@@ -222,18 +222,31 @@
   <data name="after_4" xml:space="preserve">
     <value>Забираете в типографии</value>
   </data>
-  <data name="whatsapp_template" xml:space="preserve">
-    <value>Здравствуйте! Хочу заказать ролл-ап.%0a
-Размер: 85 × 200 см%0a
-Комплект: стенд %2B полотно %2B сумка%0a
-Количество: {qty} шт.%0a
-Цена: {price} ₪ с НДС%0a
-Файл для печати пришлю следом через %0a📎 → «Документ» (не «Галерея»).</value>
-  </data>
   <data name="wa_more" xml:space="preserve">
     <value>Здравствуйте! Нужно больше 3 ролл-апов 85 × 200 см. Сколько будет стоить?</value>
   </data>
   <data name="summary_line" xml:space="preserve">
     <value>Ролл-ап 85 × 200 см · {qty} шт.</value>
+  </data>
+  <data name="wa_hello" xml:space="preserve">
+    <value>Здравствуйте! Хочу заказать ролл-ап.</value>
+  </data>
+  <data name="wa_size" xml:space="preserve">
+    <value>Размер: 85 × 200 см</value>
+  </data>
+  <data name="wa_kit" xml:space="preserve">
+    <value>Комплект: стенд + полотно + сумка</value>
+  </data>
+  <data name="wa_qty" xml:space="preserve">
+    <value>Количество: {n} шт.</value>
+  </data>
+  <data name="wa_price" xml:space="preserve">
+    <value>Цена: {price} с НДС</value>
+  </data>
+  <data name="wa_file" xml:space="preserve">
+    <value>Файл для печати пришлю следом через 📎 → «Документ» (не «Галерея»).</value>
+  </data>
+  <data name="bar_order" xml:space="preserve">
+    <value>Заказать</value>
   </data>
 </root>
