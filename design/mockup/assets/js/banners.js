@@ -19,7 +19,6 @@
   var big = document.getElementById('bn-big'), more = document.getElementById('bn-more');
   var next = document.getElementById('bn-next'), total = document.getElementById('bn-total');
   var summary = root.querySelector('[data-summary]'), areaEl = root.querySelector('[data-area]'), unitEl = root.querySelector('[data-unit]');
-  var bar = document.querySelector('.bottom-bar');
   var shown = { size: false, qty: false };          // error text appears on change/blur, then follows input
 
   function money(n) { return t.lrm + n + ' ₪' + t.lrm; }       // he: LRM around "165 ₪"; ru: lrm is ""
@@ -43,11 +42,8 @@
   }
   function showErr(el, key) { el.hidden = !key; el.querySelector('[data-err]').textContent = key ? t[key] : ''; }
   function setOrder(href) {
-    [next, bar && bar.querySelector('[data-bar-ok]')].forEach(function (a) {
-      if (!a) return;
-      if (href) { a.href = href; a.removeAttribute('aria-disabled'); }
-      else { a.removeAttribute('href'); a.setAttribute('aria-disabled', 'true'); }
-    });
+    if (href) { next.href = href; next.removeAttribute('aria-disabled'); }
+    else { next.removeAttribute('href'); next.setAttribute('aria-disabled', 'true'); }
   }
 
   function render() {
@@ -80,7 +76,6 @@
       setOrder(null);
     }
     total.textContent = price;
-    if (bar) bar.querySelector('[data-bar-total]').textContent = price;
   }
 
   more.href = WHATSAPP_URL + encodeURIComponent(t.wa_more);
