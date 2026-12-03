@@ -195,7 +195,6 @@
          * Как работает:
          *   1. Клиент нажимает цену в таблице → запоминаем выбор sel = {kind, copies, q}.
          *   2. render() перерисовывает всё по sel.
-         *   3. Выбор сохраняется в sessionStorage, чтобы после «Назад» в браузере он вернулся (ТЗ §3).
          *
          * Цена считается здесь, в браузере (ТЗ v1.1): итог = data-price нажатой кнопки.
          */
@@ -229,7 +228,6 @@
             };
             // Общий адрес WhatsApp из Utils/Helpers.cs, к нему дописываем закодированный текст.
             const whatsappUrl = @Json.Serialize(WHATSAPP_URL);
-            const KEY = 'printabc-pinkasim'; // ключ в sessionStorage
 
             // ---- 2. Элементы страницы -------------------------------------------------------
             const root = document.getElementById('pk-calc');
@@ -255,19 +253,6 @@
             // fill('Вид: {0}', 'A5') → 'Вид: A5'
             function fill(template, value) {
                 return template.replace('{0}', value);
-            }
-            // Выбор из sessionStorage берём, только если такая кнопка есть в таблице
-            // (там может оказаться что угодно: старая версия страницы, ручная правка).
-            function valid(s) {
-                return !!s && (s.kind === 'a5' || s.kind === 'six') &&
-                    (s.copies === 2 || s.copies === 3) && qtys(s.kind).includes(s.q);
-            }
-            // sessionStorage может бросить ошибку (приватный режим, запрет cookies) — страница не должна ломаться.
-            function save() {
-                try { sessionStorage.setItem(KEY, JSON.stringify(sel)); } catch (e) { /* не сохранили — не страшно */ }
-            }
-            function load() {
-                try { return JSON.parse(sessionStorage.getItem(KEY)); } catch (e) { return null; }
             }
 
             // ---- 4. Перерисовка по выбору sel -----------------------------------------------
@@ -324,7 +309,6 @@
                 next.toggleAttribute('aria-disabled', !ok); // серая некликабельная кнопка (.btn[aria-disabled] в pages.css)
 
 
-                save(); // для кнопки «Назад»
             }
 
             // ---- 5. События -----------------------------------------------------------------
@@ -347,15 +331,8 @@
                 render();
             });
 
-            // ---- 6. Восстановление выбора ---------------------------------------------------
-            function restore() {
-                const s = load();
-                if (valid(s)) sel = s;
-                render();
-            }
-            // pageshow с e.persisted = страницу достали из кэша по «Назад» (тогда код ниже второй раз не выполняется).
-            window.addEventListener('pageshow', e => { if (e.persisted) restore(); });
-            restore();
+            // ---- 6. Первая отрисовка (выбор по умолчанию) ---------------------------------
+            render();
         })();
     </script>
 }
