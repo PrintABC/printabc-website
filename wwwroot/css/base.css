@@ -188,3 +188,8 @@ html.a11y-contrast {
 address {
     font-style: normal;
 }
+@media (max-width: 767.98px) {
+    html {
+        scroll-padding-bottom: calc(var(--bar-h) + 16px);
+    }
+}
