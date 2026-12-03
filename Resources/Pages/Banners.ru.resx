@@ -253,7 +253,7 @@
     <value>Только самовывоз: ул. Штампфер 5, Нетания — бесплатно. Доставки нет.</value>
   </data>
   <data name="pay" xml:space="preserve">
-    <value>Оплата при получении: наличные, карта, Bit или перевод</value>
+    <value>Оплата при получении: наличные, карта, Bit, PayBox или перевод</value>
   </data>
   <data name="after_order" xml:space="preserve">
     <value>Что происходит после заказа</value>
