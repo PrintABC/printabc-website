@@ -8,8 +8,7 @@
   'use strict';
   var root = document.getElementById('bn-calc');
   if (!root) return;
-  var t = window.PRINTABC.t, store = window.PRINTABC.store;
-  var KEY = 'printabc-banners';                      // value: "w|h|e|q", e = 1 eyelets / 0 none (tz §3)
+  var t = window.PRINTABC.t;
   var WHATSAPP_URL = 'https://api.whatsapp.com/send/?phone=972508494172&text=';
   var d = root.dataset;
   var P = +d.printM2, Mn = +d.minM2 * 10000, F = +d.eyeletFirst, N = +d.eyeletNext, V = Math.round(+d.vat * 100);
@@ -70,7 +69,6 @@
       var msg = [t.wa_hello, t.wa_mat, fill(t.wa_size, vals), f === 'e' ? t.wa_fin_eyelets : t.wa_fin_none, fill(t.wa_qty, vals),
         n > 1 ? fill(t.wa_price_n, { unit: money(unit), total: money(sum) }) : fill(t.wa_price, { price: money(sum) }), t.wa_file].join('\n');
       setOrder(WHATSAPP_URL + encodeURIComponent(msg));
-      store.set('sessionStorage', KEY, [w, h, f === 'e' ? '1' : '0', q].join('|'));   // only a fully valid choice
     } else {
       areaEl.textContent = '—'; unitEl.textContent = '—';
       setOrder(null);
@@ -89,15 +87,11 @@
   inQ.addEventListener('blur', function () { shown.qty = true; render(); });
 
   function restore() {
-    var s = String(store.get('sessionStorage', KEY) || '').split('|');
-    var v = (s.length === 4 && (s[2] === '1' || s[2] === '0')) ? { w: s[0], h: s[1], e: s[2], q: s[3] } : DEF;
-    var c = check(v.w, v.h, v.q);
-    if (c.size || c.qty) v = DEF;                   // out of range -> defaults (tz §3)
+    var v = DEF;                                    // tz v1.0.2: selection is not kept on Back/F5
     inW.value = v.w; inH.value = v.h; inQ.value = v.q;
     root.querySelectorAll('input[name="fin"]').forEach(function (r) { r.checked = (r.value === 'e') === (v.e === '1'); });
     shown.size = shown.qty = false;
     render();
   }
-  window.addEventListener('pageshow', restore);
   restore();
 })();
