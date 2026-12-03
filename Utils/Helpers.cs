@@ -31,9 +31,4 @@ namespace PrintABC.Utils
         public static string Money(int p) =>
             CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft ? $"\u200E{p} ₪\u200E" : $"{p} ₪";
     }
-
-    // Нижняя панель телефона на странице заказа: «Итого … | Заказать →».
-    // Страница включает её так: ViewData["BottomBar"] = new BottomBarModel(...).
-    // Итог и ссылку панели ([data-bar-total], [data-bar-ok]) обновляет скрипт страницы.
-    public record BottomBarModel(string Label, string Arrow);
 }
