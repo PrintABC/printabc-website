@@ -325,7 +325,7 @@
     <value>Оплата вне сайта: наличные, карта, Bit или перевод</value>
   </data>
   <data name="file_min_order" xml:space="preserve">
-    <value>Минимальный заказ — 118 ₪ с НДС</value>
+    <value>Минимальный заказ — 150 ₪ с НДС</value>
   </data>
   <data name="unit_mm" xml:space="preserve">
     <value>мм</value>
@@ -436,7 +436,7 @@
     <value>без отдельной обложки</value>
   </data>
   <data name="order_minimum_hint" xml:space="preserve">
-    <value>Минимальный заказ 118 ₪ с НДС</value>
+    <value>Минимальный заказ 150 ₪ с НДС</value>
   </data>
   <data name="error_qty_max" xml:space="preserve">
     <value>Введённое количество слишком большое.</value>
