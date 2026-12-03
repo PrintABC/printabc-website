@@ -325,7 +325,7 @@
     <value>תשלום מחוץ לאתר: מזומן, אשראי, Bit או העברה בנקאית</value>
   </data>
   <data name="file_min_order" xml:space="preserve">
-    <value>מינימום הזמנה — 118 ₪ כולל מע״מ</value>
+    <value>מינימום הזמנה — 150 ₪ כולל מע״מ</value>
   </data>
   <data name="unit_mm" xml:space="preserve">
     <value>מ״מ</value>
@@ -436,6 +436,6 @@
     <value>בלי כריכה נפרדת</value>
   </data>
   <data name="order_minimum_hint" xml:space="preserve">
-    <value>מינימום הזמנה — 118 ₪ כולל מע״מ</value>
+    <value>מינימום הזמנה — 150 ₪ כולל מע״מ</value>
   </data>
 </root>

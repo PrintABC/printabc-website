@@ -11,9 +11,11 @@ namespace PrintABC.Services
         public enum CatalogBinding { Staple, Spiral }
         public enum LaminationType { None, Matte, Gloss }
         const decimal ClickColorIls = 0.13325m, UsdRateIls = 3.3m, StaplesPerCopyIls = 0.5m;
+        //minimum order 150 ILS incl. VAT (owner decision 03.12.2026): 127.12 + 18% VAT 22.88 = 150.00
+        const decimal MinOrderIls = 127.12m;
         const decimal MarkupThresholdIls = 200, MarkupLow = 5, MarkupHigh = 4.5m;
         const decimal LaminationUsdPerM2 = 0.37m, SheetAreaM2 = 0.16104m, WasteRate = 0.1m, VatRate = 0.18m;
-        const int PunchSec = 30, SpiralCloseSec = 30, LaborRateIlsPerHour = 200, MinOrderIls = 100, MaxAutoPriceIls = 2000, MaxAutoQuantity = 100;
+        const int PunchSec = 30, SpiralCloseSec = 30, LaborRateIlsPerHour = 200, MaxAutoPriceIls = 2000, MaxAutoQuantity = 100;
         const int StaplePageStep = 4, SpiralPageStep = 2, CoverPages = 4;
         const int StapleMinPagesNoCover = 8, StapleMinPagesWithCover = 4, SpiralMinPages = 20;
 
