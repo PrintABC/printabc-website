@@ -1,4 +1,8 @@
-﻿<div class="order-note">
-    <p>@L["conditions"] <a href="/terms#tos-3">@L["terms_link"]</a>.</p>
+﻿@{
+    //production days: 3 by default, a page can set ViewData["OrderDays"] before the partial (catalogs: 7)
+    var orderDays = ViewData["OrderDays"] ?? 3;
+}
+<div class="order-note">
+    <p>@L["conditions", orderDays] <a href="/terms#tos-3">@L["terms_link"]</a>.</p>
     <p>@L["privacy"] <a href="/privacy">@L["privacy_link"]</a>.</p>
 </div>
