@@ -8,9 +8,6 @@
     var currentCulture = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
     var isRtl = CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft;
 
-    // Б1: нижняя панель телефона «Итого … | Заказать →» вместо «Рассчитать цену наклеек».
-    ViewData["BottomBar"] = new PrintABC.Utils.BottomBarModel(L["bar_order"].Value, isRtl ? "←" : "→");
-
     // М4: значения по умолчанию (100 × 70 см, с люверсами, 1 шт. = 165 ₪) видны и до загрузки JS.
     var defSummary = L["summary_line"].Value.Replace("{w}", "100").Replace("{h}", "70")
         .Replace("{finish}", L["sum_fin_e"].Value).Replace("{qty}", "1");
@@ -143,9 +140,6 @@
         // В1: в иврите LRM вокруг цены, иначе ₪ встаёт слева («₪ 165»). Как Helpers.Money на сервере.
         const money = p => isRtl ? "\u200E" + p + " ₪\u200E" : p + " ₪";
         const fill = (s, o) => Object.entries(o).reduce((a, [k, v]) => a.replaceAll("{" + k + "}", v), s);
-        // Б1: нижняя панель телефона (её выводит _BottomBar при ViewData["BottomBar"]).
-        const barTotal = document.querySelector("[data-bar-total]");
-        const barOk = document.querySelector("[data-bar-ok]");
         const calc = document.getElementById("bn-calc");
         const rates = {
             print: Number(calc.dataset.printM2),
@@ -284,14 +278,10 @@
                 .replace("{qty}", sel.qty);
         }
 
-        // Кнопка «Заказать в WhatsApp» и кнопка нижней панели всегда ведут на одну ссылку.
-        // При ошибке ввода обе неактивны: без href и с aria-disabled.
+        // Кнопка «Заказать в WhatsApp». При ошибке ввода неактивна: без href и с aria-disabled.
         function setOrder(href) {
-            [whatsappButton, barOk].forEach(a => {
-                if (!a) return;
-                if (href) { a.href = href; a.removeAttribute("aria-disabled"); }
-                else { a.removeAttribute("href"); a.setAttribute("aria-disabled", "true"); }
-            });
+            if (href) { whatsappButton.href = href; whatsappButton.removeAttribute("aria-disabled"); }
+            else { whatsappButton.removeAttribute("href"); whatsappButton.setAttribute("aria-disabled", "true"); }
         }
 
         function updateWhatsappLink(sel, unit, total) {
@@ -336,7 +326,6 @@
                 areaText.textContent = "—"; // М5: при любой ошибке площадь «—»
                 unitPrice.textContent = "—";
                 totalPrice.textContent = "—";
-                if (barTotal) barTotal.textContent = "—";
                 updateWhatsappLink(sel, null, null);
                 return;
             }
@@ -346,7 +335,6 @@
             areaText.textContent = getAreaText(sel);
             unitPrice.textContent = money(unit);
             totalPrice.textContent = money(total);
-            if (barTotal) barTotal.textContent = money(total);
             updateWhatsappLink(sel, unit, total);
             save(sel);
         }

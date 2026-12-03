@@ -14,8 +14,6 @@ const EXP = { 1: 280, 2: 540, 3: 750 };
     const state = () => p.evaluate(() => ({
       q: document.querySelector('#ru-calc input[name="qty"]:checked').value,
       total: document.getElementById('ru-total').textContent,
-      bar: (document.querySelector('[data-bar-total]') || {}).textContent,
-      barHref: (document.querySelector('[data-bar-ok]') || {}).href,
       wa: document.getElementById('ru-next').href,
       ask: [...document.querySelectorAll('.calc__ask')].map(a => a.href)
     }));
@@ -23,8 +21,6 @@ const EXP = { 1: 280, 2: 540, 3: 750 };
       const s = await state(); const money = LRM + EXP[n] + ' ₪' + LRM;
       ok(s.q === String(n), `${lang} ${w} ${tag}: q=${s.q}, ждали ${n}`);
       ok(s.total === money, `${lang} ${w} ${tag}: итог ${JSON.stringify(s.total)}`);
-      ok(s.bar === money, `${lang} ${w} ${tag}: панель ${JSON.stringify(s.bar)}`);
-      ok(s.barHref === s.wa, `${lang} ${w} ${tag}: ссылка панели ≠ кнопке`);
       const msg = decodeURIComponent(s.wa.split('text=')[1]);
       ok(msg.includes(money) && msg.split('\n').length === 6, `${lang} ${w} ${tag}: текст WhatsApp\n${msg}`);
       ok(s.ask.every(h => h.startsWith('https://api.whatsapp.com/send/?phone=972508494172')), `${lang} ${w} ${tag}: ссылки «Вопрос/больше 3» не api.whatsapp.com`);

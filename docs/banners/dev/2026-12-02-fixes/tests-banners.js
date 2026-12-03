@@ -16,16 +16,16 @@ for(const lang of ['he','ru']){
   await p.evaluate(()=>sessionStorage.clear());await p.goto(url);
   if(w!==null){await p.fill('#bn-w',w);await p.fill('#bn-h',h);await p.click(`label:has(input[name=fin][value=${f}])`);await p.fill('#bn-q',q);await p.locator('#bn-q').blur();await p.locator('#bn-w').focus();await p.locator('#bn-w').blur();}
   const r=await p.evaluate(()=>({unit:document.querySelector('#bn-unit').textContent,total:document.querySelector('#bn-total').textContent,area:document.querySelector('#bn-area').textContent,
-   bar:document.querySelector('[data-bar-total]').textContent,barHref:document.querySelector('[data-bar-ok]').getAttribute('href'),next:document.querySelector('#bn-next').getAttribute('href'),
-   nextDis:document.querySelector('#bn-next').getAttribute('aria-disabled'),barDis:document.querySelector('[data-bar-ok]').getAttribute('aria-disabled'),
+   next:document.querySelector('#bn-next').getAttribute('href'),
+   nextDis:document.querySelector('#bn-next').getAttribute('aria-disabled'),
    err:[...document.querySelectorAll('.field__error:not([hidden]) [data-err]')].map(e=>e.textContent).join('|'),big:document.querySelector('#bn-big').hidden?null:document.querySelector('#bn-big').getAttribute('href')}));
   let ok;
   const M=n=>lang=='he'?'‎'+n+' ₪‎':n+' ₪';
-  if(typeof u=='number') ok=r.unit==M(u)&&r.total==M(tot)&&r.bar==M(tot)&&r.next&&r.next==r.barHref&&!r.err;
-  else ok=r.total=='—'&&r.area=='—'&&r.bar=='—'&&r.next===null&&r.barHref===null&&r.nextDis=='true'&&r.barDis=='true'&&r.err.length>0&&(u!='err_max'||(r.big&&r.big.includes('%')));
+  if(typeof u=='number') ok=r.unit==M(u)&&r.total==M(tot)&&r.next&&!r.err;
+  else ok=r.total=='—'&&r.area=='—'&&r.next===null&&r.nextDis=='true'&&r.err.length>0&&(u!='err_max'||(r.big&&r.big.includes('%')));
   if(!ok)fail++;
-  log.push(`${lang} ${id} ${ok?'OK':'FAIL'} unit=${JSON.stringify(r.unit)} total=${JSON.stringify(r.total)} bar=${JSON.stringify(r.bar)} err=${r.err}`);
-  if(['T01','T02','T11'].includes(id)) log.push('  WA: '+decodeURIComponent(r.next.split('text=')[1]).replace(/\n/g,' ⏎ ')+'\n  bar==next '+(r.next==r.barHref));
+  log.push(`${lang} ${id} ${ok?'OK':'FAIL'} unit=${JSON.stringify(r.unit)} total=${JSON.stringify(r.total)} err=${r.err}`);
+  if(['T01','T02','T11'].includes(id)) log.push('  WA: '+decodeURIComponent(r.next.split('text=')[1]).replace(/\n/g,' ⏎ '));
   if(id=='T14') log.push('  BIG: '+decodeURIComponent(r.big.split('text=')[1]));
  }
  // T18b F5
@@ -55,5 +55,5 @@ for(const lang of ['he','ru']){
  await ctx.close();
 }
 // stickers bar unchanged
-const p4=await b.newPage({viewport:{width:390,height:900}});await p4.goto(BASE+'stickers');log.push('stickers bar: '+await p4.evaluate(()=>document.querySelector('.bottom-bar').innerText.replace(/\s+/g,' ')+' '+[...document.querySelectorAll('.bottom-bar a')].map(a=>a.getAttribute('href')).join(' ')));
+const p4=await b.newPage({viewport:{width:390,height:900}});await p4.goto(BASE+'stickers');for(const u of ['','ru','ru/envelopes','rollup']){await p4.goto(BASE+u);log.push(u+' bar: '+await p4.evaluate(()=>document.querySelector('.bottom-bar').innerText.replace(/\s+/g,' ')+' '+[...document.querySelectorAll('.bottom-bar a')].map(a=>a.getAttribute('href')).join(' ')))}await p4.goto(BASE+'stickers');log.push('stickers bar: '+await p4.evaluate(()=>document.querySelector('.bottom-bar').innerText.replace(/\s+/g,' ')+' '+[...document.querySelectorAll('.bottom-bar a')].map(a=>a.getAttribute('href')).join(' ')));
 console.log(log.join('\n'));console.log('FAIL',fail);await b.close();})();

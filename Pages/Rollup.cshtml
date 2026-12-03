@@ -6,8 +6,6 @@
     ViewData["MetaDescription"] = L["meta_description"];
 
     var isRtl = CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft;
-    // Б1: нижняя панель телефона «Итого … | Заказать →» (общий _BottomBar, PR #22).
-    ViewData["BottomBar"] = new PrintABC.Utils.BottomBarModel(L["bar_order"].Value, isRtl ? "←" : "→");
 }
 
 <div class="container page-head">
@@ -115,9 +113,6 @@
         const sumText = document.querySelector("#ru-calc [data-summary]");
         const totalPrice = document.getElementById("ru-total");
         const whatsappButton = document.getElementById("ru-next");
-        // Б1: нижняя панель телефона (её выводит _BottomBar при ViewData["BottomBar"]).
-        const barTotal = document.querySelector("[data-bar-total]");
-        const barOk = document.querySelector("[data-bar-ok]");
 
         // В2: в иврите LRM вокруг «280 ₪», иначе ₪ встаёт слева. То же, что Helpers.Money.
         function money(p) { return isRtl ? "\u200E" + p + " ₪\u200E" : p + " ₪"; }
@@ -134,8 +129,6 @@
             const msg = [T.hello, T.size, T.kit, fill(T.qty, n, price), fill(T.price, n, price), T.file].join("\n");
             const href = whatsappUrl + encodeURIComponent(msg);
             whatsappButton.href = href;
-            if (barTotal) barTotal.textContent = price;
-            if (barOk) barOk.href = href;
             // В4: выбор сохраняется для кнопки «Назад» и F5.
             try { sessionStorage.setItem(KEY, n); } catch (e) { }
         }
