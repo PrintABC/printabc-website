@@ -438,4 +438,7 @@
   <data name="order_minimum_hint" xml:space="preserve">
     <value>מינימום הזמנה — 118 ₪ כולל מע״מ</value>
   </data>
+  <data name="error_qty_max" xml:space="preserve">
+    <value>הכמות שהוזנה גדולה מדי</value>
+  </data>
 </root>

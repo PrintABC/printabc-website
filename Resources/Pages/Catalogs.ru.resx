@@ -438,4 +438,7 @@
   <data name="order_minimum_hint" xml:space="preserve">
     <value>Минимальный заказ 118 ₪ с НДС</value>
   </data>
+  <data name="error_qty_max" xml:space="preserve">
+    <value>Введённое количество слишком большое.</value>
+  </data>
 </root>
