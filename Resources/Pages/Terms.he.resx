@@ -235,7 +235,10 @@
     <value>14. פרטיות ונגישות</value>
   </data>
   <data name="s14_privacy" xml:space="preserve">
-    <value>איסוף המידע והשימוש בו מתוארים בעמוד ״מדיניות פרטיות״.</value>
+    <value>איסוף המידע והשימוש בו מתוארים בעמוד</value>
+  </data>
+  <data name="s14_privacy_link" xml:space="preserve">
+    <value>מדיניות פרטיות</value>
   </data>
   <data name="s14_access" xml:space="preserve">
     <value>מידע על הנגישות של האתר והעסק נמצא בעמוד</value>

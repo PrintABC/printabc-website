@@ -238,7 +238,10 @@
     <value>14. Конфиденциальность и доступность</value>
   </data>
   <data name="s14_privacy" xml:space="preserve">
-    <value>Как мы собираем и используем данные — на странице «Политика конфиденциальности».</value>
+    <value>Как мы собираем и используем данные — на странице</value>
+  </data>
+  <data name="s14_privacy_link" xml:space="preserve">
+    <value>Политика конфиденциальности</value>
   </data>
   <data name="s14_access" xml:space="preserve">
     <value>О доступности сайта и пункта выдачи — на странице</value>
