@@ -223,7 +223,7 @@
             controller?.abort();
             controller = new AbortController();
             try {
-                if (!response.ok) throw new Error('HTTP ' + response.status);
+                
                 const response = await fetch('?handler=Calculate', {
                     method: 'POST',
                     headers: {
@@ -232,6 +232,8 @@
                     body: new FormData(form),
                     signal: controller.signal
                 });
+
+                if (!response.ok) throw new Error('HTTP ' + response.status);
 
                 if (response.ok) {
                     hideAllErrors();
