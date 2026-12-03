@@ -144,6 +144,9 @@
   <data name="pinkasim" xml:space="preserve">
     <value>Бухгалтерские книжки</value>
   </data>
+  <data name="privacy" xml:space="preserve">
+    <value>Политика конфиденциальности</value>
+  </data>
   <data name="rollup" xml:space="preserve">
     <value>Ролл-апы</value>
   </data>
