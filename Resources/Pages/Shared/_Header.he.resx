@@ -186,4 +186,10 @@
   <data name="pinkasim" xml:space="preserve">
     <value>פנקסים</value>
   </data>
+  <data name="envelopes" xml:space="preserve">
+    <value>מעטפות</value>
+  </data>
+  <data name="rollups" xml:space="preserve">
+    <value>רול-אפים</value>
+  </data>
 </root>
