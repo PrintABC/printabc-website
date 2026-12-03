@@ -181,7 +181,7 @@
     <value>Высота</value>
   </data>
   <data name="size_min_max" xml:space="preserve">
-    <value>Любой размер: минимум 1×1 см, максимум 31,5×46 см</value>
+    <value>Любой размер: минимум 1×1 см, максимум 31,5×45.8 см</value>
   </data>
   <data name="quantity" xml:space="preserve">
     <value>Тираж (шт.)</value>

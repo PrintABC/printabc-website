@@ -13,6 +13,7 @@ namespace PrintABC.Data
         public decimal? PriceExVatIls { get; set; }
         public decimal? VatIls { get; set; }
         public decimal? PriceIncVatIls { get; set; }
+        public decimal? UnitPriceIncVatIls { get; set; }
         public decimal? UnitPriceExVatIls { get; set; }
     }
 
