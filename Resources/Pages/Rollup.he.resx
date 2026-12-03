@@ -121,13 +121,13 @@
     <value>רול אפ ⁦85×200⁩ ס״מ בנתניה — דפוס ABC</value>
   </data>
   <data name="meta_description" xml:space="preserve">
-    <value>רול אפ ⁦85×200⁩ ס״מ כולל הדפסה ותיק: 280 ₪ כולל מע״מ, 3 יח׳ — 250 ₪ ליחידה. עד 3 ימי עבודה, איסוף עצמי בנתניה.</value>
+    <value>רול אפ ⁦85×200⁩ ס״מ כולל הדפסה ותיק: ‎280 ₪‎ כולל מע״מ, 3 יח׳ — ‎250 ₪‎ ליחידה. עד 3 ימי עבודה, איסוף עצמי בנתניה.</value>
   </data>
   <data name="rollup_header" xml:space="preserve">
     <value>רול אפ</value>
   </data>
   <data name="rollup_description" xml:space="preserve">
-    <value>רול אפ ⁦85×200⁩ ס״מ · מתקן, הדפסה ותיק · החל מ-250 ₪ ליחידה · מחירים כולל מע״מ</value>
+    <value>רול אפ ⁦85×200⁩ ס״מ · מתקן, הדפסה ותיק · החל מ-‎250 ₪‎ ליחידה · מחירים כולל מע״מ</value>
   </data>
   <data name="rollup_img_alt" xml:space="preserve">
     <value>רול אפ ⁦85×200⁩ ס״מ שהודפס בדפוס ABC</value>
@@ -205,7 +205,7 @@
     <value>איסוף עצמי בלבד: רח׳ שטמפפר 5, נתניה — ללא תשלום. אין משלוחים.</value>
   </data>
   <data name="pay" xml:space="preserve">
-    <value>תשלום באיסוף: מזומן, אשראי, Bit או העברה בנקאית</value>
+    <value>תשלום באיסוף: מזומן, אשראי, Bit, PayBox או העברה בנקאית</value>
   </data>
   <data name="after_order" xml:space="preserve">
     <value>מה קורה אחרי ההזמנה</value>
