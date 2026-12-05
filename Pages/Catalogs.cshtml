@@ -540,7 +540,18 @@
         setSend(false);
         const recalc = debounce(triggerCalculation, 300);
         form.addEventListener('input', updateUIElements);
+        //while the new price is being calculated the old link must not be clickable (TZ §4)
+        form.addEventListener('input', setPending);
         form.addEventListener('input', recalc);
+
+        function setPending() {
+            setSend(false);
+            document.getElementById('calc-next').href = '#';
+            totalOutput.closest('.price-box').classList.add('price-box--pending');
+        }
+        function clearPending() {
+            totalOutput.closest('.price-box').classList.remove('price-box--pending');
+        }
 
         let controller;
 
@@ -557,6 +568,7 @@
                     signal: controller.signal
                 });
 
+                clearPending();
                 if (response.ok) {
                     hideAllErrors();
                     const result = await response.json();
@@ -589,8 +601,17 @@
                         }
                     }
                 }
+                else {
+                    //server error (500 etc.): no price, no link
+                    setSend(false);
+                    totalOutput.textContent = '—';
+                    unitOutput.textContent = '—';
+                }
             }
             catch (error) {
+                //aborted by a newer request: the newer one will update the box
+                if (error.name === 'AbortError') return;
+                clearPending();
                 setSend(false);
                 totalOutput.textContent = '—';
                 unitOutput.textContent = '—';
