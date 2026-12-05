@@ -1,0 +1,88 @@
+﻿@page "/Order-terms"
+@model PrintABC.Pages.Order_termsModel
+@{
+    ViewData["Title"] = L["meta_title"];
+    ViewData["MetaDescription"] = L["meta_description"];
+}
+
+<div class="container page-head">
+    <h1>@L["h1"]</h1>
+    <p>@L["intro"]</p>
+</div>
+
+<div class="container legal">
+    <section aria-labelledby="ot-how">
+        <h2 id="ot-how">@L["s1_title"]</h2>
+        <ol>
+            <li>@L["s1_1"]</li>
+            <li>@L["s1_2"]</li>
+            <li>@L["s1_3"]</li>
+            <li>@L["s1_4"]</li>
+        </ol>
+        <p><a href="/terms#tos-3">@L["more"]</a></p>
+    </section>
+
+    <section aria-labelledby="ot-file">
+        <h2 id="ot-file">@L["s2_title"]</h2>
+        <ul>
+            <li>@L["s2_1"]</li>
+            <li>@L["s2_2"]</li>
+            <li>@L["s2_3"]</li>
+            <li>@L["s2_4"]</li>
+            <li>@L["s2_5"]</li>
+        </ul>
+        <p><a href="/terms#tos-5">@L["more"]</a></p>
+    </section>
+
+    <section aria-labelledby="ot-price">
+        <h2 id="ot-price">@L["s3_title"]</h2>
+        <ul>
+            <li>@L["s3_1"]</li>
+            <li>@L["s3_2"]</li>
+            <li>@L["s3_3"]</li>
+            <li>@L["s3_4"]</li>
+        </ul>
+        <p><a href="/terms#tos-4">@L["more"]</a></p>
+    </section>
+
+    <section aria-labelledby="ot-time">
+        <h2 id="ot-time">@L["s4_title"]</h2>
+        <ul>
+            <li>@L["s4_1"]</li>
+            <li>@L["s4_2"]</li>
+            <li>@L["s4_3"]</li>
+        </ul>
+        <p><a href="/terms#tos-7">@L["more"]</a></p>
+    </section>
+
+    <section aria-labelledby="ot-pickup">
+        <h2 id="ot-pickup">@L["s5_title"]</h2>
+        <ul>
+            <li>@L["s5_1"]</li>
+            <li>@L["s5_2"]</li>
+            <li>@L["s5_3"]</li>
+            <li>@L["s5_4"]</li>
+        </ul>
+        <p><a href="/terms#tos-8">@L["more"]</a></p>
+    </section>
+
+    <section aria-labelledby="ot-cancel">
+        <h2 id="ot-cancel">@L["s6_title"]</h2>
+        <ul>
+            <li>@L["s6_1"]</li>
+            <li>@L["s6_2"]</li>
+        </ul>
+        <p><a href="/terms#tos-10">@L["more"]</a></p>
+    </section>
+
+    <section aria-labelledby="ot-defect">
+        <h2 id="ot-defect">@L["s7_title"]</h2>
+        <ul>
+            <li>@L["s7_1"]</li>
+            <li>@L["s7_2"]</li>
+            <li>@L["s7_3"]</li>
+            <li>@L["s7_4"]</li>
+        </ul>
+        <p><a href="/terms#tos-11">@L["more"]</a></p>
+    </section>
+</div>

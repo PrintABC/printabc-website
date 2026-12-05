@@ -156,4 +156,7 @@
   <data name="terms" xml:space="preserve">
     <value>תנאי שימוש</value>
   </data>
+  <data name="order-terms" xml:space="preserve">
+    <value>תנאי הזמנה</value>
+  </data>
 </root>
