@@ -193,7 +193,7 @@
     <value>Минимальный размер — 1×1 см.</value>
   </data>
   <data name="error_max_size" xml:space="preserve">
-    <value>Максимальный размер — 31,0×45.8 см (для круга — диаметр до 31,0 см).</value>
+    <value>Максимальный размер — 31,0×45,8 см (для круга — диаметр до 31,0 см).</value>
   </data>
   <data name="error_whole_number" xml:space="preserve">
     <value>Введите тираж целым числом.</value>
@@ -238,10 +238,10 @@
     <value>Форматы: PDF, PNG или JPEG</value>
   </data>
   <data name="file_resolution" xml:space="preserve">
-    <value>Разрешение: [300] dpi в размере печати</value>
+    <value>Разрешение: 300 dpi в размере печати</value>
   </data>
   <data name="file_bleeds" xml:space="preserve">
-    <value>Вылеты (bleed) [2] мм с каждой стороны</value>
+    <value>Вылеты (bleed) 2 мм с каждой стороны</value>
   </data>
   <data name="file_contour" xml:space="preserve">
     <value>Для фигурных наклеек — контур реза отдельным слоем (CutContour)</value>
@@ -262,7 +262,7 @@
     <value>Отправляете макет в WhatsApp</value>
   </data>
   <data name="send_file_description" xml:space="preserve">
-    <value>Кнопка «Заказать в WhatsApp» откроет чат с готовым текстом заказа. Отправьте его и прикрепите файл через 📎 → «Документ» (PDF, PNG или JPEG).</value>
+    <value>PDF, PNG или JPEG — пришлите файлом в WhatsApp после сообщения.</value>
   </data>
   <data name="approve_sample" xml:space="preserve">
     <value>Подтверждаете заказ</value>
@@ -316,7 +316,7 @@
     <value>Нарезка: {0}</value>
   </data>
   <data name="msg_price" xml:space="preserve">
-    <value>Цена: {0} с НДС</value>
+    <value>Цена: {0} ₪ с НДС</value>
   </data>
   <data name="msg_file_whatsapp" xml:space="preserve">
     <value>Файл макета пришлю следом через %0a %F0%9F%93%8E%20 → «Документ» (не «Галерея»).</value>

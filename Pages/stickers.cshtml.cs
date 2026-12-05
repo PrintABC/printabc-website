@@ -44,6 +44,17 @@ namespace PrintABC.Pages
 
         public IActionResult OnPostCalculate()
         {
+            //only validate the size fields of the selected shape
+            if (Shape == ShapeType.Circle)
+            {
+                ModelState.Remove(nameof(WidthCm));
+                ModelState.Remove(nameof(HeightCm));
+            }
+            else
+            {
+                ModelState.Remove(nameof(DiameterCm));
+            }
+
             if (!ModelState.IsValid)
             {
                 var key = ModelState.Where(kv => kv.Value!.Errors.Count > 0)

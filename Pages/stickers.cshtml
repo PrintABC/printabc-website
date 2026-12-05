@@ -196,13 +196,13 @@
         }
 
         function updateShapeUI(selectedShape) {
-            if (selectedShape === 'circle') {
-                sizeRound.hidden = false;
-                sizeRect.hidden = true;
-            } else {
-                sizeRound.hidden = true;
-                sizeRect.hidden = false;
-            }
+            const isCircle = selectedShape === 'circle';
+            sizeRound.hidden = !isCircle;
+            sizeRect.hidden = isCircle;
+            
+            document.getElementById('calc-d').disabled = !isCircle;
+            document.getElementById('calc-w').disabled = isCircle;
+            document.getElementById('calc-h').disabled = isCircle;
         }
 
         setSend(false);
