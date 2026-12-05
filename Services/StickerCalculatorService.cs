@@ -40,6 +40,7 @@ namespace PrintABC.Services
         private const decimal VatRate = 0.18m;
         private const decimal MaxAutoPriceIncVatIls = 1000m;
         private const decimal SingleCutSurchargeIls = 20m;
+        const decimal MinSizeMm = 10m;
 
         private static readonly Dictionary<StickerMaterial, MaterialSpec> Materials = new()
         {
@@ -68,8 +69,8 @@ namespace PrintABC.Services
             }
 
             bool sizeOk = request.Shape == ShapeType.Circle
-                ? request.DiameterMm >= 1m
-                : request.WidthMm >= 1m && request.HeightMm >= 1m;
+                ? request.DiameterMm >= MinSizeMm
+                : request.WidthMm >= MinSizeMm && request.HeightMm >= MinSizeMm;
             if (!sizeOk) return ValidationError("size");
 
 

@@ -181,7 +181,7 @@
     <value>גובה</value>
   </data>
   <data name="size_min_max" xml:space="preserve">
-    <value>כל גודל: מינימום 1×1 ס״מ, מקסימום 31.5×45.8 ס״מ</value>
+    <value>כל גודל: מינימום 1×1 ס״מ, מקסימום 31.0×45.8 ס״מ</value>
   </data>
   <data name="quantity" xml:space="preserve">
     <value>כמות (יח׳)</value>
@@ -190,7 +190,7 @@
     <value>כל כמות שתרצו. סכום הזמנה באתר: 118–1,000 ₪ כולל מע״מ.</value>
   </data>
   <data name="error_min_size" xml:space="preserve">
-    <value>הגודל המינימלי הוא 1×1 מ״מ.</value>
+    <value>הגודל המינימלי הוא 1×1 ס״מ.</value>
   </data>
   <data name="error_max_size" xml:space="preserve">
     <value>הגודל המקסימלי הוא 31.0×45.8 ס״מ (בעיגול — קוטר עד 31.0 ס״מ).</value>

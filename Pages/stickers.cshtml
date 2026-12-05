@@ -205,20 +205,30 @@
             }
         }
 
+        setSend(false);
+        const recalc = debounce(triggerCalculation, 300);
+
         shapeRadios.forEach(radio => {
             radio.addEventListener('change', (e) => {
+                setSend(false);
+                totalOutput.textContent = "…";
+                unitOutput.textContent = "…";
                 if (e.target.checked) {
                     updateShapeUI(e.target.dataset.shape);
                     triggerCalculation();
                 }
             });
         });
+        
+        form.addEventListener('input', () => {
+            setSend(false);
+            totalOutput.textContent = "…";
+            unitOutput.textContent = "…";
+            recalc();
+        });
 
-        setSend(false);
-        const recalc = debounce(triggerCalculation, 300);
-        form.addEventListener('input', recalc);
+
         let controller;
-
         async function triggerCalculation() {
             controller?.abort();
             controller = new AbortController();
