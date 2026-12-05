@@ -208,11 +208,16 @@
         setSend(false);
         const recalc = debounce(triggerCalculation, 300);
 
+        function invalidate() {
+            controller?.abort();
+            setSend(false);
+            totalOutput.textContent = "…";
+            unitOutput.textContent = "…";
+        }
+
         shapeRadios.forEach(radio => {
             radio.addEventListener('change', (e) => {
-                setSend(false);
-                totalOutput.textContent = "…";
-                unitOutput.textContent = "…";
+                invalidate();
                 if (e.target.checked) {
                     updateShapeUI(e.target.dataset.shape);
                     triggerCalculation();
@@ -221,9 +226,7 @@
         });
         
         form.addEventListener('input', () => {
-            setSend(false);
-            totalOutput.textContent = "…";
-            unitOutput.textContent = "…";
+            invalidate();
             recalc();
         });
 
@@ -245,31 +248,29 @@
 
                 if (!response.ok) throw new Error('HTTP ' + response.status);
 
-                if (response.ok) {
-                    hideAllErrors();
+                hideAllErrors();
+                const result = await response.json();
+                const targetError = (result.data.errorCode) ? form.querySelector(`[data-error="${result.data.errorCode}"]`) : null;
 
-                    const result = await response.json();
-                    const targetError = (result.data.errorCode) ? form.querySelector(`[data-error="${result.data.errorCode}"]`) : null;
+                if (targetError) {
+                    targetError.hidden = false; //unhide the correct error message
+                    markFields(result.data.errorCode);
 
-                    if (targetError) {
-                        targetError.hidden = false; //unhide the correct error message
-                        markFields(result.data.errorCode);
-
-                        //disable "next" button and clear price outputs
-                        setSend(false);
-                        totalOutput.textContent = '—';
-                        unitOutput.textContent = '—';
-                    }
-                    else {
-                        //valid results, no errors
-                        document.getElementById('calc-next').href = result.wpmessage;
-                        setSend(true);
-                        totalOutput.textContent = result.data.priceIncVatIls + '₪';
-                        unitOutput.textContent = result.data.unitPriceIncVatIls;
-                    }
+                    //disable "next" button and clear price outputs
+                    setSend(false);
+                    totalOutput.textContent = '—';
+                    unitOutput.textContent = '—';
+                }
+                else {
+                    //valid results, no errors
+                    document.getElementById('calc-next').href = result.wpmessage;
+                    setSend(true);
+                    totalOutput.textContent = result.data.priceIncVatIls + '₪';
+                    unitOutput.textContent = result.data.unitPriceIncVatIls;
                 }
             }
             catch (error) {
+                if (error.name === 'AbortError') return;
                 setSend(false);
                 totalOutput.textContent = '—';
                 unitOutput.textContent = '—';
