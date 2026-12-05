@@ -1,0 +1,146 @@
+﻿@page "/File-requirements"
+@model PrintABC.Pages.File_requirementsModel
+@using static PrintABC.Utils.Helpers
+@{
+    ViewData["Title"] = L["meta_title"];
+    ViewData["MetaDescription"] = L["meta_description"];
+}
+
+<div class="container page-head">
+    <h1>@L["h1"]</h1>
+    <p>@L["intro"]</p>
+</div>
+
+<div class="container legal">
+    <section aria-labelledby="fr-send">
+        <h2 id="fr-send">@L["s1_title"]</h2>
+        <ul>
+            <li>@L["s1_1"]</li>
+            <li>@L["s1_2"]</li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="fr-format">
+        <h2 id="fr-format">@L["s2_title"]</h2>
+        <ul>
+            <li>@L["s2_1"]</li>
+            <li>@L["s2_2"]</li>
+            <li>@L["s2_3"]</li>
+            <li>@L["s2_4"]</li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="fr-size">
+        <h2 id="fr-size">@L["s3_title"]</h2>
+        <ul>
+            <li>@L["s3_1"]</li>
+            <li>@L["s3_2"]</li>
+            <li>@L["s3_3"]</li>
+            <li>@L["s3_4"]</li>
+            <li>@L["s3_5"]</li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="fr-dpi">
+        <h2 id="fr-dpi">@L["s4_title"]</h2>
+        <ul>
+            <li>@L["s4_1"]</li>
+            <li>@L["s4_2"]</li>
+            <li>@L["s4_3"]</li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="fr-color">
+        <h2 id="fr-color">@L["s5_title"]</h2>
+        <ul>
+            <li>@L["s5_1"]</li>
+            <li>@L["s5_2"]</li>
+            <li>@L["s5_3"]</li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="fr-table">
+        <h2 id="fr-table">@L["s6_title"]</h2>
+        <div class="price-table-wrap">
+            <table class="price-table">
+                <thead>
+                    <tr>
+                        <th scope="col">@L["col_product"]</th>
+                        <th scope="col">@L["col_format"]</th>
+                        <th scope="col">@L["col_bleed"]</th>
+                        <th scope="col">@L["col_dpi"]</th>
+                        <th scope="col">@L["col_note"]</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">@L["r1_name"]</th>
+                        <td>@L["r1_format"]</td>
+                        <td>@L["r1_bleed"]</td>
+                        <td>@L["r1_dpi"]</td>
+                        <td>@L["r1_note"]</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">@L["r2_name"]</th>
+                        <td>@L["r2_format"]</td>
+                        <td>@L["r2_bleed"]</td>
+                        <td>@L["r2_dpi"]</td>
+                        <td>@L["r2_note"]</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">@L["r3_name"]</th>
+                        <td>@L["r3_format"]</td>
+                        <td>@L["r3_bleed"]</td>
+                        <td>@L["r3_dpi"]</td>
+                        <td>@L["r3_note"]</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">@L["r4_name"]</th>
+                        <td>@L["r4_format"]</td>
+                        <td>@L["r4_bleed"]</td>
+                        <td>@L["r4_dpi"]</td>
+                        <td>@L["r4_note"]</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">@L["r5_name"]</th>
+                        <td>@L["r5_format"]</td>
+                        <td>@L["r5_bleed"]</td>
+                        <td>@L["r5_dpi"]</td>
+                        <td>@L["r5_note"]</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">@L["r6_name"]</th>
+                        <td>@L["r6_format"]</td>
+                        <td>@L["r6_bleed"]</td>
+                        <td>@L["r6_dpi"]</td>
+                        <td>@L["r6_note"]</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">@L["r7_name"]</th>
+                        <td>@L["r7_format"]</td>
+                        <td>@L["r7_bleed"]</td>
+                        <td>@L["r7_dpi"]</td>
+                        <td>@L["r7_note"]</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">@L["r8_name"]</th>
+                        <td>@L["r8_format"]</td>
+                        <td>@L["r8_bleed"]</td>
+                        <td>@L["r8_dpi"]</td>
+                        <td>@L["r8_note"]</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section aria-labelledby="fr-ready">
+        <h2 id="fr-ready">@L["s7_title"]</h2>
+        <p>@L["s7_1"]</p>
+        <p>@L["s7_2"]</p>
+        <div class="hero__actions">
+            <a class="btn btn--primary" href="https://wa.me/@(PHONE_NUMBER)">WhatsApp <span class="ltr">050-849-4172</span></a>
+            <a class="btn btn--secondary" href="tel:+@(LANDLINE)"><span class="ltr">09-887-4680</span></a>
+        </div>
+    </section>
+</div>

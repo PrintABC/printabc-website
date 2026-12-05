@@ -315,9 +315,6 @@
   <data name="spiral_gap_description" xml:space="preserve">
     <value>Для спирали — ещё 8 мм от корешка без текста</value>
   </data>
-  <data name="file_not_ready_help" xml:space="preserve">
-    <value>Нет готового макета? Напишите нам — поможем подготовить.</value>
-  </data>
   <data name="file_address" xml:space="preserve">
     <value>Только самовывоз: ул. Штампфер 5, Нетания — бесплатно. Доставки нет.</value>
   </data>

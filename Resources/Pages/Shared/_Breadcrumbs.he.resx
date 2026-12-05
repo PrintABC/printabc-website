@@ -156,4 +156,7 @@
   <data name="terms" xml:space="preserve">
     <value>תנאי שימוש</value>
   </data>
+  <data name="file-requirements" xml:space="preserve">
+    <value>דרישות לקבצים</value>
+  </data>
 </root>

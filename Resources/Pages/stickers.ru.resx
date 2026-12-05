@@ -246,9 +246,6 @@
   <data name="file_contour" xml:space="preserve">
     <value>Для фигурных наклеек — контур реза отдельным слоем (CutContour)</value>
   </data>
-  <data name="file_not_ready_help" xml:space="preserve">
-    <value>Нет готового макета? Напишите нам — поможем подготовить.</value>
-  </data>
   <data name="after_order" xml:space="preserve">
     <value>Что происходит после заказа</value>
   </data>

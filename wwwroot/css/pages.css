@@ -1342,6 +1342,12 @@
         list-style: decimal;
     }
 
+    /* Wide table inside a legal page scrolls in its own box (File-requirements) */
+    .legal .price-table-wrap {
+        align-self: stretch;
+        max-width: 100%;
+    }
+
 
 .order-note {
     display: flex;
