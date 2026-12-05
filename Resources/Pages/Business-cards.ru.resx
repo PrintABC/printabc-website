@@ -208,7 +208,7 @@
     <value>Вопрос? Напишите в WhatsApp</value>
   </data>
   <data name="file_types" xml:space="preserve">
-    <value>Форматы: PDF, PNG или JPEG, до 100 МБ</value>
+    <value>Форматы: PDF, PNG или JPEG</value>
   </data>
   <data name="file_resolution" xml:space="preserve">
     <value>Разрешение: [300] dpi в размере печати</value>
@@ -241,7 +241,7 @@
     <value>Выбираете и считаете</value>
   </data>
   <data name="send_file" xml:space="preserve">
-    <value>Загружаете макет</value>
+    <value>Отправляете макет в WhatsApp</value>
   </data>
   <data name="approve_sample" xml:space="preserve">
     <value>Утверждаете пробу</value>
@@ -250,7 +250,7 @@
     <value>Забираете в типографии</value>
   </data>
   <data name="send_file_description" xml:space="preserve">
-    <value>PDF, PNG или JPEG до 100 МБ. Подтверждение придёт на e-mail.</value>
+    <value>Кнопка «Заказать в WhatsApp» откроет чат с готовым текстом заказа. Отправьте его и прикрепите файл через 📎 → «Документ» (PDF, PNG или JPEG).</value>
   </data>
   <data name="pick_calculate_description" xml:space="preserve">
     <value>Продукт и параметры — цена с НДС сразу.</value>

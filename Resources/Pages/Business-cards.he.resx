@@ -208,7 +208,7 @@
     <value>שאלה? כתבו לנו ב-WhatsApp</value>
   </data>
   <data name="file_types" xml:space="preserve">
-    <value>קבצים: PDF, PNG או JPEG, עד 100MB</value>
+    <value>קבצים: PDF, PNG או JPEG</value>
   </data>
   <data name="file_resolution" xml:space="preserve">
     <value>רזולוציה: [300] dpi בגודל ההדפסה</value>
@@ -241,7 +241,7 @@
     <value>בוחרים ומחשבים</value>
   </data>
   <data name="send_file" xml:space="preserve">
-    <value>מעלים קובץ ושולחים</value>
+    <value>שולחים את הקובץ בוואטסאפ</value>
   </data>
   <data name="approve_sample" xml:space="preserve">
     <value>מאשרים הדפסת ניסיון</value>
@@ -250,7 +250,7 @@
     <value>אוספים מבית הדפוס</value>
   </data>
   <data name="send_file_description" xml:space="preserve">
-    <value>PDF, PNG או JPEG עד 100MB. אישור הזמנה יגיע למייל.</value>
+    <value>הכפתור „להזמנה ב-WhatsApp" פותח צ'אט עם הודעת הזמנה מוכנה. שלחו אותה וצרפו את הקובץ דרך 📎 ← "מסמך" (PDF, PNG או JPEG).</value>
   </data>
   <data name="pick_calculate_description" xml:space="preserve">
     <value>בוחרים מוצר ופרמטרים ורואים מחיר כולל מע״מ.</value>
