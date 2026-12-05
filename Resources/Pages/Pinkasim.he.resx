@@ -162,10 +162,10 @@
   <data name="whatsapp_template" xml:space="preserve">
     <value>שלום! אני רוצה להזמין פנקסים.%0a
 סוג: {kind}%0a
-עותקים בסט: {copies}%0a
+מספר העתקים: {copies}%0a
 כמות: {qty}, 50 סטים בכל פנקס%0a
 מחיר: {price} ₪ כולל מע״מ%0a
-את קובץ ההדפסה אצרף בהודעה הבאה %0a📎 ← "מסמך", (לא "גלריה").</value>
+את קובץ ההדפסה אצרף בהודעה הבאה %0a📎 ← "מסמך" (לא "גלריה").</value>
   </data>
   <data name="wa_kind_a5" xml:space="preserve">
     <value>A5</value>
