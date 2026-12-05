@@ -268,7 +268,7 @@
     <value>Подтверждаете заказ</value>
   </data>
   <data name="approve_sample_description" xml:space="preserve">
-    <value>Проверим файл и пришлём в WhatsApp итоговую цену и, если нужно, макет или фото пробы. Печатаем только после вашего «מאשר/ת».</value>
+    <value>Проверим файл и пришлём в WhatsApp итоговую цену. Важно, как будет выглядеть печать? Бесплатно напечатаем пробу и пришлём фото. В печать — только после вашего «מאשר/ת».</value>
   </data>
   <data name="collect_order" xml:space="preserve">
     <value>Забираете в типографии</value>
