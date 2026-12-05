@@ -165,7 +165,8 @@
 Листов в комплекте: {copies}%0a
 Количество: {qty} по 50 комплектов%0a
 Цена: {price} ₪ с НДС%0a
-Файл макета пришлю следом через %0a📎 → «Документ» (не «Галерея»).</value>
+Начальный номер: %0a
+Файл макета пришлю следом через 📎 → «Документ» (не «Галерея»).</value>
   </data>
   <data name="wa_kind_a5" xml:space="preserve">
     <value>A5</value>
@@ -198,7 +199,7 @@
     <value>листа</value>
   </data>
   <data name="summary_line_a5" xml:space="preserve">
-    <value>{kind} · {copies} · {qty} по 50 комплектов</value>
+    <value>A5 · {copies} · {qty} по 50 комплектов</value>
   </data>
   <data name="total" xml:space="preserve">
     <value>Итого</value>
@@ -285,9 +286,9 @@
     <value>2 листа</value>
   </data>
   <data name="summary_line_sixes" xml:space="preserve">
-    <value>{kind} · {copies} · {qty} по 50 комплектов</value>
+    <value>Шестёрки · {copies} · {qty} по 50 комплектов</value>
   </data>
   <data name="summary_line_sixes_one" xml:space="preserve">
-    <value />
+    <value>Шестёрки · {copies} · 1 книжка по 50 комплектов</value>
   </data>
 </root>
