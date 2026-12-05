@@ -1,0 +1,38 @@
+﻿@page "/About"
+@model PrintABC.Pages.AboutModel
+@{
+    ViewData["Title"] = L["meta_title"];
+    ViewData["MetaDescription"] = L["meta_description"];
+}
+
+<div class="container page-head">
+    <h1>@L["h1"]</h1>
+    <p>@L["intro"]</p>
+</div>
+
+<div class="container legal">
+    <section aria-labelledby="about-print">
+        <h2 id="about-print" class="visually-hidden">@L["print_title"]</h2>
+        <p>@L["sheet_text"]</p>
+        <p>@L["wide_text"]</p>
+        <p>@L["service_text"]</p>
+    </section>
+
+    <section aria-labelledby="about-why">
+        <h2 id="about-why">@L["why_title"]</h2>
+        <ul>
+            <li>@L["why_1"]</li>
+            <li>@L["why_2"]</li>
+            <li>@L["why_3"]</li>
+        </ul>
+    </section>
+
+    <section aria-labelledby="about-contact">
+        <h2 id="about-contact" class="visually-hidden">@L["contact_title"]</h2>
+        <p>@L["contact_text"]</p>
+        <div class="hero__actions">
+            <a class="btn btn--primary" href="https://wa.me/@(PHONE_NUMBER)">WhatsApp <span class="ltr">050-849-4172</span></a>
+            <a class="btn btn--secondary" href="tel:+@(LANDLINE)"><span class="ltr">09-887-4680</span></a>
+        </div>
+    </section>
+</div>
