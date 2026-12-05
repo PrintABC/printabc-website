@@ -163,7 +163,7 @@
     <value>Заказ на сайте 24/7</value>
   </data>
   <data name="order_description" xml:space="preserve">
-    <value>Рассчитать, загрузить макет и отправить — даже вне рабочих часов.</value>
+    <value>Рассчитать, отправить заказ и макет в WhatsApp — даже вне рабочих часов.</value>
   </data>
   <data name="our_products" xml:space="preserve">
     <value>Наша продукция</value>
@@ -232,10 +232,10 @@
     <value>Как заказать</value>
   </data>
   <data name="approve_sample" xml:space="preserve">
-    <value>Утверждаете пробу</value>
+    <value>Подтверждаете заказ</value>
   </data>
   <data name="approve_sample_description" xml:space="preserve">
-    <value>Пришлём фото или видео в WhatsApp. Печатаем после одобрения.</value>
+    <value>Проверим файл и пришлём в WhatsApp итоговую цену. Важно, как будет выглядеть печать? Бесплатно напечатаем пробу и пришлём фото. В печать — только после вашего «מאשר/ת».</value>
   </data>
   <data name="collect_order" xml:space="preserve">
     <value>Забираете в типографии</value>
@@ -250,10 +250,10 @@
     <value>Продукт и параметры — цена с НДС сразу.</value>
   </data>
   <data name="send_file" xml:space="preserve">
-    <value>Загружаете макет</value>
+    <value>Отправляете макет в WhatsApp</value>
   </data>
   <data name="send_file_description" xml:space="preserve">
-    <value>PDF, PNG или JPEG до 100 МБ. Подтверждение придёт на e-mail.</value>
+    <value>Кнопка «Заказать в WhatsApp» откроет чат с готовым текстом заказа. Отправьте его и прикрепите файл через 📎 → «Документ» (PDF, PNG или JPEG).</value>
   </data>
   <data name="pay_line" xml:space="preserve">
     <value>Оплата вне сайта: наличные, карта, Bit или банковский перевод.</value>

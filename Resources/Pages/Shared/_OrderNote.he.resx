@@ -132,4 +132,7 @@
   <data name="privacy_link" xml:space="preserve">
     <value>מדיניות פרטיות</value>
   </data>
+  <data name="no_whatsapp" xml:space="preserve">
+    <value>אין לכם WhatsApp? כתבו לנו במייל או התקשרו, את הקובץ אפשר לשלוח במייל:</value>
+  </data>
 </root>

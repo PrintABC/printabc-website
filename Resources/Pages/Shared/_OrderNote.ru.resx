@@ -132,4 +132,7 @@
   <data name="privacy_link" xml:space="preserve">
     <value>Политика конфиденциальности</value>
   </data>
+  <data name="no_whatsapp" xml:space="preserve">
+    <value>Нет WhatsApp? Напишите на почту или позвоните, файл можно прислать письмом:</value>
+  </data>
 </root>

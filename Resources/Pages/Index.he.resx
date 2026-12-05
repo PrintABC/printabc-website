@@ -163,7 +163,7 @@
     <value>הזמנה באתר 24/7</value>
   </data>
   <data name="order_description" xml:space="preserve">
-    <value>מחשבים, מעלים קובץ ושולחים — גם מחוץ לשעות הפעילות.</value>
+    <value>מחשבים ושולחים הזמנה וקובץ בוואטסאפ — גם מחוץ לשעות הפעילות.</value>
   </data>
   <data name="our_products" xml:space="preserve">
     <value>המוצרים שלנו</value>
@@ -232,10 +232,10 @@
     <value>איך מזמינים</value>
   </data>
   <data name="approve_sample" xml:space="preserve">
-    <value>מאשרים הדפסת ניסיון</value>
+    <value>מאשרים את ההזמנה</value>
   </data>
   <data name="approve_sample_description" xml:space="preserve">
-    <value>נשלח צילום או וידאו ב-WhatsApp. מדפיסים אחרי האישור.</value>
+    <value>נבדוק את הקובץ ונשלח ב-WhatsApp מחיר סופי. חשוב לכם לראות איך ייראה הדפוס? נדפיס ניסיון ללא תשלום ונשלח צילום. מדפיסים רק אחרי שתשלחו „מאשר/ת".</value>
   </data>
   <data name="collect_order" xml:space="preserve">
     <value>אוספים מבית הדפוס</value>
@@ -250,10 +250,10 @@
     <value>בוחרים מוצר ופרמטרים ורואים מחיר כולל מע״מ.</value>
   </data>
   <data name="send_file" xml:space="preserve">
-    <value>מעלים קובץ ושולחים</value>
+    <value>שולחים את הקובץ בוואטסאפ</value>
   </data>
   <data name="send_file_description" xml:space="preserve">
-    <value>PDF, PNG או JPEG עד 100MB. אישור הזמנה יגיע למייל.</value>
+    <value>הכפתור „להזמנה ב-WhatsApp" פותח צ'אט עם הודעת הזמנה מוכנה. שלחו אותה וצרפו את הקובץ דרך 📎 ← "מסמך" (PDF, PNG או JPEG).</value>
   </data>
   <data name="pay_line" xml:space="preserve">
     <value>התשלום מחוץ לאתר: מזומן, כרטיס אשראי, Bit או העברה בנקאית.</value>

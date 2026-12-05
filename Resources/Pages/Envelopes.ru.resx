@@ -231,7 +231,7 @@
     <value>Оплата при получении: наличные, карта, Bit, PayBox или перевод</value>
   </data>
   <data name="file_1" xml:space="preserve">
-    <value>PDF, PNG или JPEG до 100 МБ, 300 dpi, в размер конверта</value>
+    <value>PDF, PNG или JPEG, 300 dpi, в размер конверта</value>
   </data>
   <data name="file_2" xml:space="preserve">
     <value>Ч/б заказ: цвета печатаются оттенками серого</value>
