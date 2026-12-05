@@ -91,6 +91,15 @@ namespace PrintABC
 
             app.UseHttpsRedirection();
 
+            // Тестовый адрес Cloud Run (*.run.app) не индексировать поисковиками.
+            // На боевом домене заголовка нет. Решение владельца 05.12.2026.
+            app.Use(async (ctx, next) =>
+            {
+                if (ctx.Request.Host.Host.EndsWith(".run.app", StringComparison.OrdinalIgnoreCase))
+                    ctx.Response.Headers["X-Robots-Tag"] = "noindex, nofollow";
+                await next();
+            });
+
             //app.Use(async (ctx, next) =>
             //{
             //    var h = ctx.Response.Headers;
