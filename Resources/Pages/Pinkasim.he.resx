@@ -165,13 +165,13 @@
 עותקים בסט: {copies}%0a
 כמות: {qty}, 50 סטים בכל פנקס%0a
 מחיר: {price} ₪ כולל מע״מ%0a
-את קובץ ההדפסה אשלח מיד דרך %0a📎 ← "מסמך" (לא "גלריה").</value>
+את קובץ ההדפסה אצרף בהודעה הבאה %0a📎 ← "מסמך", (לא "גלריה").</value>
   </data>
   <data name="wa_kind_a5" xml:space="preserve">
     <value>A5</value>
   </data>
   <data name="wa_kind_six" xml:space="preserve">
-    <value>שישיות (6 בדף A4, טופס 10.5×9.9 ס״מ)</value>
+    <value>שישיות (6 טפסים בדף A4, טופס 10.5 על 9.9 ס״מ)</value>
   </data>
   <data name="wa_copies_3" xml:space="preserve">
     <value>3 (לבן, ורוד, צהוב)</value>
@@ -279,15 +279,15 @@
     <value>שישיות (6 בדף A4)</value>
   </data>
   <data name="sum_copies_3" xml:space="preserve">
-    <value>מקור + 2 עותקים</value>
+    <value>3 העתקים (לבן, ורוד, צהוב)</value>
   </data>
   <data name="sum_copies_2" xml:space="preserve">
-    <value>מקור + עותק</value>
+    <value>2 העתקים (לבן, צהוב)</value>
   </data>
   <data name="summary_line_sixes" xml:space="preserve">
-    <value>{n} שישיות פנקסים בגודל (6 בדף A4), {copies}, 50 סטים בפנקס</value>
+    <value>{n} פנקסי שישיות (6 טפסים בדף A4), {copies}, 50 סטים בכל פנקס</value>
   </data>
   <data name="summary_line_sixes_one" xml:space="preserve">
-    <value>פנקס שישיות אחד בגודל (6 בדף A4), {copies}, 50 סטים בפנקס</value>
+    <value>פנקס שישיות אחד (6 טפסים בדף A4), {copies}, 50 סטים בפנקס</value>
   </data>
 </root>
