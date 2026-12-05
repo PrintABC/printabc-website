@@ -211,13 +211,10 @@
     <value>Форматы: PDF, PNG или JPEG</value>
   </data>
   <data name="file_resolution" xml:space="preserve">
-    <value>Разрешение: [300] dpi в размере печати</value>
+    <value>Разрешение: 300 dpi в размере печати</value>
   </data>
   <data name="file_bleeds" xml:space="preserve">
-    <value>Вылеты (bleed) [2] мм с каждой стороны</value>
-  </data>
-  <data name="file_not_ready_help" xml:space="preserve">
-    <value>Нет готового макета? Напишите нам — поможем подготовить.</value>
+    <value>Вылеты (bleed) 2 мм с каждой стороны</value>
   </data>
   <data name="file_address" xml:space="preserve">
     <value>Самовывоз: ул. Штампфер 5, Нетания — бесплатно</value>

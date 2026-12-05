@@ -1,0 +1,345 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="meta_title" xml:space="preserve">
+    <value>Требования к макетам для печати | PrintABC</value>
+  </data>
+  <data name="meta_description" xml:space="preserve">
+    <value>Требования к файлам для печати: PDF, PNG или JPEG, 300 dpi, вылеты 2–3 мм, CMYK. Таблица по продуктам и как прислать файл в WhatsApp.</value>
+  </data>
+  <data name="h1" xml:space="preserve">
+    <value>Требования к макетам для печати</value>
+  </data>
+  <data name="intro" xml:space="preserve">
+    <value>Перед отправкой проверьте, подходит ли ваш файл для печати: формат, размер, вылеты, разрешение и цвет.</value>
+  </data>
+  <data name="s1_title" xml:space="preserve">
+    <value>Как прислать файл</value>
+  </data>
+  <data name="s1_1" xml:space="preserve">
+    <value>После того как вы отправили сообщение с заказом в WhatsApp, приложите файл в том же чате через 📎 → «Документ». Так WhatsApp не сожмёт файл и не испортит качество.</value>
+  </data>
+  <data name="s1_2" xml:space="preserve">
+    <value>Нет WhatsApp? Пришлите файл на почту: print@printabc.co.il</value>
+  </data>
+  <data name="s2_title" xml:space="preserve">
+    <value>Форматы</value>
+  </data>
+  <data name="s2_1" xml:space="preserve">
+    <value>Лучше всего — PDF. Также подходят PNG и JPEG.</value>
+  </data>
+  <data name="s2_2" xml:space="preserve">
+    <value>Баннеры и ролл-апы — только PDF.</value>
+  </data>
+  <data name="s2_3" xml:space="preserve">
+    <value>Каталог — один многостраничный PDF, страницы по порядку. Обложка — отдельным файлом PDF.</value>
+  </data>
+  <data name="s2_4" xml:space="preserve">
+    <value>В PDF встройте шрифты или переведите текст в кривые (curves / outlines), чтобы текст не «поехал».</value>
+  </data>
+  <data name="s3_title" xml:space="preserve">
+    <value>Размер и вылеты (bleed)</value>
+  </data>
+  <data name="s3_1" xml:space="preserve">
+    <value>Делайте файл в размер готового изделия, в масштабе 1:1.</value>
+  </data>
+  <data name="s3_2" xml:space="preserve">
+    <value>Если фон, цвет или картинка доходят до края, добавьте вылет — запас под обрезку, по 2 мм с каждой стороны. Например: визитка 90×50 мм → файл 94×54 мм.</value>
+  </data>
+  <data name="s3_3" xml:space="preserve">
+    <value>У баннеров и ролл-апов вылет 3 мм с каждой стороны. Например: баннер 100×70 см (1000×700 мм) → файл 1006×706 мм.</value>
+  </data>
+  <data name="s3_4" xml:space="preserve">
+    <value>Текст и логотип — не ближе 3 мм к линии реза.</value>
+  </data>
+  <data name="s3_5" xml:space="preserve">
+    <value>Каталог на спирали: со стороны спирали оставьте ещё 8 мм без текста.</value>
+  </data>
+  <data name="s4_title" xml:space="preserve">
+    <value>Разрешение</value>
+  </data>
+  <data name="s4_1" xml:space="preserve">
+    <value>Картинки и логотип — 300 dpi (точек на дюйм) в реальном размере печати.</value>
+  </data>
+  <data name="s4_2" xml:space="preserve">
+    <value>Баннеры и ролл-апы — от 150 dpi в полном размере.</value>
+  </data>
+  <data name="s4_3" xml:space="preserve">
+    <value>Картинки из интернета и скриншоты обычно не подходят: при печати они получаются размытыми.</value>
+  </data>
+  <data name="s5_title" xml:space="preserve">
+    <value>Цвет</value>
+  </data>
+  <data name="s5_1" xml:space="preserve">
+    <value>Цвета на экране и в печати всегда немного отличаются: экран светится, а бумага — нет.</value>
+  </data>
+  <data name="s5_2" xml:space="preserve">
+    <value>Если есть возможность, сохраните файл в CMYK (цветовая модель для печати). Файл в RGB тоже подходит, но цвета могут выйти немного другими.</value>
+  </data>
+  <data name="s5_3" xml:space="preserve">
+    <value>Если цвет для вас важен, попросите пробную печать до заказа — без доплаты.</value>
+  </data>
+  <data name="s6_title" xml:space="preserve">
+    <value>Требования по продуктам</value>
+  </data>
+  <data name="col_product" xml:space="preserve">
+    <value>Продукт</value>
+  </data>
+  <data name="col_format" xml:space="preserve">
+    <value>Формат</value>
+  </data>
+  <data name="col_bleed" xml:space="preserve">
+    <value>Вылет (с каждой стороны)</value>
+  </data>
+  <data name="col_dpi" xml:space="preserve">
+    <value>dpi</value>
+  </data>
+  <data name="col_note" xml:space="preserve">
+    <value>Особенности</value>
+  </data>
+  <data name="s7_title" xml:space="preserve">
+    <value>Только готовые файлы</value>
+  </data>
+  <data name="s7_1" xml:space="preserve">
+    <value>Мы печатаем только из готовых файлов. Дизайном и подготовкой макетов не занимаемся.</value>
+  </data>
+  <data name="s7_2" xml:space="preserve">
+    <value>Есть вопрос по файлу? Напишите нам в WhatsApp или позвоните.</value>
+  </data>
+  <data name="r1_name" xml:space="preserve">
+    <value>Наклейки</value>
+  </data>
+  <data name="r1_format" xml:space="preserve">
+    <value>PDF, PNG, JPEG</value>
+  </data>
+  <data name="r1_bleed" xml:space="preserve">
+    <value>2 мм</value>
+  </data>
+  <data name="r1_dpi" xml:space="preserve">
+    <value>300</value>
+  </data>
+  <data name="r1_note" xml:space="preserve">
+    <value>—</value>
+  </data>
+  <data name="r2_name" xml:space="preserve">
+    <value>Визитки</value>
+  </data>
+  <data name="r2_format" xml:space="preserve">
+    <value>PDF, PNG, JPEG</value>
+  </data>
+  <data name="r2_bleed" xml:space="preserve">
+    <value>2 мм</value>
+  </data>
+  <data name="r2_dpi" xml:space="preserve">
+    <value>300</value>
+  </data>
+  <data name="r2_note" xml:space="preserve">
+    <value>Две стороны — 2 страницы в одном PDF или 2 файла</value>
+  </data>
+  <data name="r3_name" xml:space="preserve">
+    <value>Каталоги</value>
+  </data>
+  <data name="r3_format" xml:space="preserve">
+    <value>PDF</value>
+  </data>
+  <data name="r3_bleed" xml:space="preserve">
+    <value>2 мм</value>
+  </data>
+  <data name="r3_dpi" xml:space="preserve">
+    <value>300</value>
+  </data>
+  <data name="r3_note" xml:space="preserve">
+    <value>Обложка — отдельным PDF; на спирали ещё 8 мм без текста</value>
+  </data>
+  <data name="r4_name" xml:space="preserve">
+    <value>Бухгалтерские книжки</value>
+  </data>
+  <data name="r4_format" xml:space="preserve">
+    <value>PDF, PNG, JPEG</value>
+  </data>
+  <data name="r4_bleed" xml:space="preserve">
+    <value>—</value>
+  </data>
+  <data name="r4_dpi" xml:space="preserve">
+    <value>300</value>
+  </data>
+  <data name="r4_note" xml:space="preserve">
+    <value>В размер бланка, чёрно-белая печать</value>
+  </data>
+  <data name="r5_name" xml:space="preserve">
+    <value>Конверты</value>
+  </data>
+  <data name="r5_format" xml:space="preserve">
+    <value>PDF, PNG, JPEG</value>
+  </data>
+  <data name="r5_bleed" xml:space="preserve">
+    <value>—</value>
+  </data>
+  <data name="r5_dpi" xml:space="preserve">
+    <value>300</value>
+  </data>
+  <data name="r5_note" xml:space="preserve">
+    <value>В размер конверта</value>
+  </data>
+  <data name="r6_name" xml:space="preserve">
+    <value>Приглашения и открытки</value>
+  </data>
+  <data name="r6_format" xml:space="preserve">
+    <value>PDF, PNG, JPEG</value>
+  </data>
+  <data name="r6_bleed" xml:space="preserve">
+    <value>2 мм</value>
+  </data>
+  <data name="r6_dpi" xml:space="preserve">
+    <value>300</value>
+  </data>
+  <data name="r6_note" xml:space="preserve">
+    <value>Две стороны — 2 страницы в одном PDF или 2 файла</value>
+  </data>
+  <data name="r7_name" xml:space="preserve">
+    <value>Баннеры</value>
+  </data>
+  <data name="r7_format" xml:space="preserve">
+    <value>PDF</value>
+  </data>
+  <data name="r7_bleed" xml:space="preserve">
+    <value>3 мм</value>
+  </data>
+  <data name="r7_dpi" xml:space="preserve">
+    <value>от 150</value>
+  </data>
+  <data name="r7_note" xml:space="preserve">
+    <value>Например: 100×70 см → файл 1006×706 мм</value>
+  </data>
+  <data name="r8_name" xml:space="preserve">
+    <value>Ролл-апы</value>
+  </data>
+  <data name="r8_format" xml:space="preserve">
+    <value>PDF</value>
+  </data>
+  <data name="r8_bleed" xml:space="preserve">
+    <value>3 мм</value>
+  </data>
+  <data name="r8_dpi" xml:space="preserve">
+    <value>от 150</value>
+  </data>
+  <data name="r8_note" xml:space="preserve">
+    <value>Например: 85×200 см → файл 856×2006 мм</value>
+  </data>
+</root>

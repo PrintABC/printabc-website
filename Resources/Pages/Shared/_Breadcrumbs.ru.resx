@@ -156,4 +156,7 @@
   <data name="terms" xml:space="preserve">
     <value>Условия использования</value>
   </data>
+  <data name="file-requirements" xml:space="preserve">
+    <value>Требования к макетам</value>
+  </data>
 </root>

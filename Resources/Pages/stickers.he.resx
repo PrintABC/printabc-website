@@ -246,9 +246,6 @@
   <data name="file_contour" xml:space="preserve">
     <value>למדבקות בצורה חופשית — קו חיתוך בשכבה נפרדת (CutContour)</value>
   </data>
-  <data name="file_not_ready_help" xml:space="preserve">
-    <value>אין קובץ מוכן? כתבו לנו — נעזור להכין אותו.</value>
-  </data>
   <data name="after_order" xml:space="preserve">
     <value>מה קורה אחרי ההזמנה</value>
   </data>
