@@ -232,10 +232,10 @@
     <value>איך מזמינים</value>
   </data>
   <data name="approve_sample" xml:space="preserve">
-    <value>מאשרים הדפסת ניסיון</value>
+    <value>מאשרים את ההזמנה</value>
   </data>
   <data name="approve_sample_description" xml:space="preserve">
-    <value>נשלח צילום או וידאו ב-WhatsApp. מדפיסים אחרי האישור.</value>
+    <value>נבדוק את הקובץ ונשלח ב-WhatsApp מחיר סופי, ואם צריך – הגהה או צילום של הדפסת ניסיון. מדפיסים רק אחרי שתשלחו „מאשר/ת".</value>
   </data>
   <data name="collect_order" xml:space="preserve">
     <value>אוספים מבית הדפוס</value>
