@@ -189,6 +189,9 @@
   <data name="s4_item3" xml:space="preserve">
     <value>הודעה על הזמנה מוכנה ותזכורת לאיסוף;</value>
   </data>
+  <data name="s4_item5" xml:space="preserve">
+    <value>שמירת תיעוד ההזמנה וההתכתבות כראיה לביצוע ההזמנה ולבירור טענות;</value>
+  </data>
   <data name="s4_item4" xml:space="preserve">
     <value>עמידה בחובות לפי דין, כגון הנהלת חשבונות.</value>
   </data>

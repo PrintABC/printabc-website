@@ -189,6 +189,9 @@
   <data name="s4_item3" xml:space="preserve">
     <value>уведомление о готовности заказа и напоминание забрать его;</value>
   </data>
+  <data name="s4_item5" xml:space="preserve">
+    <value>хранение записей о заказе и переписки как доказательства выполнения заказа и для рассмотрения претензий;</value>
+  </data>
   <data name="s4_item4" xml:space="preserve">
     <value>выполнение требований закона, например ведение бухгалтерии.</value>
   </data>
