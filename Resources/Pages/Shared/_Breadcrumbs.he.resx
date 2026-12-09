@@ -144,6 +144,9 @@
   <data name="home" xml:space="preserve">
     <value>דף הבית</value>
   </data>
+  <data name="order-terms" xml:space="preserve">
+    <value>תנאי הזמנה</value>
+  </data>
   <data name="pinkasim" xml:space="preserve">
     <value>פנקסים</value>
   </data>
