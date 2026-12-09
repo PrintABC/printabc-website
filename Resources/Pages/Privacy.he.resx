@@ -211,13 +211,13 @@
     <value>WhatsApp (Meta) – ערוץ ההזמנות וההתכתבות;</value>
   </data>
   <data name="s6_item2" xml:space="preserve">
-    <value>Google (Gmail, Google Drive) ו-Microsoft OneDrive – דוא״ל ואחסון קבצים בענן;</value>
+    <value>Google (Gmail, Google Drive) – דוא״ל ואחסון קבצים בענן;</value>
   </data>
   <data name="s6_item3" xml:space="preserve">
     <value>Acronis – גיבוי מחשבי העסק (מרכז נתונים באירופה);</value>
   </data>
   <data name="s6_item4" xml:space="preserve">
-    <value>Google Cloud – אחסון האתר. השרתים ממוקמים בישראל;</value>
+    <value>Google Cloud – אחסון האתר. השרתים ממוקמים בישראל; יומנים טכניים (לרבות כתובת IP) עשויים להישמר בענן של Google גם מחוץ לישראל;</value>
   </data>
   <data name="s6_item5" xml:space="preserve">
     <value>ספקי תשלום – כשאת/ה משלם/ת בכרטיס אשראי, Bit, PayBox או בהעברה בנקאית, ספק התשלום מעבד את פרטי התשלום לפי מדיניותו; אנו מקבלים ממנו אישור תשלום (שם, סכום, תאריך);</value>
@@ -226,7 +226,7 @@
     <value>רואה החשבון של העסק ורשויות המס – לצורך הנהלת חשבונות ודיווח לפי דין.</value>
   </data>
   <data name="s6_abroad" xml:space="preserve">
-    <value>בפנייה אלינו ב-WhatsApp או בדוא״ל את/ה שולח/ת מידע דרך שירותי Meta ו-Google, שעשויים לשמור אותו מחוץ לישראל, לרבות בארה״ב ובאיחוד האירופי. בפנייה כזו את/ה מסכים/ה לשמירת המידע כאמור. לשמירת קבצים וגיבויים אנו משתמשים גם ב-Google Drive, ב-Microsoft OneDrive וב-Acronis, בכפוף לתנאי הגנת המידע שלהם. כמו כן נמסור מידע אם נידרש לכך לפי דין או צו.</value>
+    <value>בפנייה אלינו ב-WhatsApp או בדוא״ל את/ה שולח/ת מידע דרך שירותי Meta ו-Google, שעשויים לשמור אותו מחוץ לישראל, לרבות בארה״ב ובאיחוד האירופי. בפנייה כזו את/ה מסכים/ה לשמירת המידע כאמור. לשמירת קבצים וגיבויים אנו משתמשים גם ב-Google Drive וב-Acronis, בכפוף לתנאי הגנת המידע שלהם. כמו כן נמסור מידע אם נידרש לכך לפי דין או צו.</value>
   </data>
   <data name="s7_title" xml:space="preserve">
     <value>7. כמה זמן נשמר המידע</value>

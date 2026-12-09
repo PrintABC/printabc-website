@@ -265,7 +265,7 @@
     <value>Готовность</value>
   </data>
   <data name="prep_time" xml:space="preserve">
-    <value>до 7 рабочих дней</value>
+    <value>1–7 рабочих дней</value>
   </data>
   <data name="question_write_us" xml:space="preserve">
     <value>Вопрос? Напишите в WhatsApp</value>
@@ -328,7 +328,7 @@
     <value>мм</value>
   </data>
   <data name="file_ready_in" xml:space="preserve">
-    <value>Готово — до 7 рабочих дней</value>
+    <value>Готово — за 1–7 рабочих дней</value>
   </data>
   <data name="msg_hello" xml:space="preserve">
     <value>Здравствуйте! Хочу заказать каталог.</value>

@@ -121,7 +121,7 @@
     <value>Печать приглашений и открыток в Нетании — PrintABC</value>
   </data>
   <data name="meta_description" xml:space="preserve">
-    <value>Приглашения и открытки 10×15, 12×18, 15×15, 21×10 см на хромо-мат 250/300 г, 1 или 2 стороны, от 50 шт., до 3 рабочих дней.</value>
+    <value>Приглашения и открытки 10×15, 12×18, 15×15, 21×10 см на хромо-мат 250/300 г, 1 или 2 стороны, от 50 шт., 1–7 рабочих дней.</value>
   </data>
   <data name="events_header" xml:space="preserve">
     <value>Печать для мероприятий</value>
@@ -208,7 +208,7 @@
     <value>Срок</value>
   </data>
   <data name="prep_time" xml:space="preserve">
-    <value>до 3 рабочих дней</value>
+    <value>1–7 рабочих дней</value>
   </data>
   <data name="next_load_file" xml:space="preserve">
     <value>Заказать в WhatsApp</value>
@@ -253,7 +253,7 @@
     <value>Пишете в WhatsApp и присылаете файл</value>
   </data>
   <data name="after_3" xml:space="preserve">
-    <value>Печатаем до 3 рабочих дней</value>
+    <value>Печатаем за 1–7 рабочих дней</value>
   </data>
   <data name="after_4" xml:space="preserve">
     <value>Забираете в типографии</value>

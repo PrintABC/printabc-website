@@ -121,7 +121,7 @@
     <value>רול אפ ⁦85×200⁩ ס״מ בנתניה — דפוס ABC</value>
   </data>
   <data name="meta_description" xml:space="preserve">
-    <value>רול אפ ⁦85×200⁩ ס״מ כולל הדפסה ותיק: ‎280 ₪‎ כולל מע״מ, 3 יח׳ — ‎250 ₪‎ ליחידה. עד 3 ימי עבודה, איסוף עצמי בנתניה.</value>
+    <value>רול אפ ⁦85×200⁩ ס״מ כולל הדפסה ותיק: ‎280 ₪‎ כולל מע״מ, 3 יח׳ — ‎250 ₪‎ ליחידה. 1–7 ימי עבודה, איסוף עצמי בנתניה.</value>
   </data>
   <data name="rollup_header" xml:space="preserve">
     <value>רול אפ</value>
@@ -172,7 +172,7 @@
     <value>זמן הכנה</value>
   </data>
   <data name="prep_time" xml:space="preserve">
-    <value>עד 3 ימי עבודה</value>
+    <value>1–7 ימי עבודה</value>
   </data>
   <data name="next_load_file" xml:space="preserve">
     <value>להזמנה ב-WhatsApp</value>
@@ -217,7 +217,7 @@
     <value>כותבים ב-WhatsApp ושולחים קובץ</value>
   </data>
   <data name="after_3" xml:space="preserve">
-    <value>מדפיסים תוך עד 3 ימי עבודה</value>
+    <value>מדפיסים תוך 1–7 ימי עבודה</value>
   </data>
   <data name="after_4" xml:space="preserve">
     <value>אוספים מבית הדפוס</value>

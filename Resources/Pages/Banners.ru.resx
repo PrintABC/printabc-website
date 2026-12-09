@@ -121,7 +121,7 @@
     <value>Печать баннеров PVC в Нетании — PrintABC</value>
   </data>
   <data name="meta_description" xml:space="preserve">
-    <value>Баннер PVC вашего размера до 100×250 см, с люверсами или без. Цена сразу на сайте, от 130 ₪ с НДС. До 3 рабочих дней, самовывоз в Нетании.</value>
+    <value>Баннер PVC вашего размера до 100×250 см, с люверсами или без. Цена сразу на сайте, от 130 ₪ с НДС. 1–7 рабочих дней, самовывоз в Нетании.</value>
   </data>
   <data name="banners_header" xml:space="preserve">
     <value>Баннеры</value>
@@ -223,7 +223,7 @@
     <value>Срок</value>
   </data>
   <data name="prep_time" xml:space="preserve">
-    <value>до 3 рабочих дней</value>
+    <value>1–7 рабочих дней</value>
   </data>
   <data name="next_load_file" xml:space="preserve">
     <value>Заказать в WhatsApp</value>
@@ -265,7 +265,7 @@
     <value>Пишете в WhatsApp и присылаете файл</value>
   </data>
   <data name="after_3" xml:space="preserve">
-    <value>Печатаем до 3 рабочих дней</value>
+    <value>Печатаем за 1–7 рабочих дней</value>
   </data>
   <data name="after_4" xml:space="preserve">
     <value>Забираете в типографии</value>

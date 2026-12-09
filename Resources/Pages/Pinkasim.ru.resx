@@ -124,7 +124,7 @@
     <value>3 листа: белый, розовый, жёлтый</value>
   </data>
   <data name="meta_description" xml:space="preserve">
-    <value>Книжки квитанций и счетов с нумерацией на самокопирующей бумаге, 50 комплектов. A5 или 6 на A4. От 72 ₪ с НДС, до 3 рабочих дней.</value>
+    <value>Книжки квитанций и счетов с нумерацией на самокопирующей бумаге, 50 комплектов. A5 или 6 на A4. От 72 ₪ с НДС, 1–7 рабочих дней.</value>
   </data>
   <data name="meta_title" xml:space="preserve">
     <value>Бухгалтерские книжки на заказ в Нетании — PrintABC</value>
@@ -207,7 +207,7 @@
     <value>Срок</value>
   </data>
   <data name="prep_time" xml:space="preserve">
-    <value>до 3 рабочих дней</value>
+    <value>1–7 рабочих дней</value>
   </data>
   <data name="inc_vat" xml:space="preserve">
     <value>вкл. НДС</value>
@@ -249,7 +249,7 @@
     <value>Место для номера и перфорации подгоним сами</value>
   </data>
   <data name="file_3" xml:space="preserve">
-    <value>Нет макета? Пришлите логотип и реквизиты, сверстаем бесплатно</value>
+    <value>Нет готового файла? Пришлите логотип и реквизиты, и мы бесплатно впишем их в наш стандартный шаблон книжки.</value>
   </data>
   <data name="pickup" xml:space="preserve">
     <value>Только самовывоз: ул. Штампфер 5, Нетания — бесплатно. Доставки нет.</value>
@@ -267,7 +267,7 @@
     <value>Пишете в WhatsApp: файл или логотип с реквизитами и начальный номер</value>
   </data>
   <data name="after_3" xml:space="preserve">
-    <value>Печатаем до 3 рабочих дней</value>
+    <value>Печатаем за 1–7 рабочих дней</value>
   </data>
   <data name="after_4" xml:space="preserve">
     <value>Забираете в типографии</value>

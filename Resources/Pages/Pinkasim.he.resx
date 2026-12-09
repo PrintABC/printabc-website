@@ -124,7 +124,7 @@
     <value>3 עותקים: לבן, ורוד, צהוב</value>
   </data>
   <data name="meta_description" xml:space="preserve">
-    <value>פנקסי קבלות וחשבוניות ממוספרים על נייר כימי, 50 סטים. A5 או 6 בדף A4. החל מ-72 ₪ כולל מע״מ, עד 3 ימי עבודה.</value>
+    <value>פנקסי קבלות וחשבוניות ממוספרים על נייר כימי, 50 סטים. A5 או 6 בדף A4. החל מ-72 ₪ כולל מע״מ, 1–7 ימי עבודה.</value>
   </data>
   <data name="meta_title" xml:space="preserve">
     <value>הדפסת פנקסים בנתניה — דפוס ABC</value>
@@ -207,7 +207,7 @@
     <value>זמן הכנה</value>
   </data>
   <data name="prep_time" xml:space="preserve">
-    <value>עד 3 ימי עבודה</value>
+    <value>1–7 ימי עבודה</value>
   </data>
   <data name="inc_vat" xml:space="preserve">
     <value>כולל מע״מ</value>
@@ -249,7 +249,7 @@
     <value>את המקום למספור ולניקוב נתאים בעצמנו</value>
   </data>
   <data name="file_3" xml:space="preserve">
-    <value>אין קובץ? שלחו לוגו ופרטי העסק, נעצב בחינם</value>
+    <value>אין לכם קובץ מוכן? שלחו לוגו ופרטי העסק – נכניס אותם בחינם לתבנית הסטנדרטית שלנו.</value>
   </data>
   <data name="pickup" xml:space="preserve">
     <value>איסוף עצמי בלבד: רח׳ שטמפפר 5, נתניה — ללא תשלום. אין משלוחים.</value>
@@ -267,7 +267,7 @@
     <value>כותבים ב-WhatsApp: קובץ או לוגו ופרטים, ומספר התחלתי</value>
   </data>
   <data name="after_3" xml:space="preserve">
-    <value>מדפיסים תוך עד 3 ימי עבודה</value>
+    <value>מדפיסים תוך 1–7 ימי עבודה</value>
   </data>
   <data name="after_4" xml:space="preserve">
     <value>אוספים מבית הדפוס</value>

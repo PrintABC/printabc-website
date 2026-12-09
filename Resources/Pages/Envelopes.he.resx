@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="meta_description" xml:space="preserve">
-    <value>הדפסה על מעטפות 11×23, 18×25, 24×34 ס״מ, שחור-לבן או צבע, החל מ-100 יח׳. החל מ-120 ₪ כולל מע״מ, עד 3 ימי עבודה.</value>
+    <value>הדפסה על מעטפות 11×23, 18×25, 24×34 ס״מ, שחור-לבן או צבע, החל מ-100 יח׳. החל מ-120 ₪ כולל מע״מ, 1–7 ימי עבודה.</value>
   </data>
   <data name="meta_title" xml:space="preserve">
     <value>הדפסת מעטפות בנתניה — דפוס ABC</value>
@@ -174,7 +174,7 @@
     <value>זמן הכנה</value>
   </data>
   <data name="prep_time" xml:space="preserve">
-    <value>עד 3 ימי עבודה</value>
+    <value>1–7 ימי עבודה</value>
   </data>
   <data name="envelopes_header" xml:space="preserve">
     <value>מעטפות</value>
@@ -246,7 +246,7 @@
     <value>כותבים ב-WhatsApp ושולחים קובץ</value>
   </data>
   <data name="after_3" xml:space="preserve">
-    <value>מדפיסים תוך עד 3 ימי עבודה</value>
+    <value>מדפיסים תוך 1–7 ימי עבודה</value>
   </data>
   <data name="after_4" xml:space="preserve">
     <value>אוספים מבית הדפוס</value>
