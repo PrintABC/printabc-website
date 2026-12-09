@@ -220,13 +220,13 @@
     <value>Требования к файлу</value>
   </data>
   <data name="file_1" xml:space="preserve">
-    <value>PDF или JPG, 300 dpi, CMYK</value>
+    <value>PDF, PNG или JPEG, 300 dpi, CMYK</value>
   </data>
   <data name="file_2" xml:space="preserve">
     <value>Вылеты 2 мм с каждой стороны</value>
   </data>
   <data name="file_3" xml:space="preserve">
-    <value>Тексты не ближе 3–5 мм к краю</value>
+    <value>Тексты не ближе 3 мм к краю</value>
   </data>
   <data name="file_4" xml:space="preserve">
     <value>Двусторонняя печать: две страницы в одном PDF или два файла</value>

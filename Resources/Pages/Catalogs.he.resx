@@ -315,9 +315,6 @@
   <data name="spiral_gap_description" xml:space="preserve">
     <value>בספירלה — עוד 8 מ״מ מהשדרה בלי טקסט</value>
   </data>
-  <data name="file_not_ready_help" xml:space="preserve">
-    <value>אין קובץ מוכן? כתבו לנו — נעזור להכין אותו.</value>
-  </data>
   <data name="file_address" xml:space="preserve">
     <value>איסוף עצמי בלבד: רח׳ שטמפפר 5, נתניה — ללא תשלום. אין משלוחים.</value>
   </data>

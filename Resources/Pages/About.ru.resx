@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="meta_title" xml:space="preserve">
+    <value>О нас | PrintABC</value>
+  </data>
+  <data name="meta_description" xml:space="preserve">
+    <value>PrintABC — семейная типография в Нетании с 2001 года: цифровая и широкоформатная печать для предпринимателей, бизнеса и частных клиентов.</value>
+  </data>
+  <data name="h1" xml:space="preserve">
+    <value>О нас</value>
+  </data>
+  <data name="intro" xml:space="preserve">
+    <value>PrintABC — семейная типография в Нетании, работаем с 2001 года. Печатаем для предпринимателей, бизнеса и частных клиентов. Работаем с вами напрямую и ведём каждый заказ от файла до готового изделия.</value>
+  </data>
+  <data name="print_title" xml:space="preserve">
+    <value>Что мы печатаем</value>
+  </data>
+  <data name="sheet_text" xml:space="preserve">
+    <value>Печатаем на машинах Xerox, размер листа до 33×48,8 см: офисная продукция, конверты, книжки квитанций, счетов и заказ-нарядов для &lt;bdi lang="he"&gt;עוסק מורשה&lt;/bdi&gt;, &lt;bdi lang="he"&gt;עוסק פטור&lt;/bdi&gt; и ООО (&lt;bdi lang="he"&gt;בע"מ&lt;/bdi&gt;), визитки, каталоги, меню, открытки, приглашения на мероприятия и конференции, проспекты, флаеры, брошюры, книги в мягкой обложке, буклеты, папки с карманом и постеры.</value>
+  </data>
+  <data name="wide_text" xml:space="preserve">
+    <value>Широкоформатная печать на латексном принтере HP — без запаха, безопасная даже для дома и детского сада: баннеры, ролл-апы, холсты (на деревянном подрамнике или без), прозрачные, белые и перфорированные плёнки PVC, шторки на окна, скатерти. Ширина до 1,5 м, длина без ограничений.</value>
+  </data>
+  <data name="service_text" xml:space="preserve">
+    <value>Хорошо печатать сегодня умеют многие типографии. Нас отличает сервис: слушаем ваши требования, соблюдаем сроки и следим за качеством готового изделия.</value>
+  </data>
+  <data name="why_title" xml:space="preserve">
+    <value>Почему у нас</value>
+  </data>
+  <data name="why_1" xml:space="preserve">
+    <value>Личное внимание к каждому заказу, маленькому или большому.</value>
+  </data>
+  <data name="why_2" xml:space="preserve">
+    <value>Небольшие тиражи тоже берём: печатаем столько, сколько нужно вам, без обязательных больших партий.</value>
+  </data>
+  <data name="why_3" xml:space="preserve">
+    <value>Качество без компромиссов: проверяем каждый файл перед печатью и следим за цветом и бумагой.</value>
+  </data>
+  <data name="contact_title" xml:space="preserve">
+    <value>Связаться с нами</value>
+  </data>
+  <data name="contact_text" xml:space="preserve">
+    <value>Есть вопрос? Напишите в WhatsApp или позвоните, будем рады помочь.</value>
+  </data>
+</root>
