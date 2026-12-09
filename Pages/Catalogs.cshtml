@@ -644,6 +644,34 @@
             const hasCover = document.querySelector("input[name='HasCover']:checked").value == 'true';
             document.getElementById("cover_section").hidden = !hasCover;
             document.getElementById("no_cover_section").hidden = hasCover;
+
+            
+            updatePreview(hasCover);
+        }
+
+        const previewStrings = @Json.Serialize(new { page = L["page"].Value, cover = L["cover"].Value, noCover = L["no_cover_short"].Value });
+        function updatePreview(hasCover) {
+            const book = document.querySelector('.cat-book');
+            if (!book) return;
+            const checked = name => form.querySelector(`input[name='${name}']:checked`);
+            const label = name => { const s = checked(name)?.nextElementSibling; return s ? s.textContent.trim() : ''; };
+            const fmt = checked('Format').value;
+            const pages = parseInt(pagesInput.value, 10);
+            const pagesText = isNaN(pages) ? '—' : String(pages);
+
+            book.setAttribute('data-fmt', fmt);
+            book.setAttribute('data-binding', checked('Binding').value.toLowerCase());
+            book.classList.toggle('cat-book--gloss', hasCover && checked('Lamination').value === 'Gloss');
+            document.querySelector('[data-cover-sub]').textContent =
+                fmt + ' · ' + (isNaN(pages) ? '—' : pages + (hasCover ? 4 : 0)) + ' ' + previewStrings.page;
+
+            const chips = document.querySelector('[data-chips]');
+            chips.replaceChildren();
+            [fmt,
+                label('Binding'),
+                pagesText + ' ' + previewStrings.page + ' · ' + label('InnerPaper'),
+                hasCover ? previewStrings.cover + ' ' + label('CoverPaper') : previewStrings.noCover]
+                .forEach(text => { const s = document.createElement('span'); s.textContent = text; chips.appendChild(s); });
         }
         function debounce(func, wait) {
             let timeout;
