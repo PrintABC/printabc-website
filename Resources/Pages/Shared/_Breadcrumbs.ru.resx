@@ -141,6 +141,9 @@
   <data name="events" xml:space="preserve">
     <value>Печать для мероприятий</value>
   </data>
+  <data name="file-requirements" xml:space="preserve">
+    <value>Требования к макетам</value>
+  </data>
   <data name="home" xml:space="preserve">
     <value>Главная</value>
   </data>

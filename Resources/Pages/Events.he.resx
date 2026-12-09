@@ -220,13 +220,13 @@
     <value>דרישות לקובץ</value>
   </data>
   <data name="file_1" xml:space="preserve">
-    <value>PDF או JPG, ‏300 dpi, ‏CMYK</value>
+    <value>PDF, ‏PNG או JPEG, ‏300 dpi, ‏CMYK</value>
   </data>
   <data name="file_2" xml:space="preserve">
     <value>תוספת חיתוך 2 מ״מ מכל צד</value>
   </data>
   <data name="file_3" xml:space="preserve">
-    <value>טקסטים במרחק 3–5 מ״מ לפחות מהקצה</value>
+    <value>טקסטים במרחק 3 מ״מ לפחות מהקצה</value>
   </data>
   <data name="file_4" xml:space="preserve">
     <value>הדפסה דו-צדדית: שני עמודים ב-PDF אחד או שני קבצים</value>

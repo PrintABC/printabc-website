@@ -141,6 +141,9 @@
   <data name="events" xml:space="preserve">
     <value>הדפסה לאירועים</value>
   </data>
+  <data name="file-requirements" xml:space="preserve">
+    <value>דרישות לקבצים</value>
+  </data>
   <data name="home" xml:space="preserve">
     <value>דף הבית</value>
   </data>

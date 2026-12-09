@@ -211,10 +211,10 @@
     <value>קבצים: PDF, PNG או JPEG</value>
   </data>
   <data name="file_resolution" xml:space="preserve">
-    <value>רזולוציה: [300] dpi בגודל ההדפסה</value>
+    <value>רזולוציה: 300 dpi בגודל ההדפסה</value>
   </data>
   <data name="file_bleeds" xml:space="preserve">
-    <value>שוליים (bleed) של [2] מ״מ מכל צד</value>
+    <value>שוליים (bleed) של 2 מ״מ מכל צד</value>
   </data>
   <data name="file_not_ready_help" xml:space="preserve">
     <value>אין קובץ מוכן? כתבו לנו — נעזור להכין אותו.</value>

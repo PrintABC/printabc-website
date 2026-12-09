@@ -1342,6 +1342,10 @@
         list-style: decimal;
     }
 
+    .legal .price-table-wrap {
+        align-self: stretch;
+        max-width: 100%;
+    }
 
 .order-note {
     display: flex;
