@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="about" xml:space="preserve">
-    <value>О компании</value>
+    <value>О нас</value>
   </data>
   <data name="accessibility_terms" xml:space="preserve">
     <value>Заявление о доступности</value>
@@ -127,7 +127,7 @@
     <value>Баннеры</value>
   </data>
   <data name="branding" xml:space="preserve">
-    <value>Брендинг и печать для мероприятий</value>
+    <value>Печать для мероприятий</value>
   </data>
   <data name="business_cards" xml:space="preserve">
     <value>Визитки</value>
