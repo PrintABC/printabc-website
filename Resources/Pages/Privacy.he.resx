@@ -211,7 +211,7 @@
     <value>WhatsApp (Meta) – ערוץ ההזמנות וההתכתבות;</value>
   </data>
   <data name="s6_item2" xml:space="preserve">
-    <value>Google (Gmail, Google Drive) – דוא״ל ואחסון קבצים בענן;</value>
+    <value>Google (Gmail, Google Drive, Gemini) – דוא״ל, אחסון קבצים ועיבוד באמצעות בינה מלאכותית;</value>
   </data>
   <data name="s6_item3" xml:space="preserve">
     <value>Acronis – גיבוי מחשבי העסק (מרכז נתונים באירופה);</value>
@@ -224,6 +224,9 @@
   </data>
   <data name="s6_item6" xml:space="preserve">
     <value>רואה החשבון של העסק ורשויות המס – לצורך הנהלת חשבונות ודיווח לפי דין.</value>
+  </data>
+  <data name="s6_item7" xml:space="preserve">
+    <value>Anthropic (Claude) – עיבוד טקסטים וקבצים באמצעות בינה מלאכותית;</value>
   </data>
   <data name="s6_abroad" xml:space="preserve">
     <value>בפנייה אלינו ב-WhatsApp או בדוא״ל את/ה שולח/ת מידע דרך שירותי Meta ו-Google, שעשויים לשמור אותו מחוץ לישראל, לרבות בארה״ב ובאיחוד האירופי. בפנייה כזו את/ה מסכים/ה לשמירת המידע כאמור. לשמירת קבצים וגיבויים אנו משתמשים גם ב-Google Drive וב-Acronis, בכפוף לתנאי הגנת המידע שלהם. כמו כן נמסור מידע אם נידרש לכך לפי דין או צו.</value>

@@ -211,7 +211,7 @@
     <value>WhatsApp (Meta) — канал заказов и переписки;</value>
   </data>
   <data name="s6_item2" xml:space="preserve">
-    <value>Google (Gmail, Google Drive) — почта и облачное хранение файлов;</value>
+    <value>Google (Gmail, Google Drive, Gemini) — почта, хранение файлов и обработка с помощью ИИ;</value>
   </data>
   <data name="s6_item3" xml:space="preserve">
     <value>Acronis — резервные копии рабочих компьютеров (дата-центр в Европе);</value>
@@ -224,6 +224,9 @@
   </data>
   <data name="s6_item6" xml:space="preserve">
     <value>бухгалтер бизнеса и налоговые органы — для ведения учёта и отчётности по закону.</value>
+  </data>
+  <data name="s6_item7" xml:space="preserve">
+    <value>Anthropic (Claude) — обработка текстов и файлов с помощью ИИ;</value>
   </data>
   <data name="s6_abroad" xml:space="preserve">
     <value>Обращаясь к нам через WhatsApp или e-mail, вы отправляете данные через сервисы Meta и Google, которые могут хранить их за пределами Израиля, в том числе в США и ЕС. Тем самым вы соглашаетесь на такое хранение. Для хранения файлов и резервных копий мы также пользуемся Google Drive и Acronis на их условиях защиты данных. Также мы передадим данные, если этого требует закон или решение суда.</value>
