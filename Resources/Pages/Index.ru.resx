@@ -133,7 +133,7 @@
     <value>Перед печатью — фото или видео пробного оттиска на ваше утверждение</value>
   </data>
   <data name="ready_in" xml:space="preserve">
-    <value>Готово от 1 рабочего дня</value>
+    <value>Готово за 1–7 рабочих дней</value>
   </data>
   <data name="since" xml:space="preserve">
     <value>С 2001 года</value>
@@ -262,7 +262,7 @@
     <value>Что говорят клиенты</value>
   </data>
   <data name="reviews_count" xml:space="preserve">
-    <value>13 отзывов в Google</value>
+    <value>Отзывы о нас в Google</value>
   </data>
   <data name="all_google_reviews" xml:space="preserve">
     <value>Все отзывы в Google </value>
@@ -406,7 +406,7 @@
     <value>Как отменить заказ</value>
   </data>
   <data name="cancel_intro" xml:space="preserve">
-    <value>До утверждения макета заказ можно отменить бесплатно:</value>
+    <value>До подтверждения заказа («&amp;lt;bdi lang="he"&amp;gt;מאשר/ת&amp;lt;/bdi&amp;gt;»), а если нужна проба, то до её утверждения, отмена бесплатна. После этого отменить заказ нельзя, кроме случаев, предусмотренных законом. Способы отмены:</value>
   </data>
   <data name="cancel_mail" xml:space="preserve">
     <value>Письмом</value>
@@ -422,5 +422,8 @@
   </data>
   <data name="cancel_terms_link" xml:space="preserve">
     <value>Условия использования, п. 10</value>
+  </data>
+  <data name="map_show" xml:space="preserve">
+    <value>Показать карту (Google)</value>
   </data>
 </root>

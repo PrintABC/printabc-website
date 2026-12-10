@@ -265,7 +265,7 @@
     <value>מוכן</value>
   </data>
   <data name="prep_time" xml:space="preserve">
-    <value>עד 7 ימי עבודה</value>
+    <value>1-7 ימי עבודה</value>
   </data>
   <data name="question_write_us" xml:space="preserve">
     <value>שאלה? כתבו לנו ב-WhatsApp</value>
@@ -328,7 +328,7 @@
     <value>מ״מ</value>
   </data>
   <data name="file_ready_in" xml:space="preserve">
-    <value>מוכן תוך עד 7 ימי עבודה</value>
+    <value>מוכן תוך 1-7 ימי עבודה</value>
   </data>
   <data name="msg_hello" xml:space="preserve">
     <value>שלום! אני רוצה להזמין קטלוג.</value>

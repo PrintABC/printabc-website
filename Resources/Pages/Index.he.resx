@@ -133,7 +133,7 @@
     <value>לפני ההדפסה — צילום או וידאו של הדפסת ניסיון לאישורכם</value>
   </data>
   <data name="ready_in" xml:space="preserve">
-    <value>מוכן מיום עבודה אחד</value>
+    <value>מוכן תוך 1–7 ימי עבודה</value>
   </data>
   <data name="since" xml:space="preserve">
     <value>מאז 2001</value>
@@ -262,7 +262,7 @@
     <value>מה הלקוחות אומרים</value>
   </data>
   <data name="reviews_count" xml:space="preserve">
-    <value>13 ביקורות בגוגל</value>
+    <value>הביקורות עלינו בגוגל</value>
   </data>
   <data name="all_google_reviews" xml:space="preserve">
     <value>לכל הביקורות בגוגל </value>
@@ -406,7 +406,7 @@
     <value>ביטול הזמנה</value>
   </data>
   <data name="cancel_intro" xml:space="preserve">
-    <value>עד אישור ההגהה ניתן לבטל את ההזמנה ללא חיוב:</value>
+    <value>עד אישור ההזמנה (״מאשר/ת״), ואם נדרש אישור הגהה – עד אישור ההגהה, ניתן לבטל ללא חיוב. לאחר מכן לא ניתן לבטל, למעט במקרים שנקבעו בחוק. דרכי ביטול:</value>
   </data>
   <data name="cancel_mail" xml:space="preserve">
     <value>בדואר</value>
@@ -422,5 +422,8 @@
   </data>
   <data name="cancel_terms_link" xml:space="preserve">
     <value>תנאי שימוש, סעיף 10</value>
+  </data>
+  <data name="map_show" xml:space="preserve">
+    <value>הצגת המפה (Google)</value>
   </data>
 </root>
