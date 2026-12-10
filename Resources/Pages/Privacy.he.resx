@@ -189,9 +189,6 @@
   <data name="s4_item3" xml:space="preserve">
     <value>הודעה על הזמנה מוכנה ותזכורת לאיסוף;</value>
   </data>
-  <data name="s4_item5" xml:space="preserve">
-    <value>שמירת תיעוד ההזמנה וההתכתבות כראיה לביצוע ההזמנה ולבירור טענות;</value>
-  </data>
   <data name="s4_item4" xml:space="preserve">
     <value>עמידה בחובות לפי דין, כגון הנהלת חשבונות.</value>
   </data>
@@ -227,9 +224,6 @@
   </data>
   <data name="s6_item6" xml:space="preserve">
     <value>רואה החשבון של העסק ורשויות המס – לצורך הנהלת חשבונות ודיווח לפי דין.</value>
-  </data>
-  <data name="s6_item7" xml:space="preserve">
-    <value>Anthropic (Claude) – עיבוד טקסטים וקבצים באמצעות בינה מלאכותית;</value>
   </data>
   <data name="s6_abroad" xml:space="preserve">
     <value>בפנייה אלינו ב-WhatsApp או בדוא״ל את/ה שולח/ת מידע דרך שירותי Meta ו-Google, שעשויים לשמור אותו מחוץ לישראל, לרבות בארה״ב ובאיחוד האירופי. בפנייה כזו את/ה מסכים/ה לשמירת המידע כאמור. לשמירת קבצים וגיבויים אנו משתמשים גם ב-Google Drive וב-Acronis, בכפוף לתנאי הגנת המידע שלהם. כמו כן נמסור מידע אם נידרש לכך לפי דין או צו.</value>
