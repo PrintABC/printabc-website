@@ -270,4 +270,10 @@
   <data name="contact_email" xml:space="preserve">
     <value>Эл. почта:</value>
   </data>
+  <data name="s4_item5" xml:space="preserve">
+    <value>хранение записей о заказе и переписки как доказательства выполнения заказа и для рассмотрения претензий;</value>
+  </data>
+  <data name="s6_item7" xml:space="preserve">
+    <value>Anthropic (Claude) — обработка текстов и файлов с помощью ИИ;</value>
+  </data>
 </root>

@@ -130,7 +130,7 @@
     <value>עודכן לאחרונה:</value>
   </data>
   <data name="lang_note" xml:space="preserve">
-    <value></value>
+    <value />
   </data>
   <data name="intro" xml:space="preserve">
     <value>מדיניות זו מסבירה איזה מידע אישי אנו אוספים, למה, איך אנו שומרים עליו ומה הזכויות שלך. היא חלה על אתר printabc.co.il ועל פניות והזמנות שנשלחות אלינו דרכו.</value>
@@ -269,5 +269,11 @@
   </data>
   <data name="contact_email" xml:space="preserve">
     <value>דוא״ל:</value>
+  </data>
+  <data name="s4_item5" xml:space="preserve">
+    <value>שמירת תיעוד ההזמנה וההתכתבות כראיה לביצוע ההזמנה ולבירור טענות;</value>
+  </data>
+  <data name="s6_item7" xml:space="preserve">
+    <value>Anthropic (Claude) – עיבוד טקסטים וקבצים באמצעות בינה מלאכותית;</value>
   </data>
 </root>

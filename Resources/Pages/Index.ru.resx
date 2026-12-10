@@ -409,7 +409,7 @@
     <value>Как отменить заказ</value>
   </data>
   <data name="cancel_intro" xml:space="preserve">
-    <value>До подтверждения заказа («&lt;bdi lang="he"&gt;מאשר/ת&lt;/bdi&gt;»), а если нужна проба, то до её утверждения, отмена бесплатна. После этого отменить заказ нельзя, кроме случаев, предусмотренных законом. Способы отмены:</value>
+    <value>До подтверждения заказа («&amp;lt;bdi lang="he"&amp;gt;מאשר/ת&amp;lt;/bdi&amp;gt;»), а если нужна проба, то до её утверждения, отмена бесплатна. После этого отменить заказ нельзя, кроме случаев, предусмотренных законом. Способы отмены:</value>
   </data>
   <data name="cancel_mail" xml:space="preserve">
     <value>Письмом</value>
@@ -425,5 +425,8 @@
   </data>
   <data name="cancel_terms_link" xml:space="preserve">
     <value>Условия использования, п. 10</value>
+  </data>
+  <data name="map_show" xml:space="preserve">
+    <value>Показать карту (Google)</value>
   </data>
 </root>

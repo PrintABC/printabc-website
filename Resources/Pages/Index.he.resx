@@ -426,4 +426,7 @@
   <data name="cancel_terms_link" xml:space="preserve">
     <value>תנאי שימוש, סעיף 10</value>
   </data>
+  <data name="map_show" xml:space="preserve">
+    <value>הצגת המפה (Google)</value>
+  </data>
 </root>

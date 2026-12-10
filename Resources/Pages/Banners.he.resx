@@ -121,7 +121,7 @@
     <value>הדפסת באנרים PVC בנתניה — דפוס ABC</value>
   </data>
   <data name="meta_description" xml:space="preserve">
-    <value>באנר PVC בגודל שלכם עד ⁦100×250⁩ ס״מ, עם טבעות או בלי. מחיר מיידי באתר, החל מ-130 ₪ כולל מע״מ. 1–7 ימי עבודה, איסוף עצמי בנתניה.</value>
+    <value>באנר PVC בגודל שלכם עד ⁦100×250⁩ ס״מ, עם טבעות או בלי. מחיר מיידי באתר, החל מ-130 ₪ כולל מע״מ. 1-7 ימי עבודה, איסוף עצמי בנתניה.</value>
   </data>
   <data name="banners_header" xml:space="preserve">
     <value>באנרים</value>
@@ -223,7 +223,7 @@
     <value>זמן הכנה</value>
   </data>
   <data name="prep_time" xml:space="preserve">
-    <value>1–7 ימי עבודה</value>
+    <value>1-7 ימי עבודה</value>
   </data>
   <data name="next_load_file" xml:space="preserve">
     <value>להזמנה ב-WhatsApp</value>
@@ -265,7 +265,7 @@
     <value>כותבים ב-WhatsApp ושולחים קובץ</value>
   </data>
   <data name="after_3" xml:space="preserve">
-    <value>מדפיסים תוך 1–7 ימי עבודה</value>
+    <value>מדפיסים תוך 1-7 ימי עבודה</value>
   </data>
   <data name="after_4" xml:space="preserve">
     <value>אוספים מבית הדפוס</value>

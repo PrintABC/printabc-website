@@ -121,7 +121,7 @@
     <value>Ролл-ап 85×200 см в Нетании — PrintABC</value>
   </data>
   <data name="meta_description" xml:space="preserve">
-    <value>Ролл-ап стенд 85×200 см с печатью и сумкой: 280 ₪ с НДС, 3 шт. — по 250 ₪. 1–7 рабочих дней, самовывоз в Нетании.</value>
+    <value>Ролл-ап стенд 85×200 см с печатью и сумкой: 280 ₪ с НДС, 3 шт. — по 250 ₪. 1-7 рабочих дней, самовывоз в Нетании.</value>
   </data>
   <data name="rollup_header" xml:space="preserve">
     <value>Ролл-апы</value>
@@ -172,7 +172,7 @@
     <value>Срок</value>
   </data>
   <data name="prep_time" xml:space="preserve">
-    <value>1–7 рабочих дней</value>
+    <value>1-7 рабочих дней</value>
   </data>
   <data name="next_load_file" xml:space="preserve">
     <value>Заказать в WhatsApp</value>
@@ -217,7 +217,7 @@
     <value>Пишете в WhatsApp и присылаете файл</value>
   </data>
   <data name="after_3" xml:space="preserve">
-    <value>Печатаем за 1–7 рабочих дней</value>
+    <value>Печатаем за 1-7 рабочих дней</value>
   </data>
   <data name="after_4" xml:space="preserve">
     <value>Забираете в типографии</value>
