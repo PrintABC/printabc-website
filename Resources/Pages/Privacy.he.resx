@@ -1,0 +1,273 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="meta_title" xml:space="preserve">
+    <value>מדיניות פרטיות | PrintABC — דפוס בנתניה</value>
+  </data>
+  <data name="meta_description" xml:space="preserve">
+    <value>מדיניות הפרטיות של PrintABC: איזה מידע אנו מקבלים בהזמנה ב-WhatsApp ובדוא״ל, למה, עם מי הוא משותף, כמה זמן נשמר ומה הזכויות שלך.</value>
+  </data>
+  <data name="h1" xml:space="preserve">
+    <value>מדיניות פרטיות</value>
+  </data>
+  <data name="updated" xml:space="preserve">
+    <value>עודכן לאחרונה:</value>
+  </data>
+  <data name="lang_note" xml:space="preserve">
+    <value />
+  </data>
+  <data name="intro" xml:space="preserve">
+    <value>מדיניות זו מסבירה איזה מידע אישי אנו אוספים, למה, איך אנו שומרים עליו ומה הזכויות שלך. היא חלה על אתר printabc.co.il ועל פניות והזמנות שנשלחות אלינו דרכו.</value>
+  </data>
+  <data name="s1_title" xml:space="preserve">
+    <value>1. מי אנחנו</value>
+  </data>
+  <data name="s1_text" xml:space="preserve">
+    <value>דפוס איי בי סי, עוסק מורשה 323419580, רח׳ שטמפפר 5, נתניה (להלן: ״אנחנו״). ליצירת קשר בנושאי פרטיות: &lt;bdi dir='ltr'&gt;print@printabc.co.il&lt;/bdi&gt; או WhatsApp &lt;bdi dir='ltr'&gt;050-849-4172&lt;/bdi&gt;.</value>
+  </data>
+  <data name="s2_title" xml:space="preserve">
+    <value>2. מה האתר עצמו אוסף</value>
+  </data>
+  <data name="s2_text" xml:space="preserve">
+    <value>באתר אין הרשמה, אין חשבון משתמש ואין טופס שבו מזינים פרטים אישיים. מחשבוני המחיר שולחים לשרת רק את פרמטרי ההזמנה (גודל, כמות, נייר וכדומה), ללא שם או טלפון.</value>
+  </data>
+  <data name="s2_cookie" xml:space="preserve">
+    <value>&lt;strong&gt;עוגיה טכנית&lt;/strong&gt; – האתר משתמש בעוגיית אבטחה הכרחית להגנה על טפסי המחשבון. היא לא משמשת למעקב או לפרסום.</value>
+  </data>
+  <data name="s2_storage" xml:space="preserve">
+    <value>&lt;strong&gt;אחסון בדפדפן שלך&lt;/strong&gt; – הגדרות הנגישות שבחרת נשמרות בדפדפן (localStorage), ופרטי המחיר שחושב נשמרים עד סגירת הלשונית (sessionStorage). מידע זה לא נשלח אלינו ואפשר למחוק אותו בהגדרות הדפדפן.</value>
+  </data>
+  <data name="s2_logs" xml:space="preserve">
+    <value>&lt;strong&gt;יומני שרת&lt;/strong&gt; – ספק האחסון רושם באופן אוטומטי נתונים טכניים כגון כתובת IP, סוג דפדפן ושעת הביקור, לצורכי אבטחה ותפעול.</value>
+  </data>
+  <data name="s2_none" xml:space="preserve">
+    <value>אנו לא משתמשים בכלי אנליטיקה, בפיקסלים פרסומיים או בעוגיות של צד שלישי.</value>
+  </data>
+  <data name="s3_title" xml:space="preserve">
+    <value>3. מידע שאת/ה שולח/ת לנו</value>
+  </data>
+  <data name="s3_text" xml:space="preserve">
+    <value>כשמזמינים או פונים אלינו דרך WhatsApp, טלפון או דוא״ל, אנו מקבלים:</value>
+  </data>
+  <data name="s3_item1" xml:space="preserve">
+    <value>שם ומספר טלפון (ובדוא״ל – כתובת הדוא״ל);</value>
+  </data>
+  <data name="s3_item2" xml:space="preserve">
+    <value>פרטי ההזמנה (מוצר, כמות, מחיר);</value>
+  </data>
+  <data name="s3_item3" xml:space="preserve">
+    <value>קבצים להדפסה, שעלולים לכלול מידע אישי שלך או של אחרים (למשל שם וטלפון בכרטיס ביקור).</value>
+  </data>
+  <data name="s3_voluntary" xml:space="preserve">
+    <value>אינך חייב/ת למסור לנו מידע, אך בלי פרטי קשר וקבצים לא נוכל לבצע את ההזמנה.</value>
+  </data>
+  <data name="s4_title" xml:space="preserve">
+    <value>4. למה אנו משתמשים במידע</value>
+  </data>
+  <data name="s4_item1" xml:space="preserve">
+    <value>ביצוע ההזמנה: בדיקת קבצים, הדפסה, תיאום איסוף ותשלום;</value>
+  </data>
+  <data name="s4_item2" xml:space="preserve">
+    <value>מתן הצעת מחיר ומענה לשאלות;</value>
+  </data>
+  <data name="s4_item3" xml:space="preserve">
+    <value>הודעה על הזמנה מוכנה ותזכורת לאיסוף;</value>
+  </data>
+  <data name="s4_item4" xml:space="preserve">
+    <value>עמידה בחובות לפי דין, כגון הנהלת חשבונות.</value>
+  </data>
+  <data name="s4_text" xml:space="preserve">
+    <value>אנו לא שולחים דיוור שיווקי ולא מוכרים מידע לאף אחד. אם נרצה בעתיד לשלוח עדכונים שיווקיים, נבקש לכך את הסכמתך המפורשת מראש.</value>
+  </data>
+  <data name="s5_title" xml:space="preserve">
+    <value>5. קבצים להדפסה</value>
+  </data>
+  <data name="s5_text" xml:space="preserve">
+    <value>אנו משתמשים בקבצים רק לביצוע ההזמנה שלך. אם בקובץ יש פרטים של אנשים אחרים, באחריותך לוודא שמותר לך למסור אותם לצורך ההדפסה.</value>
+  </data>
+  <data name="s6_title" xml:space="preserve">
+    <value>6. עם מי המידע משותף</value>
+  </data>
+  <data name="s6_text" xml:space="preserve">
+    <value>אנו לא מעבירים מידע לצד שלישי לשימושו העצמי. המידע עובר דרך ספקי שירות שאנו נעזרים בהם:</value>
+  </data>
+  <data name="s6_item1" xml:space="preserve">
+    <value>WhatsApp (Meta) – ערוץ ההזמנות וההתכתבות;</value>
+  </data>
+  <data name="s6_item2" xml:space="preserve">
+    <value>Google (Gmail, Google Drive, Gemini) – דוא״ל, אחסון קבצים ועיבוד באמצעות בינה מלאכותית;</value>
+  </data>
+  <data name="s6_item3" xml:space="preserve">
+    <value>Acronis – גיבוי מחשבי העסק (מרכז נתונים באירופה);</value>
+  </data>
+  <data name="s6_item4" xml:space="preserve">
+    <value>Google Cloud – אחסון האתר. השרתים ממוקמים בישראל; יומנים טכניים (לרבות כתובת IP) עשויים להישמר בענן של Google גם מחוץ לישראל;</value>
+  </data>
+  <data name="s6_item5" xml:space="preserve">
+    <value>ספקי תשלום – כשאת/ה משלם/ת בכרטיס אשראי, Bit, PayBox או בהעברה בנקאית, ספק התשלום מעבד את פרטי התשלום לפי מדיניותו; אנו מקבלים ממנו אישור תשלום (שם, סכום, תאריך);</value>
+  </data>
+  <data name="s6_item6" xml:space="preserve">
+    <value>רואה החשבון של העסק ורשויות המס – לצורך הנהלת חשבונות ודיווח לפי דין.</value>
+  </data>
+  <data name="s6_abroad" xml:space="preserve">
+    <value>בפנייה אלינו ב-WhatsApp או בדוא״ל את/ה שולח/ת מידע דרך שירותי Meta ו-Google, שעשויים לשמור אותו מחוץ לישראל, לרבות בארה״ב ובאיחוד האירופי. בפנייה כזו את/ה מסכים/ה לשמירת המידע כאמור. לשמירת קבצים וגיבויים אנו משתמשים גם ב-Google Drive וב-Acronis, בכפוף לתנאי הגנת המידע שלהם. כמו כן נמסור מידע אם נידרש לכך לפי דין או צו.</value>
+  </data>
+  <data name="s7_title" xml:space="preserve">
+    <value>7. כמה זמן נשמר המידע</value>
+  </data>
+  <data name="s7_text" xml:space="preserve">
+    <value>התכתבויות וקבצים נשמרים ב-WhatsApp ובדוא״ל ללא מועד מחיקה קבוע, לצורך תיעוד ההזמנות וכראיה. אחת לשנה אנו בוחנים אם אנו שומרים מידע רב מהנדרש לצורכי העסק. איננו מתחייבים לשמור אותם לאורך זמן, ולכן מומלץ לשמור עותק של הקבצים אצלך. מסמכים חשבונאיים נשמרים לפי התקופה שקובע הדין.</value>
+  </data>
+  <data name="s8_title" xml:space="preserve">
+    <value>8. אבטחת מידע</value>
+  </data>
+  <data name="s8_text" xml:space="preserve">
+    <value>האתר פועל בחיבור מוצפן (HTTPS). התכתבויות וקבצים נשמרים בטלפון העסק, בתיבת הדוא״ל, במחשב העסק ובשירות אחסון בענן. הגישה אליהם מוגבלת לבעל העסק ולעובד העסק. אנו נוקטים אמצעים סבירים להגנה על המידע, אך אין אבטחה מוחלטת.</value>
+  </data>
+  <data name="s9_title" xml:space="preserve">
+    <value>9. הזכויות שלך</value>
+  </data>
+  <data name="s9_text" xml:space="preserve">
+    <value>לפי חוק הגנת הפרטיות, התשמ״א-1981, את/ה רשאי/ת לעיין במידע שלך שנמצא אצלנו ולבקש לתקן או למחוק מידע שאינו נכון, שלם, ברור או מעודכן. לפנייה: &lt;bdi dir='ltr'&gt;print@printabc.co.il&lt;/bdi&gt; או WhatsApp. נשיב במועדים שקבע הדין.</value>
+  </data>
+  <data name="s10_title" xml:space="preserve">
+    <value>10. שינויים במדיניות</value>
+  </data>
+  <data name="s10_text" xml:space="preserve">
+    <value>אנו עשויים לעדכן מדיניות זו. הגרסה המחייבת היא זו שמפורסמת באתר, עם תאריך העדכון האחרון.</value>
+  </data>
+  <data name="s11_title" xml:space="preserve">
+    <value>11. יצירת קשר</value>
+  </data>
+  <data name="contact_name" xml:space="preserve">
+    <value>דפוס איי בי סי</value>
+  </data>
+  <data name="contact_address" xml:space="preserve">
+    <value>כתובת: רח׳ שטמפפר 5, נתניה</value>
+  </data>
+  <data name="contact_email" xml:space="preserve">
+    <value>דוא״ל:</value>
+  </data>
+  <data name="s4_item5" xml:space="preserve">
+    <value>שמירת תיעוד ההזמנה וההתכתבות כראיה לביצוע ההזמנה ולבירור טענות;</value>
+  </data>
+  <data name="s6_item7" xml:space="preserve">
+    <value>Anthropic (Claude) – עיבוד טקסטים וקבצים באמצעות בינה מלאכותית;</value>
+  </data>
+</root>

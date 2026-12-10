@@ -1,0 +1,273 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="meta_title" xml:space="preserve">
+    <value>Политика конфиденциальности | PrintABC — типография в Нетании</value>
+  </data>
+  <data name="meta_description" xml:space="preserve">
+    <value>Политика конфиденциальности PrintABC: какие данные мы получаем при заказе через WhatsApp и e-mail, зачем, кому передаём, сколько храним и какие у вас права.</value>
+  </data>
+  <data name="h1" xml:space="preserve">
+    <value>Политика конфиденциальности</value>
+  </data>
+  <data name="updated" xml:space="preserve">
+    <value>Последнее обновление:</value>
+  </data>
+  <data name="lang_note" xml:space="preserve">
+    <value>При расхождении с версией на иврите действует версия на иврите.</value>
+  </data>
+  <data name="intro" xml:space="preserve">
+    <value>Эта политика объясняет, какие личные данные мы получаем, зачем, как их храним и какие у вас права. Она действует для сайта printabc.co.il и для обращений и заказов, которые приходят к нам через него.</value>
+  </data>
+  <data name="s1_title" xml:space="preserve">
+    <value>1. Кто мы</value>
+  </data>
+  <data name="s1_text" xml:space="preserve">
+    <value>&lt;bdi lang='he'&gt;דפוס איי בי סי&lt;/bdi&gt;, &lt;bdi lang='he'&gt;עוסק מורשה&lt;/bdi&gt; 323419580, ул. Штампфер 5, Нетания (далее — «мы»). По вопросам конфиденциальности: &lt;bdi dir='ltr'&gt;print@printabc.co.il&lt;/bdi&gt; или WhatsApp &lt;bdi dir='ltr'&gt;050-849-4172&lt;/bdi&gt;.</value>
+  </data>
+  <data name="s2_title" xml:space="preserve">
+    <value>2. Что собирает сам сайт</value>
+  </data>
+  <data name="s2_text" xml:space="preserve">
+    <value>На сайте нет регистрации, личного кабинета и форм для ввода личных данных. Калькуляторы отправляют на сервер только параметры заказа (размер, тираж, бумага и т. п.), без имени и телефона.</value>
+  </data>
+  <data name="s2_cookie" xml:space="preserve">
+    <value>&lt;strong&gt;Технический cookie&lt;/strong&gt; — сайт использует защитный cookie, необходимый для работы калькулятора. Он не служит для слежки или рекламы.</value>
+  </data>
+  <data name="s2_storage" xml:space="preserve">
+    <value>&lt;strong&gt;Хранилище браузера&lt;/strong&gt; — выбранные настройки доступности сохраняются в вашем браузере (localStorage), а рассчитанные параметры заказа — до закрытия вкладки (sessionStorage). Эти данные к нам не передаются, их можно удалить в настройках браузера.</value>
+  </data>
+  <data name="s2_logs" xml:space="preserve">
+    <value>&lt;strong&gt;Журналы сервера&lt;/strong&gt; — хостинг автоматически записывает технические данные: IP-адрес, тип браузера, время посещения — для безопасности и работы сайта.</value>
+  </data>
+  <data name="s2_none" xml:space="preserve">
+    <value>Мы не используем аналитику, рекламные пиксели и сторонние cookie.</value>
+  </data>
+  <data name="s3_title" xml:space="preserve">
+    <value>3. Данные, которые вы присылаете сами</value>
+  </data>
+  <data name="s3_text" xml:space="preserve">
+    <value>Когда вы заказываете или пишете нам в WhatsApp, звоните или отправляете e-mail, мы получаем:</value>
+  </data>
+  <data name="s3_item1" xml:space="preserve">
+    <value>имя и номер телефона (при e-mail — адрес почты);</value>
+  </data>
+  <data name="s3_item2" xml:space="preserve">
+    <value>данные заказа (изделие, тираж, цена);</value>
+  </data>
+  <data name="s3_item3" xml:space="preserve">
+    <value>файлы для печати, в которых могут быть ваши личные данные или данные других людей (например, имя и телефон на визитке).</value>
+  </data>
+  <data name="s3_voluntary" xml:space="preserve">
+    <value>Вы не обязаны передавать нам данные, но без контактов и файлов мы не сможем выполнить заказ.</value>
+  </data>
+  <data name="s4_title" xml:space="preserve">
+    <value>4. Зачем мы используем данные</value>
+  </data>
+  <data name="s4_item1" xml:space="preserve">
+    <value>выполнение заказа: проверка файлов, печать, согласование самовывоза и оплаты;</value>
+  </data>
+  <data name="s4_item2" xml:space="preserve">
+    <value>расчёт цены и ответы на вопросы;</value>
+  </data>
+  <data name="s4_item3" xml:space="preserve">
+    <value>уведомление о готовности заказа и напоминание забрать его;</value>
+  </data>
+  <data name="s4_item4" xml:space="preserve">
+    <value>выполнение требований закона, например ведение бухгалтерии.</value>
+  </data>
+  <data name="s4_text" xml:space="preserve">
+    <value>Мы не делаем рекламных рассылок и никому не продаём данные. Если в будущем мы захотим присылать рекламу, мы заранее попросим ваше явное согласие.</value>
+  </data>
+  <data name="s5_title" xml:space="preserve">
+    <value>5. Файлы для печати</value>
+  </data>
+  <data name="s5_text" xml:space="preserve">
+    <value>Файлы используются только для выполнения вашего заказа. Если в файле есть данные других людей, вы отвечаете за то, что имеете право передать их нам для печати.</value>
+  </data>
+  <data name="s6_title" xml:space="preserve">
+    <value>6. Кому передаются данные</value>
+  </data>
+  <data name="s6_text" xml:space="preserve">
+    <value>Мы не передаём данные третьим лицам для их собственных целей. Данные проходят через сервисы, которыми мы пользуемся:</value>
+  </data>
+  <data name="s6_item1" xml:space="preserve">
+    <value>WhatsApp (Meta) — канал заказов и переписки;</value>
+  </data>
+  <data name="s6_item2" xml:space="preserve">
+    <value>Google (Gmail, Google Drive, Gemini) — почта, хранение файлов и обработка с помощью ИИ;</value>
+  </data>
+  <data name="s6_item3" xml:space="preserve">
+    <value>Acronis — резервные копии рабочих компьютеров (дата-центр в Европе);</value>
+  </data>
+  <data name="s6_item4" xml:space="preserve">
+    <value>Google Cloud — хостинг сайта; серверы находятся в Израиле, технические журналы (в том числе IP-адрес) могут храниться в облаке Google и за пределами Израиля;</value>
+  </data>
+  <data name="s6_item5" xml:space="preserve">
+    <value>платёжные сервисы — при оплате картой, через Bit, PayBox или переводом платёжный сервис обрабатывает данные по своей политике; мы получаем от него подтверждение оплаты (имя, сумма, дата);</value>
+  </data>
+  <data name="s6_item6" xml:space="preserve">
+    <value>бухгалтер бизнеса и налоговые органы — для ведения учёта и отчётности по закону.</value>
+  </data>
+  <data name="s6_abroad" xml:space="preserve">
+    <value>Обращаясь к нам через WhatsApp или e-mail, вы отправляете данные через сервисы Meta и Google, которые могут хранить их за пределами Израиля, в том числе в США и ЕС. Тем самым вы соглашаетесь на такое хранение. Для хранения файлов и резервных копий мы также пользуемся Google Drive и Acronis на их условиях защиты данных. Также мы передадим данные, если этого требует закон или решение суда.</value>
+  </data>
+  <data name="s7_title" xml:space="preserve">
+    <value>7. Сколько хранятся данные</value>
+  </data>
+  <data name="s7_text" xml:space="preserve">
+    <value>Переписка и файлы хранятся в WhatsApp и в почте без фиксированного срока удаления — для учёта заказов и как доказательство. Раз в год мы проверяем, не храним ли больше, чем нужно для работы. Мы не гарантируем их долгое хранение, поэтому советуем сохранять копию файлов у себя. Бухгалтерские документы хранятся в течение срока, установленного законом.</value>
+  </data>
+  <data name="s8_title" xml:space="preserve">
+    <value>8. Защита данных</value>
+  </data>
+  <data name="s8_text" xml:space="preserve">
+    <value>Сайт работает по защищённому соединению (HTTPS). Переписка и файлы хранятся в телефоне бизнеса, в почтовом ящике, на компьютере бизнеса и в облачном хранилище. Доступ к ним есть только у владельца бизнеса и сотрудника. Мы принимаем разумные меры защиты, но абсолютной гарантии нет.</value>
+  </data>
+  <data name="s9_title" xml:space="preserve">
+    <value>9. Ваши права</value>
+  </data>
+  <data name="s9_text" xml:space="preserve">
+    <value>По закону о защите частной жизни (&lt;bdi lang='he'&gt;חוק הגנת הפרטיות, התשמ״א-1981&lt;/bdi&gt;) вы вправе ознакомиться со своими данными, которые есть у нас, и попросить исправить или удалить неточные, неполные, неясные или устаревшие данные. Обращения: &lt;bdi dir='ltr'&gt;print@printabc.co.il&lt;/bdi&gt; или WhatsApp. Ответим в сроки, установленные законом.</value>
+  </data>
+  <data name="s10_title" xml:space="preserve">
+    <value>10. Изменения политики</value>
+  </data>
+  <data name="s10_text" xml:space="preserve">
+    <value>Мы можем обновлять эту политику. Действует версия, опубликованная на сайте, с датой последнего обновления.</value>
+  </data>
+  <data name="s11_title" xml:space="preserve">
+    <value>11. Контакты</value>
+  </data>
+  <data name="contact_name" xml:space="preserve">
+    <value>&lt;bdi lang='he'&gt;דפוס איי בי סי&lt;/bdi&gt;</value>
+  </data>
+  <data name="contact_address" xml:space="preserve">
+    <value>Адрес: ул. Штампфер 5, Нетания</value>
+  </data>
+  <data name="contact_email" xml:space="preserve">
+    <value>Эл. почта:</value>
+  </data>
+  <data name="s4_item5" xml:space="preserve">
+    <value>хранение записей о заказе и переписки как доказательства выполнения заказа и для рассмотрения претензий;</value>
+  </data>
+  <data name="s6_item7" xml:space="preserve">
+    <value>Anthropic (Claude) — обработка текстов и файлов с помощью ИИ;</value>
+  </data>
+</root>
