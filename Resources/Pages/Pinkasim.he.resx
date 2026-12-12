@@ -165,7 +165,7 @@
 מספר העתקים: {copies}%0a
 כמות: {qty}, 50 סטים בכל פנקס%0a
 סכום משוער כולל מע״מ: ₪ {price}%0aההזמנה תאושר לאחר בדיקת הקובץ.%0a
-את קובץ ההדפסה אצרף בהודעה הבאה %0a📎 ← "מסמך" (לא "גלריה").</value>
+{file}</value>
   </data>
   <data name="wa_kind_a5" xml:space="preserve">
     <value>A5</value>
@@ -289,5 +289,26 @@
   </data>
   <data name="summary_line_sixes_one" xml:space="preserve">
     <value>פנקס שישיות אחד (6 טפסים בדף A4), {copies}, 50 סטים בפנקס</value>
+  </data>
+  <data name="file_source" xml:space="preserve">
+    <value>קובץ להדפסה</value>
+  </data>
+  <data name="file_own" xml:space="preserve">
+    <value>אשלח קובץ</value>
+  </data>
+  <data name="file_template" xml:space="preserve">
+    <value>הכניסו לתבנית שלכם</value>
+  </data>
+  <data name="file_repeat" xml:space="preserve">
+    <value>כמו בפעם הקודמת</value>
+  </data>
+  <data name="wa_file_own" xml:space="preserve">
+    <value>את קובץ ההדפסה אצרף בהודעה הבאה %0a📎 ← "מסמך" (לא "גלריה").</value>
+  </data>
+  <data name="wa_file_template" xml:space="preserve">
+    <value>אשלח לוגו ופרטי העסק – נא להכניס אותם לתבנית הסטנדרטית שלכם.</value>
+  </data>
+  <data name="wa_file_repeat" xml:space="preserve">
+    <value>הזמנה חוזרת, לפי הקובץ מההזמנה הקודמת.</value>
   </data>
 </root>

@@ -342,4 +342,7 @@
   <data name="r8_note" xml:space="preserve">
     <value>לדוגמה: &lt;bdi dir="ltr"&gt;85×200&lt;/bdi&gt; ס״מ — קובץ &lt;bdi dir="ltr"&gt;856×2006&lt;/bdi&gt; מ״מ</value>
   </data>
+  <data name="s7_pinkasim" xml:space="preserve">
+    <value>חריג: בפנקסים אפשר לשלוח לוגו ופרטי העסק, ונכניס אותם בחינם לתבנית הסטנדרטית שלנו.</value>
+  </data>
 </root>
