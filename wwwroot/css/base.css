@@ -111,7 +111,7 @@ a {
 .ltr {
     direction: ltr;
     unicode-bidi: isolate;
-    white-space: nowrap; /* phone numbers and sizes are not split between lines
+    white-space: nowrap; /* phone numbers and sizes are not split between lines */
 }
 
 bdi[dir="ltr"] {
