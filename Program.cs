@@ -78,9 +78,6 @@ namespace PrintABC
 
             builder.Services.AddHsts(o => o.MaxAge = TimeSpan.FromDays(365));
 
-            //HSTS for one year on the production domain (audit 12.12, item 26)
-            builder.Services.AddHsts(o => o.MaxAge = TimeSpan.FromDays(365));
-
             var app = builder.Build();
 
             app.UseForwardedHeaders();
@@ -112,7 +109,7 @@ namespace PrintABC
 
             app.UseHttpsRedirection();
 
-            //do not index the testing environment + security headers (audit 12.12, item 26)
+            //do not index the testing environment
             app.Use(async (ctx, next) =>
             {
                 if (IsTestHost(ctx.Request))
