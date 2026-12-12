@@ -223,7 +223,7 @@
     <value>Самовывоз: ул. Штампфер 5, Нетания — бесплатно</value>
   </data>
   <data name="file_payment" xml:space="preserve">
-    <value>Оплата вне сайта: наличные, карта, Bit или перевод</value>
+    <value>Оплата вне сайта: наличные, карта, Bit, PayBox или перевод</value>
   </data>
   <data name="file_min_order" xml:space="preserve">
     <value>Минимальный заказ — 100 ₪ с НДС</value>
@@ -272,7 +272,7 @@
 Печать: {sides} %0a
 Количество: {qty} шт. %0a
 Отделка: {adds} %0a
-Цена: {price} ₪ с НДС %0a
+Предварительная сумма с НДС: {price} ₪%0aЗаказ подтверждается после проверки файла. %0a
 Файл макета пришлю следом через  %0a 📎 → «Документ» (не «Галерея»).</value>
   </data>
   <data name="meta_title" xml:space="preserve">

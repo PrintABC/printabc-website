@@ -164,8 +164,8 @@
 Вид: {kind}%0a
 Листов в комплекте: {copies}%0a
 Количество: {qty} по 50 комплектов%0a
-Цена: {price} ₪ с НДС%0a
-Файл макета пришлю следом через %0a📎 → «Документ» (не «Галерея»).</value>
+Предварительная сумма с НДС: {price} ₪%0aЗаказ подтверждается после проверки файла.%0a
+{file}</value>
   </data>
   <data name="wa_kind_a5" xml:space="preserve">
     <value>A5</value>
@@ -255,7 +255,7 @@
     <value>Только самовывоз: ул. Штампфер 5, Нетания — бесплатно. Доставки нет.</value>
   </data>
   <data name="pay" xml:space="preserve">
-    <value>Оплата при получении: наличные, карта, Bit или перевод</value>
+    <value>Оплата при получении: наличные, карта, Bit, PayBox или перевод</value>
   </data>
   <data name="after_order" xml:space="preserve">
     <value>Что происходит после заказа</value>
@@ -289,5 +289,26 @@
   </data>
   <data name="summary_line_sixes_one" xml:space="preserve">
     <value>Шестёрки · {copies} · 1 книжка по 50 комплектов</value>
+  </data>
+  <data name="file_source" xml:space="preserve">
+    <value>Файл для печати</value>
+  </data>
+  <data name="file_own" xml:space="preserve">
+    <value>Пришлю файл</value>
+  </data>
+  <data name="file_template" xml:space="preserve">
+    <value>Впишите в ваш шаблон</value>
+  </data>
+  <data name="file_repeat" xml:space="preserve">
+    <value>Как в прошлый раз</value>
+  </data>
+  <data name="wa_file_own" xml:space="preserve">
+    <value>Файл макета пришлю следом через %0a📎 → «Документ» (не «Галерея»).</value>
+  </data>
+  <data name="wa_file_template" xml:space="preserve">
+    <value>Пришлю логотип и реквизиты, впишите их в ваш стандартный шаблон.</value>
+  </data>
+  <data name="wa_file_repeat" xml:space="preserve">
+    <value>Повторный заказ, макет как в прошлый раз.</value>
   </data>
 </root>

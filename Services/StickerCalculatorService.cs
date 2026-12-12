@@ -138,6 +138,7 @@ namespace PrintABC.Services
             {
                 priceIncVat = 0;
                 priceExVat = 0;
+                vat = 0;
                 errorCode = "price_max";
                 status = ValidationStatus.ManualQuote;
             }

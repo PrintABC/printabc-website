@@ -342,4 +342,7 @@
   <data name="r8_note" xml:space="preserve">
     <value>Например: 85×200 см → файл 856×2006 мм</value>
   </data>
+  <data name="s7_pinkasim" xml:space="preserve">
+    <value>Исключение: для бухкнижек можно прислать логотип и реквизиты, и мы бесплатно впишем их в наш стандартный шаблон.</value>
+  </data>
 </root>

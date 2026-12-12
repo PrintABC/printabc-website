@@ -27,15 +27,15 @@ namespace PrintABC.Pages
 
         const int MIN_QUANTITY = 6, MAX_QUANTITY = 100_000;
 
-        [BindProperty] public CatalogSize Format { get; set; } = CatalogSize.A4;
-        [BindProperty] public CatalogBinding Binding { get; set; } = CatalogBinding.Staple;
-        [BindProperty] public int InnerPageCount { get; set; } = 12;
-        [BindProperty] public int InnerPaper { get; set; } = 130;
-        [BindProperty] public bool HasCover { get; set; } = true;
-        [BindProperty] public int CoverPaper { get; set; } = 250;
-        [BindProperty] public string CoverPrint { get; set; } = "44";
-        [BindProperty] public LaminationType Lamination { get; set; } = LaminationType.None;
-        [BindProperty, Range(MIN_QUANTITY, MAX_QUANTITY, ConvertValueInInvariantCulture = true, ParseLimitsInInvariantCulture = true)] public int Quantity { get; set; } = 100;
+        [BindProperty(SupportsGet = true)] public CatalogSize Format { get; set; } = CatalogSize.A4;
+        [BindProperty(SupportsGet = true)] public CatalogBinding Binding { get; set; } = CatalogBinding.Staple;
+        [BindProperty(SupportsGet = true)] public int InnerPageCount { get; set; } = 12;
+        [BindProperty(SupportsGet = true)] public int InnerPaper { get; set; } = 130;
+        [BindProperty(SupportsGet = true)] public bool HasCover { get; set; } = true;
+        [BindProperty(SupportsGet = true)] public int CoverPaper { get; set; } = 250;
+        [BindProperty(SupportsGet = true)] public string CoverPrint { get; set; } = "44";
+        [BindProperty(SupportsGet = true)] public LaminationType Lamination { get; set; } = LaminationType.None;
+        [BindProperty(SupportsGet = true), Range(MIN_QUANTITY, MAX_QUANTITY, ConvertValueInInvariantCulture = true, ParseLimitsInInvariantCulture = true)] public int Quantity { get; set; } = 100;
 
 
         public CatalogQuoteResponse? response;
@@ -117,7 +117,11 @@ namespace PrintABC.Pages
             if (response!.Status == ValidationStatus.ManualQuote)
                 sb.Append(L["msg_ask"]);
             else
-                sb.Append($"{L["msg_price"]}: {response.PriceIncVatIls}₪ {L["msg_with_vat"]}");
+            {
+                sb.Append(string.Format(L["msg_price_line"], response.PriceIncVatIls));
+                sb.Append(newline);
+                sb.Append(L["msg_confirm"]);
+            }
             sb.Append(newline);
             sb.Append(L["msg_file_whatsapp"]);
             WhatsappMessage = sb.ToString();

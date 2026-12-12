@@ -221,11 +221,11 @@
                 <legend>@L["cover_print_label"]</legend>
                 <div class="opt-list">
                     <label class="pill">
-                        <input type="radio" name="CoverPrint" value="40">
+                        <input type="radio" name="CoverPrint" value="40" checked="@(Model.CoverPrint == "40")">
                         <span>@L["cover_print_40"]</span>
                     </label>
                     <label class="pill">
-                        <input type="radio" name="CoverPrint" value="44" checked="">
+                        <input type="radio" name="CoverPrint" value="44" checked="@(Model.CoverPrint != "40")">
                         <span>@L["cover_print_44"]</span>
                     </label>
                 </div>
@@ -546,8 +546,15 @@
         }
 
         let controller;
+        
+        function saveToUrl() {
+            const params = new URLSearchParams(new FormData(form));
+            params.delete('__RequestVerificationToken');
+            history.replaceState(history.state, '', location.pathname + '?' + params.toString());
+        }
 
         async function triggerCalculation() {
+            saveToUrl();
             controller?.abort();
             controller = new AbortController();
             try {

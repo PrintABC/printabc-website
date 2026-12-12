@@ -277,7 +277,7 @@
     <value>איסוף עצמי מרח׳ שטמפפר 5, נתניה — חינם</value>
   </data>
   <data name="file_payment" xml:space="preserve">
-    <value>תשלום מחוץ לאתר: מזומן, אשראי, Bit או העברה בנקאית</value>
+    <value>תשלום מחוץ לאתר: מזומן, אשראי, Bit, PayBox או העברה בנקאית</value>
   </data>
   <data name="file_min_order" xml:space="preserve">
     <value>מינימום הזמנה — 118 ₪ כולל מע״מ</value>
@@ -313,7 +313,7 @@
     <value>חיתוך: {0}</value>
   </data>
   <data name="msg_price" xml:space="preserve">
-    <value>מחיר: {0} ₪ כולל מע״מ</value>
+    <value>סכום משוער כולל מע״מ: ₪ {0}</value>
   </data>
   <data name="msg_file_whatsapp" xml:space="preserve">
     <value>את קובץ ההדפסה אשלח מיד דרך %0a %F0%9F%93%8E%20← "מסמך" (לא "גלריה").</value>
@@ -323,5 +323,14 @@
   </data>
   <data name="mail_subject" xml:space="preserve">
     <value>הזמנת מדבקות</value>
+  </data>
+  <data name="msg_confirm" xml:space="preserve">
+    <value>ההזמנה תאושר לאחר בדיקת הקובץ.</value>
+  </data>
+  <data name="msg_ask" xml:space="preserve">
+    <value>אשמח להצעת מחיר אישית.</value>
+  </data>
+  <data name="error_size_step" xml:space="preserve">
+    <value>הגודל מוזן בקפיצות של 0.1 ס״מ, למשל 5 או 5.5.</value>
   </data>
 </root>

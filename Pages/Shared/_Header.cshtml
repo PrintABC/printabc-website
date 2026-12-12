@@ -46,7 +46,23 @@
             {
                 <a class="btn-icon lang-short" href="@targetUrl" lang="he" hreflang="he" aria-label="גרסה בעברית">עב</a>
             }
-            <a class="btn btn--primary header-cta" href="/stickers">@L["calc_price"]</a>
+            @{
+                //on a product page the button leads to this page's calculator, elsewhere to stickers
+                var calcAnchors = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+                {
+                    ["/stickers"] = "#calc-form",
+                    ["/Catalogs"] = "#calc-form",
+                    ["/Business-cards"] = "#cards-calc",
+                    ["/Envelopes"] = "#env-calc",
+                    ["/Events"] = "#ev-calc",
+                    ["/Rollup"] = "#ru-calc",
+                    ["/Banners"] = "#bn-calc",
+                    ["/Pinkasim"] = "#pk-calc"
+                };
+                var ctaPage = ViewContext.RouteData.Values["page"]?.ToString() ?? "";
+                var ctaHref = calcAnchors.TryGetValue(ctaPage, out var ctaAnchor) ? ctaAnchor : "/stickers";
+            }
+            <a class="btn btn--primary header-cta" href="@ctaHref">@L["calc_price"]</a>
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="@L["open_mobile_menu_aria"]"><svg class="icon icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg><svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" /></svg></button>
         </div>
     </div>
@@ -86,3 +102,8 @@
         </div>
     </section>
 </header>
+<script>
+    //language switch keeps the calculator parameters stored in the address
+    document.querySelectorAll('a[hreflang]').forEach(a =>
+        a.addEventListener('click', () => { a.href = a.pathname + location.search; }));
+</script>

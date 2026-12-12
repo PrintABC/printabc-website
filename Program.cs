@@ -75,11 +75,27 @@ namespace PrintABC
                 o.KnownIPNetworks.Clear();
                 o.KnownProxies.Clear();
             });
-            
+
+            builder.Services.AddHsts(o => o.MaxAge = TimeSpan.FromDays(365));
 
             var app = builder.Build();
 
             app.UseForwardedHeaders();
+
+            app.Use(async (ctx, next) =>
+            {
+                var path = ctx.Request.Path.Value ?? "/";
+                if ((HttpMethods.IsGet(ctx.Request.Method) || HttpMethods.IsHead(ctx.Request.Method)) && !Path.HasExtension(path))
+                {
+                    var normalized = SeoUrls.Normalize(path);
+                    if (normalized != path)
+                    {
+                        ctx.Response.Redirect(normalized + ctx.Request.QueryString, permanent: true);
+                        return;
+                    }
+                }
+                await next();
+            });
 
             // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
@@ -89,13 +105,19 @@ namespace PrintABC
                 app.UseHsts();
             }
 
+            app.UseStatusCodePagesWithReExecute("/NotFound");
+
             app.UseHttpsRedirection();
 
             //do not index the testing environment
             app.Use(async (ctx, next) =>
             {
-                if (ctx.Request.Host.Host.EndsWith(".run.app", StringComparison.OrdinalIgnoreCase))
+                if (IsTestHost(ctx.Request))
                     ctx.Response.Headers["X-Robots-Tag"] = "noindex, nofollow";
+                ctx.Response.Headers["X-Content-Type-Options"] = "nosniff";
+                ctx.Response.Headers["Referrer-Policy"] = "strict-origin-when-cross-origin";
+                ctx.Response.Headers["X-Frame-Options"] = "DENY";
+                ctx.Response.Headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=(), payment=()";
                 await next();
             });
 
@@ -109,7 +131,41 @@ namespace PrintABC
             app.MapRazorPages()
                .WithStaticAssets();
 
+            app.MapGet("/robots.txt", (HttpRequest req) =>
+            {
+                var text = IsTestHost(req)
+                    ? "User-agent: *\nDisallow: /\n"
+                    : $"User-agent: *\nAllow: /\n\nSitemap: {SeoUrls.BaseUrl(req)}/sitemap.xml\n";
+                return Results.Text(text, "text/plain; charset=utf-8");
+            });
+            app.MapGet("/sitemap.xml", (HttpRequest req) =>
+            {
+                var baseUrl = SeoUrls.BaseUrl(req);
+                var sb = new System.Text.StringBuilder();
+                sb.AppendLine("<?xml version=\"1.0\" encoding=\"UTF-8\"?>");
+                sb.AppendLine("<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:xhtml=\"http://www.w3.org/1999/xhtml\">");
+                foreach (var he in SeoUrls.Pages)
+                {
+                    var ru = SeoUrls.RussianPath(he);
+                    foreach (var loc in new[] { he, ru })
+                    {
+                        sb.AppendLine("  <url>");
+                        sb.AppendLine($"    <loc>{baseUrl}{loc}</loc>");
+                        sb.AppendLine($"    <xhtml:link rel=\"alternate\" hreflang=\"he\" href=\"{baseUrl}{he}\"/>");
+                        sb.AppendLine($"    <xhtml:link rel=\"alternate\" hreflang=\"ru\" href=\"{baseUrl}{ru}\"/>");
+                        sb.AppendLine($"    <xhtml:link rel=\"alternate\" hreflang=\"x-default\" href=\"{baseUrl}{he}\"/>");
+                        sb.AppendLine("  </url>");
+                    }
+                }
+                sb.AppendLine("</urlset>");
+                return Results.Text(sb.ToString(), "application/xml; charset=utf-8");
+            });
+
             app.Run();
         }
+
+        private static bool IsTestHost(HttpRequest req) =>
+            req.Host.Host.EndsWith(".run.app", StringComparison.OrdinalIgnoreCase)
+            || req.Host.Host.EndsWith(".azurewebsites.net", StringComparison.OrdinalIgnoreCase);
     }
 }

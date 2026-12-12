@@ -16,6 +16,8 @@ namespace PrintABC.Pages
         {
             RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier;
         }
+
+        public void OnPost() => OnGet();
     }
 
 }

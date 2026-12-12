@@ -127,7 +127,7 @@
     <value>Наклейки любой формы — цена сразу онлайн</value>
   </data>
   <data name="hero_lead" xml:space="preserve">
-    <value>Выберите материал, форму, размер и тираж — цена с НДС сразу. Заказ на сайте 24/7.</value>
+    <value>Выберите материал, форму, размер и тираж — цена с НДС сразу. Расчёт цены и заявка — 24/7.</value>
   </data>
   <data name="proof" xml:space="preserve">
     <value>Перед печатью — фото или видео пробного оттиска на ваше утверждение</value>
@@ -160,7 +160,7 @@
     <value>Бесплатно, ул. Штампфер 5, Нетания — в часы работы.</value>
   </data>
   <data name="order_site" xml:space="preserve">
-    <value>Заказ на сайте 24/7</value>
+    <value>Расчёт цены и заявка — 24/7</value>
   </data>
   <data name="order_description" xml:space="preserve">
     <value>Рассчитать, отправить заказ и макет в WhatsApp — даже вне рабочих часов.</value>
@@ -208,7 +208,7 @@
     <value>Конверты</value>
   </data>
   <data name="envelopes_description" xml:space="preserve">
-    <value>Фирменные конверты с логотипом и адресом, любых размеров.</value>
+    <value>Три размера конвертов с готовыми ценами. От 100 шт.</value>
   </data>
   <data name="catalogs" xml:space="preserve">
     <value>Каталоги</value>
@@ -253,10 +253,10 @@
     <value>Отправляете макет в WhatsApp</value>
   </data>
   <data name="send_file_description" xml:space="preserve">
-    <value>Кнопка «Заказать в WhatsApp» откроет чат с готовым текстом заказа. Отправьте его и прикрепите файл через 📎 → «Документ» (PDF, PNG или JPEG).</value>
+    <value>Кнопка «Заказать в WhatsApp» откроет чат с готовым текстом заказа. Отправьте его и прикрепите макет через 📎 → «Документ». Формат для вашего изделия смотрите в &lt;a href="/ru/file-requirements"&gt;требованиях к макетам&lt;/a&gt;.</value>
   </data>
   <data name="pay_line" xml:space="preserve">
-    <value>Оплата вне сайта: наличные, карта, Bit или банковский перевод.</value>
+    <value>Оплата вне сайта: наличные, карта, Bit, PayBox или банковский перевод.</value>
   </data>
   <data name="what_clients_say" xml:space="preserve">
     <value>Что говорят клиенты</value>
@@ -334,7 +334,7 @@
     <value>Вс–Чт  </value>
   </data>
   <data name="hours_sub" xml:space="preserve">
-    <value>Заказ на сайте — круглосуточно</value>
+    <value>Расчёт цены и заявка — круглосуточно</value>
   </data>
   <data name="phone_label" xml:space="preserve">
     <value>Телефон</value>
@@ -397,7 +397,7 @@
     <value>PrintABC — наклейки и печать в Нетании</value>
   </data>
   <data name="meta_description" xml:space="preserve">
-    <value>Выберите материал, форму, размер и тираж — цена с НДС сразу. Заказ на сайте 24/7.</value>
+    <value>Выберите материал, форму, размер и тираж — цена с НДС сразу. Расчёт цены и заявка — 24/7.</value>
   </data>
   <data name="map_open" xml:space="preserve">
     <value>Открыть в Google Maps</value>
@@ -406,7 +406,7 @@
     <value>Как отменить заказ</value>
   </data>
   <data name="cancel_intro" xml:space="preserve">
-    <value>До подтверждения заказа («&amp;lt;bdi lang="he"&amp;gt;מאשר/ת&amp;lt;/bdi&amp;gt;»), а если нужна проба, то до её утверждения, отмена бесплатна. После этого отменить заказ нельзя, кроме случаев, предусмотренных законом. Способы отмены:</value>
+    <value>До подтверждения заказа («&lt;bdi lang="he"&gt;מאשר/ת&lt;/bdi&gt;»), а если нужна проба, то до её утверждения, отмена бесплатна. После этого отменить заказ нельзя, кроме случаев, предусмотренных законом. Способы отмены:</value>
   </data>
   <data name="cancel_mail" xml:space="preserve">
     <value>Письмом</value>

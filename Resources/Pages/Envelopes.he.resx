@@ -121,14 +121,14 @@
     <value>הדפסה על מעטפות 11×23, 18×25, 24×34 ס״מ, שחור-לבן או צבע, החל מ-100 יח׳. החל מ-120 ₪ כולל מע״מ, 1-7 ימי עבודה.</value>
   </data>
   <data name="meta_title" xml:space="preserve">
-    <value>הדפסת מעטפות בנתניה — דפוס ABC</value>
+    <value>הדפסת מעטפות בנתניה — דפוס איי.בי.סי</value>
   </data>
   <data name="whatsapp_template" xml:space="preserve">
     <value>שלום! אני רוצה להזמין הדפסה על מעטפות.%0a
 גודל: {size}%0a
 הדפסה: {print}%0a
 כמות: {qty} יח׳%0a
-מחיר: {price} ₪ כולל מע״מ%0a
+סכום משוער כולל מע״מ: ₪ {price}%0aההזמנה תאושר לאחר בדיקת הקובץ.%0a
 את קובץ ההדפסה אשלח מיד דרך %0a📎 ← "מסמך" (לא "גלריה").</value>
   </data>
   <data name="tab_s" xml:space="preserve">

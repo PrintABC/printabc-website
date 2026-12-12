@@ -294,8 +294,25 @@
             totalPrice.textContent = sel.price + " ₪";
             updateSummary(sel);
             updateWhatsappLink(sel);
+            saveToUrl(sel);
         }
 
+        function saveToUrl(sel) {
+            const params = new URLSearchParams({ size: sel.size, qty: sel.qty, print: sel.print });
+            history.replaceState(history.state, '', location.pathname + '?' + params.toString());
+        }
+
+        function restoreFromUrl() {
+            const params = new URLSearchParams(location.search);
+            const radio = document.querySelector(`#env-calc input[name="size"][value="${CSS.escape(params.get('size') || '')}"]`);
+            if (radio) radio.checked = true;
+            const table = getTable(getCheckedSize());
+            const row = table.querySelector(`tbody tr[data-qty="${CSS.escape(params.get('qty') || '')}"]`);
+            const btn = row?.querySelector(`.price-btn[data-print="${CSS.escape(params.get('print') || '')}"]`);
+            if (btn) selectButton(btn);
+            activeTable = table;
+        }
+        if (location.search) restoreFromUrl();
         switchSize(getCheckedSize());
     </script>
 }

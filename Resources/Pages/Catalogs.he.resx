@@ -319,7 +319,7 @@
     <value>איסוף עצמי בלבד: רח׳ שטמפפר 5, נתניה — ללא תשלום. אין משלוחים.</value>
   </data>
   <data name="file_payment" xml:space="preserve">
-    <value>תשלום מחוץ לאתר: מזומן, אשראי, Bit או העברה בנקאית</value>
+    <value>תשלום מחוץ לאתר: מזומן, אשראי, Bit, PayBox או העברה בנקאית</value>
   </data>
   <data name="file_min_order" xml:space="preserve">
     <value>מינימום הזמנה — 150 ₪ כולל מע״מ</value>
@@ -437,5 +437,11 @@
   </data>
   <data name="error_qty_max" xml:space="preserve">
     <value>הכמות שהוזנה גדולה מדי</value>
+  </data>
+  <data name="msg_price_line" xml:space="preserve">
+    <value>סכום משוער כולל מע״מ: ₪ {0}</value>
+  </data>
+  <data name="msg_confirm" xml:space="preserve">
+    <value>ההזמנה תאושר לאחר בדיקת הקובץ.</value>
   </data>
 </root>

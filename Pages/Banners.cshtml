@@ -298,6 +298,8 @@
 
         function updateDisplayPrice(showSizeError, showQtyError) {
             const sel = getSelection();
+            history.replaceState(history.state, '', location.pathname + '?'
+                + new URLSearchParams({ w: sel.w, h: sel.h, fin: sel.finish, qty: sel.qty }).toString());
             sizeErrorShown = showError(sizeError, [widthInput, heightInput], sel.sizeError, showSizeError);
             qtyErrorShown = showError(qtyError, [qtyInput], sel.qtyError, showQtyError);
             updateBigLink(sel);
@@ -317,6 +319,16 @@
             unitPrice.textContent = "" + unit + " ₪";
             totalPrice.textContent = "" + total + " ₪";
             updateWhatsappLink(sel, unit, total);
+        }
+
+        //keep the chosen parameters in the address, so that switching the language keeps them
+        if (location.search) {
+            const params = new URLSearchParams(location.search);
+            if (params.has('w')) widthInput.value = params.get('w').slice(0, 6);
+            if (params.has('h')) heightInput.value = params.get('h').slice(0, 6);
+            if (params.has('qty')) qtyInput.value = params.get('qty').slice(0, 6);
+            const fin = document.querySelector(`#bn-calc input[name="fin"][value="${CSS.escape(params.get('fin') || '')}"]`);
+            if (fin) fin.checked = true;
         }
 
         updateDisplayPrice(false, false);

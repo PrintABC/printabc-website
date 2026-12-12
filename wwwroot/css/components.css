@@ -748,7 +748,9 @@ textarea.field__input {
     border-radius: 16px;
     background: var(--c-surface);
 }
-
+#calc-price {
+    scroll-margin-top: 80px;
+}
 .price-box--pending {
     opacity: .5;
     transition: opacity .15s;

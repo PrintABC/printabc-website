@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="meta_title" xml:space="preserve">
-    <value>רול אפ ⁦85×200⁩ ס״מ בנתניה — דפוס ABC</value>
+    <value>רול אפ ⁦85×200⁩ ס״מ בנתניה — דפוס איי.בי.סי</value>
   </data>
   <data name="meta_description" xml:space="preserve">
     <value>רול אפ ⁦85×200⁩ ס״מ כולל הדפסה ותיק: ‎280 ₪‎ כולל מע״מ, 3 יח׳ — ‎250 ₪‎ ליחידה. 1-7 ימי עבודה, איסוף עצמי בנתניה.</value>
@@ -130,7 +130,7 @@
     <value>רול אפ ⁦85×200⁩ ס״מ · מתקן, הדפסה ותיק · החל מ-‎250 ₪‎ ליחידה · מחירים כולל מע״מ</value>
   </data>
   <data name="rollup_img_alt" xml:space="preserve">
-    <value>רול אפ ⁦85×200⁩ ס״מ שהודפס בדפוס ABC</value>
+    <value>רול אפ ⁦85×200⁩ ס״מ שהודפס בדפוס איי.בי.סי</value>
   </data>
   <data name="qty_title" xml:space="preserve">
     <value>כמות</value>
@@ -184,10 +184,10 @@
     <value>דרישות לקובץ</value>
   </data>
   <data name="file_1" xml:space="preserve">
-    <value>PDF בגודל ⁦85×200⁩ ס״מ, רזולוציה ‏150 dpi ומעלה בגודל מלא</value>
+    <value>גודל הרול־אפ המוגמר: ⁦85×200⁩ ס״מ. קובץ PDF, רזולוציה ‏150 dpi ומעלה בגודל מלא</value>
   </data>
   <data name="file_2" xml:space="preserve">
-    <value>תוספת חיתוך ‏3 מ״מ מכל צד: קובץ ⁦856×2006⁩ מ״מ</value>
+    <value>גודל קובץ ה-PDF כולל גלישה של ‏3 מ״מ מכל צד: ⁦856×2006⁩ מ״מ</value>
   </data>
   <data name="file_3" xml:space="preserve">
     <value>‏10 הס״מ התחתונים — בלי טקסט: הם נכנסים לתוך המתקן</value>
@@ -227,7 +227,7 @@
 גודל: ⁦85×200⁩ ס״מ%0a
 ערכה: מתקן %2B הדפסה %2B תיק נשיאה%0a
 כמות: {qty} יח׳%0a
-מחיר: {price} ₪ כולל מע״מ%0a
+סכום משוער כולל מע״מ: ₪ {price}%0aההזמנה תאושר לאחר בדיקת הקובץ.%0a
 את קובץ ההדפסה אשלח מיד דרך %0a📎 ← "מסמך" (לא "גלריה").</value>
   </data>
   <data name="wa_more" xml:space="preserve">

@@ -75,9 +75,9 @@
         <h2 id="sum-h">@L["your_order"]</h2>
         <fieldset class="opt-group">
             <legend>@L["additions"]</legend>
-            <label class="check"><input autocomplete="off" type="checkbox" id="opt-lam-gloss"><span>@L["addition_lamination_gloss"]</span></label>
-            <label class="check"><input autocomplete="off" type="checkbox" id="opt-lam-matte"><span>@L["addition_lamination_matte"]</span></label>
-            <label class="check"><input autocomplete="off" type="checkbox" id="opt-round"><span>@L["addition_round_corners"]</span></label>
+            <label class="check"><input autocomplete="off" type="checkbox" id="opt-lam-gloss"><span>@L["addition_lamination_gloss"] <span class="addon-price ltr" data-addon="lam"></span></span></label>
+            <label class="check"><input autocomplete="off" type="checkbox" id="opt-lam-matte"><span>@L["addition_lamination_matte"] <span class="addon-price ltr" data-addon="lam"></span></span></label>
+            <label class="check"><input autocomplete="off" type="checkbox" id="opt-round"><span>@L["addition_round_corners"] <span class="addon-price ltr" data-addon="round"></span></span></label>
         </fieldset>
         <div class="price-box">
             <strong>
@@ -242,6 +242,9 @@
             }
 
             let addText = adds.join(', ');
+            //no finish chosen: drop the whole "finish" line
+            if (!addText)
+                template = template.replace(/[^\n]*\{adds\}[^\n]*\n?/, '');
             let sides = priceButtons[getSelectedPriceId()].dataset.sides == "one" ? onesideText.value : twosideText.value;
             data = {
                 qty: getSelectedQuantity(),
@@ -259,7 +262,36 @@
             let price = calculateTotalPrice();
             totalPrice.innerText = price + " ₪";
             updateWhatsappLink(price);
+            saveToUrl();
+            //surcharges for the chosen quantity next to the options: on phones the table hides these columns
+            const id = getSelectedPriceId();
+            if (id >= 0) {
+                document.querySelectorAll('.addon-price[data-addon="lam"]').forEach(x => x.textContent = "+" + lams[id] + " ₪");
+                document.querySelectorAll('.addon-price[data-addon="round"]').forEach(x => x.textContent = "+" + rounds[id] + " ₪");
+            }
         }
+
+        function saveToUrl() {
+            const id = getSelectedPriceId();
+            if (id < 0) return;
+            const params = new URLSearchParams({
+                qty: getSelectedQuantity(),
+                sides: priceButtons[id].dataset.sides,
+                lam: lamMatteAdd.checked ? "matte" : lamGlossAdd.checked ? "gloss" : "none",
+                round: roundAdd.checked ? "1" : "0",
+            });
+            history.replaceState(history.state, '', location.pathname + '?' + params.toString());
+        }
+        function restoreFromUrl() {
+            const params = new URLSearchParams(location.search);
+            const btn = Array.from(priceButtons).find(b =>
+                b.closest('tr')?.dataset.qty === params.get('qty') && b.dataset.sides === params.get('sides'));
+            if (btn) btn.click();
+            lamMatteAdd.checked = params.get('lam') === 'matte';
+            lamGlossAdd.checked = params.get('lam') === 'gloss';
+            roundAdd.checked = params.get('round') === '1';
+        }
+        if (location.search) restoreFromUrl();
 
         updateAdditionalLabels();
         updateDisplayPrice();

@@ -319,7 +319,7 @@
     <value>Только самовывоз: ул. Штампфер 5, Нетания — бесплатно. Доставки нет.</value>
   </data>
   <data name="file_payment" xml:space="preserve">
-    <value>Оплата вне сайта: наличные, карта, Bit или перевод</value>
+    <value>Оплата вне сайта: наличные, карта, Bit, PayBox или перевод</value>
   </data>
   <data name="file_min_order" xml:space="preserve">
     <value>Минимальный заказ — 150 ₪ с НДС</value>
@@ -437,5 +437,11 @@
   </data>
   <data name="error_qty_max" xml:space="preserve">
     <value>Введённое количество слишком большое.</value>
+  </data>
+  <data name="msg_price_line" xml:space="preserve">
+    <value>Предварительная сумма с НДС: {0} ₪</value>
+  </data>
+  <data name="msg_confirm" xml:space="preserve">
+    <value>Заказ подтверждается после проверки файла.</value>
   </data>
 </root>

@@ -223,7 +223,7 @@
     <value>איסוף עצמי מרח׳ שטמפפר 5, נתניה — חינם</value>
   </data>
   <data name="file_payment" xml:space="preserve">
-    <value>תשלום מחוץ לאתר: מזומן, אשראי, Bit או העברה בנקאית</value>
+    <value>תשלום מחוץ לאתר: מזומן, אשראי, Bit, PayBox או העברה בנקאית</value>
   </data>
   <data name="file_min_order" xml:space="preserve">
     <value>מינימום הזמנה — 100 ₪ כולל מע״מ</value>
@@ -272,7 +272,7 @@
 הדפסה: {sides} %0a
 כמות: {qty} יח׳ %0a
 גימור: {adds} %0a
-מחיר: {price} ₪ כולל מע״מ %0a
+סכום משוער כולל מע״מ: ₪ {price}%0aההזמנה תאושר לאחר בדיקת הקובץ. %0a
 את קובץ ההדפסה אשלח מיד דרך %0a 📎 ← "מסמך" (לא "גלריה").</value>
   </data>
   <data name="meta_title" xml:space="preserve">

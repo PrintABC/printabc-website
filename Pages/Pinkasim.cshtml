@@ -125,6 +125,14 @@
         <p class="field__hint">@L["inc_vat"]</p>
         <div class="price-box__row"><span>@L["price_ready"]</span><span>@L["prep_time"]</span></div>
     </div>
+    <fieldset class="opt-group pk-file" id="pk-file">
+        <legend>@L["file_source"]</legend>
+        <div class="opt-list">
+            <label class="pill"><input autocomplete="off" type="radio" name="file" value="own" checked><span>@L["file_own"]</span></label>
+            <label class="pill"><input autocomplete="off" type="radio" name="file" value="template"><span>@L["file_template"]</span></label>
+            <label class="pill"><input autocomplete="off" type="radio" name="file" value="repeat"><span>@L["file_repeat"]</span></label>
+        </div>
+    </fieldset>
     <a class="btn btn--whatsapp btn--lg" id="pk-next" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg><span>@L["next_load_file"]</span></a>
     <partial name="_OrderNote" />
     <a class="calc__ask" href="https://wa.me/@(PHONE_NUMBER)"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg>@L["question_write_us"]</a>
@@ -196,6 +204,17 @@
         const sumText = document.getElementById("pk-sum-text");
         const totalPrice = document.getElementById("pk-total");
         const whatsappButton = document.getElementById("pk-next");
+        const fileTexts = {
+            own: @Json.Serialize(L["wa_file_own"]),
+            template: @Json.Serialize(L["wa_file_template"]),
+            repeat: @Json.Serialize(L["wa_file_repeat"]),
+        };
+        const fileRadios = document.querySelectorAll('#pk-file input[name="file"]');
+        fileRadios.forEach(x => x.addEventListener('change', () => updateDisplayPrice()));
+        function getCheckedFile() {
+            const checked = document.querySelector('#pk-file input[name="file"]:checked');
+            return checked ? checked.value : "own";
+        }
 
         let activeTable = getTable(getCheckedKind());
 
@@ -287,6 +306,7 @@
                 copies: copiesTexts[sel.copies].value,
                 qty: getQtyText(sel.qty),
                 price: sel.price,
+                file: fileTexts[getCheckedFile()].value,
             };
             for (const [key, value] of Object.entries(data)) {
                 template = template.replaceAll(`{${key}}`, value);
@@ -299,7 +319,27 @@
             totalPrice.textContent = "" + sel.price + " ₪";
             updateSummary(sel);
             updateWhatsappLink(sel);
+            saveToUrl(sel);
         }
+
+        function saveToUrl(sel) {
+            const params = new URLSearchParams({ kind: sel.kind, qty: sel.qty, copies: sel.copies, file: getCheckedFile() });
+            history.replaceState(history.state, '', location.pathname + '?' + params.toString());
+        }
+
+        function restoreFromUrl() {
+            const params = new URLSearchParams(location.search);
+            const kindRadio = document.querySelector(`#pk-calc input[name="kind"][value="${CSS.escape(params.get('kind') || '')}"]`);
+            if (kindRadio) kindRadio.checked = true;
+            const fileRadio = document.querySelector(`#pk-file input[name="file"][value="${CSS.escape(params.get('file') || '')}"]`);
+            if (fileRadio) fileRadio.checked = true;
+            const table = getTable(getCheckedKind());
+            const row = table.querySelector(`tbody tr[data-qty="${CSS.escape(params.get('qty') || '')}"]`);
+            const btn = row?.querySelector(`.price-btn[data-copies="${CSS.escape(params.get('copies') || '')}"]`);
+            if (btn) selectButton(btn);
+            activeTable = table;
+        }
+        if (location.search) restoreFromUrl();
 
         switchKind(getCheckedKind());
     </script>

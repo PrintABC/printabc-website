@@ -707,7 +707,27 @@
             totalPrice.textContent = "" + sel.price + " ₪";
             updateSummary(sel);
             updateWhatsappLink(sel);
+            saveToUrl(sel);
         }
+
+        function saveToUrl(sel) {
+            const params = new URLSearchParams({ size: sel.size, paper: sel.paper, qty: sel.qty, sides: sel.sides });
+            history.replaceState(history.state, '', location.pathname + '?' + params.toString());
+        }
+
+        function restoreFromUrl() {
+            const params = new URLSearchParams(location.search);
+            const sizeRadio = document.querySelector(`#ev-calc input[name="size"][value="${CSS.escape(params.get('size') || '')}"]`);
+            if (sizeRadio) sizeRadio.checked = true;
+            const paperRadio = document.querySelector(`#ev-calc input[name="paper"][value="${CSS.escape(params.get('paper') || '')}"]`);
+            if (paperRadio) paperRadio.checked = true;
+            const table = getTable(getCheckedSize(), getCheckedPaper());
+            const row = table?.querySelector(`tbody tr[data-qty="${CSS.escape(params.get('qty') || '')}"]`);
+            const btn = row?.querySelector(`.price-btn[data-sides="${CSS.escape(params.get('sides') || '')}"]`);
+            if (btn) selectButton(btn);
+            if (table) activeTable = table;
+        }
+        if (location.search) restoreFromUrl();
 
         switchTable(getCheckedSize(), getCheckedPaper());
 

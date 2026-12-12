@@ -514,6 +514,10 @@
     scroll-margin-top: calc(var(--header-h) + 16px);
 }
 
+#calc-price {
+    scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
 .calc__head {
     display: flex;
     align-items: baseline;
@@ -1716,4 +1720,34 @@
     .cat-book__title {
         font-size: 22px;
     }
+}
+
+/* Business cards on phones: quantity and both print prices fit without side scrolling,
+surcharges are shown next to the finish options  */
+.addon-price {
+    color: var(--c-muted);
+    font-size: .9em;
+}
+
+@media (max-width: 480px) {
+    #price-table th:nth-child(4),
+    #price-table th:nth-child(5),
+    #price-table td.addon {
+        display: none;
+    }
+
+    #price-table {
+        min-width: 0;
+    }
+
+        #price-table th,
+        #price-table td {
+            padding-inline: 4px;
+        }
+
+        #price-table thead th {
+            font-size: .85em;
+            hyphens: auto;
+            overflow-wrap: anywhere;
+        }
 }

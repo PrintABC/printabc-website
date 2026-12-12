@@ -118,7 +118,7 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="meta_title" xml:space="preserve">
-    <value>הדפסת הזמנות וגלויות לאירועים בנתניה — דפוס ABC</value>
+    <value>הדפסת הזמנות וגלויות לאירועים בנתניה — דפוס איי.בי.סי</value>
   </data>
   <data name="meta_description" xml:space="preserve">
     <value>הזמנות וגלויות 10×15, 12×18, 15×15, 21×10 ס״מ על כרומו מט 250/300 גר׳, צד אחד או דו-צדדי, החל מ-50 יח׳, 1-7 ימי עבודה.</value>
@@ -130,7 +130,7 @@
     <value>הזמנות וגלויות · 4 גדלים · 250 או 300 גר׳ · החל מ-50 יח׳ · מחירים כולל מע״מ</value>
   </data>
   <data name="events_img_alt" xml:space="preserve">
-    <value>הזמנות וגלויות שהודפסו בדפוס ABC</value>
+    <value>הזמנות וגלויות שהודפסו בדפוס איי.בי.סי</value>
   </data>
   <data name="size_title" xml:space="preserve">
     <value>גודל</value>
@@ -241,7 +241,7 @@
     <value>איסוף עצמי בלבד: רח׳ שטמפפר 5, נתניה — ללא תשלום. אין משלוחים.</value>
   </data>
   <data name="pay" xml:space="preserve">
-    <value>תשלום באיסוף: מזומן, אשראי, Bit או העברה בנקאית</value>
+    <value>תשלום באיסוף: מזומן, אשראי, Bit, PayBox או העברה בנקאית</value>
   </data>
   <data name="after_order" xml:space="preserve">
     <value>מה קורה אחרי ההזמנה</value>
@@ -264,7 +264,7 @@
 נייר: כרומו מט {paper} גר׳%0a
 הדפסה: {sides}%0a
 כמות: {qty} יח׳%0a
-מחיר: {price} ₪ כולל מע״מ%0a
+סכום משוער כולל מע״מ: ₪ {price}%0aההזמנה תאושר לאחר בדיקת הקובץ.%0a
 את קובץ ההדפסה אשלח מיד דרך %0a📎 ← "מסמך" (לא "גלריה").</value>
   </data>
   <data name="wa_sides_1" xml:space="preserve">

@@ -127,7 +127,7 @@
     <value>פנקסי קבלות וחשבוניות ממוספרים על נייר כימי, 50 סטים. A5 או 6 בדף A4. החל מ-72 ₪ כולל מע״מ, 1-7 ימי עבודה.</value>
   </data>
   <data name="meta_title" xml:space="preserve">
-    <value>הדפסת פנקסים בנתניה — דפוס ABC</value>
+    <value>הדפסת פנקסים בנתניה — דפוס איי.בי.סי</value>
   </data>
   <data name="pinkasim_description" xml:space="preserve">
     <value>קבלות, חשבוניות, הזמנות עבודה · נייר כימי · מספור · מחירים כולל מע״מ</value>
@@ -164,8 +164,8 @@
 סוג: {kind}%0a
 מספר העתקים: {copies}%0a
 כמות: {qty}, 50 סטים בכל פנקס%0a
-מחיר: {price} ₪ כולל מע״מ%0a
-את קובץ ההדפסה אצרף בהודעה הבאה %0a📎 ← "מסמך" (לא "גלריה").</value>
+סכום משוער כולל מע״מ: ₪ {price}%0aההזמנה תאושר לאחר בדיקת הקובץ.%0a
+{file}</value>
   </data>
   <data name="wa_kind_a5" xml:space="preserve">
     <value>A5</value>
@@ -255,7 +255,7 @@
     <value>איסוף עצמי בלבד: רח׳ שטמפפר 5, נתניה — ללא תשלום. אין משלוחים.</value>
   </data>
   <data name="pay" xml:space="preserve">
-    <value>תשלום באיסוף: מזומן, אשראי, Bit או העברה בנקאית</value>
+    <value>תשלום באיסוף: מזומן, אשראי, Bit, PayBox או העברה בנקאית</value>
   </data>
   <data name="after_order" xml:space="preserve">
     <value>מה קורה אחרי ההזמנה</value>
@@ -289,5 +289,26 @@
   </data>
   <data name="summary_line_sixes_one" xml:space="preserve">
     <value>פנקס שישיות אחד (6 טפסים בדף A4), {copies}, 50 סטים בפנקס</value>
+  </data>
+  <data name="file_source" xml:space="preserve">
+    <value>קובץ להדפסה</value>
+  </data>
+  <data name="file_own" xml:space="preserve">
+    <value>אשלח קובץ</value>
+  </data>
+  <data name="file_template" xml:space="preserve">
+    <value>הכניסו לתבנית שלכם</value>
+  </data>
+  <data name="file_repeat" xml:space="preserve">
+    <value>כמו בפעם הקודמת</value>
+  </data>
+  <data name="wa_file_own" xml:space="preserve">
+    <value>את קובץ ההדפסה אצרף בהודעה הבאה %0a📎 ← "מסמך" (לא "גלריה").</value>
+  </data>
+  <data name="wa_file_template" xml:space="preserve">
+    <value>אשלח לוגו ופרטי העסק – נא להכניס אותם לתבנית הסטנדרטית שלכם.</value>
+  </data>
+  <data name="wa_file_repeat" xml:space="preserve">
+    <value>הזמנה חוזרת, לפי הקובץ מההזמנה הקודמת.</value>
   </data>
 </root>
