@@ -514,6 +514,11 @@
     scroll-margin-top: calc(var(--header-h) + 16px);
 }
 
+/* Bottom bar "calculate" button scrolls here (audit 12.12, item 1) */
+#calc-price {
+    scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
 .calc__head {
     display: flex;
     align-items: baseline;
