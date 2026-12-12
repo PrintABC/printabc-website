@@ -320,7 +320,28 @@
             totalPrice.textContent = "" + sel.price + " ₪";
             updateSummary(sel);
             updateWhatsappLink(sel);
+            saveToUrl(sel);
         }
+
+        //keep the chosen parameters in the address, so that switching the language keeps them (audit 12.12, item 2).
+        //Only product parameters: no price, no personal data, no cookies.
+        function saveToUrl(sel) {
+            const params = new URLSearchParams({ kind: sel.kind, qty: sel.qty, copies: sel.copies, file: getCheckedFile() });
+            history.replaceState(history.state, '', location.pathname + '?' + params.toString());
+        }
+        function restoreFromUrl() {
+            const params = new URLSearchParams(location.search);
+            const kindRadio = document.querySelector(`#pk-calc input[name="kind"][value="${CSS.escape(params.get('kind') || '')}"]`);
+            if (kindRadio) kindRadio.checked = true;
+            const fileRadio = document.querySelector(`#pk-file input[name="file"][value="${CSS.escape(params.get('file') || '')}"]`);
+            if (fileRadio) fileRadio.checked = true;
+            const table = getTable(getCheckedKind());
+            const row = table.querySelector(`tbody tr[data-qty="${CSS.escape(params.get('qty') || '')}"]`);
+            const btn = row?.querySelector(`.price-btn[data-copies="${CSS.escape(params.get('copies') || '')}"]`);
+            if (btn) selectButton(btn);
+            activeTable = table;
+        }
+        if (location.search) restoreFromUrl();
 
         switchKind(getCheckedKind());
     </script>

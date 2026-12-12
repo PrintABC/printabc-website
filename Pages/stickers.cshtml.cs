@@ -30,13 +30,13 @@ namespace PrintABC.Pages
             "<svg class=\"icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 8c2-4 7-4 8-1s5 1 5 5-4 7-8 6-9 1-9-4 2-3 4-6z\" /></svg>"
         ];
 
-        [BindProperty] public StickerMaterial Material { get; set; } = StickerMaterial.Paper;
-        [BindProperty] public ShapeType Shape { get; set; } = ShapeType.Circle;
-        [BindProperty, Range(typeof(decimal), "0.1", "100", ConvertValueInInvariantCulture = true, ParseLimitsInInvariantCulture = true)] public decimal DiameterCm { get; set; } = 5.0m;
-        [BindProperty, Range(typeof(decimal), "0.1", "100", ConvertValueInInvariantCulture = true, ParseLimitsInInvariantCulture = true)] public decimal WidthCm { get; set; } = 5.0m;
-        [BindProperty, Range(typeof(decimal), "0.1", "100", ConvertValueInInvariantCulture = true, ParseLimitsInInvariantCulture = true)] public decimal HeightCm { get; set; } = 5.0m;
-        [BindProperty, Range(1, 1_000_000, ConvertValueInInvariantCulture = true, ParseLimitsInInvariantCulture = true)] public int Quantity { get; set; } = 250;
-        [BindProperty] public CutMode CutMode { get; set; } = CutMode.Normal;
+        [BindProperty(SupportsGet = true)] public StickerMaterial Material { get; set; } = StickerMaterial.Paper;
+        [BindProperty(SupportsGet = true)] public ShapeType Shape { get; set; } = ShapeType.Circle;
+        [BindProperty(SupportsGet = true), Range(typeof(decimal), "0.1", "100", ConvertValueInInvariantCulture = true, ParseLimitsInInvariantCulture = true)] public decimal DiameterCm { get; set; } = 5.0m;
+        [BindProperty(SupportsGet = true), Range(typeof(decimal), "0.1", "100", ConvertValueInInvariantCulture = true, ParseLimitsInInvariantCulture = true)] public decimal WidthCm { get; set; } = 5.0m;
+        [BindProperty(SupportsGet = true), Range(typeof(decimal), "0.1", "100", ConvertValueInInvariantCulture = true, ParseLimitsInInvariantCulture = true)] public decimal HeightCm { get; set; } = 5.0m;
+        [BindProperty(SupportsGet = true), Range(1, 1_000_000, ConvertValueInInvariantCulture = true, ParseLimitsInInvariantCulture = true)] public int Quantity { get; set; } = 250;
+        [BindProperty(SupportsGet = true)] public CutMode CutMode { get; set; } = CutMode.Normal;
 
         public StickerQuoteResponse? response;
 
