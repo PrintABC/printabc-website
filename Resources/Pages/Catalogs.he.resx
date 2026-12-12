@@ -438,4 +438,10 @@
   <data name="error_qty_max" xml:space="preserve">
     <value>הכמות שהוזנה גדולה מדי</value>
   </data>
+  <data name="msg_price_line" xml:space="preserve">
+    <value>סכום משוער כולל מע״מ: ₪ {0}</value>
+  </data>
+  <data name="msg_confirm" xml:space="preserve">
+    <value>ההזמנה תאושר לאחר בדיקת הקובץ.</value>
+  </data>
 </root>

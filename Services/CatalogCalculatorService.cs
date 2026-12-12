@@ -12,6 +12,7 @@ namespace PrintABC.Services
         public enum LaminationType { None, Matte, Gloss }
         const decimal ClickColorIls = 0.13325m, UsdRateIls = 3.3m, StaplesPerCopyIls = 0.5m;
         const decimal MarkupThresholdIls = 200, MarkupLow = 5, MarkupHigh = 4.5m;
+        const decimal MarkupSmoothEndIls = 300;
         const decimal LaminationUsdPerM2 = 0.37m, SheetAreaM2 = 0.16104m, WasteRate = 0.1m, VatRate = 0.18m, MinOrderIls = 127.12m;
         const int PunchSec = 30, SpiralCloseSec = 30, LaborRateIlsPerHour = 200, MaxAutoPriceIls = 2000, MaxAutoQuantity = 100;
         const int StaplePageStep = 4, SpiralPageStep = 2, CoverPages = 4;
@@ -91,6 +92,13 @@ namespace PrintABC.Services
             if (pagesError != null)
                 return CatalogQuoteResponse.Error(pagesError);
 
+            //unknown paper from a forged request must not crash the page with 500 (audit 12.12, item 22);
+            //the form offers only 250/300 g for the cover. "input" falls back to the generic error message.
+            if (req.InnerPaper is not (80 or 130 or 170 or 250 or 300))
+                return CatalogQuoteResponse.Error("input");
+            if (req.HasCover && req.CoverPaper is not (250 or 300))
+                return CatalogQuoteResponse.Error("input");
+
             int sheetsPerCopy = req.Pages / 2;
             PaperInfo innerPaper = GetPaperInfo(req.InnerPaper);
             PaperInfo? coverPaper = req.HasCover ? GetPaperInfo(req.CoverPaper) : null;
@@ -142,7 +150,11 @@ namespace PrintABC.Services
 
             decimal costWithWaste = productionCost * (1 + WasteRate);
 
-            decimal markup = costWithWaste < MarkupThresholdIls ? MarkupLow : MarkupHigh;
+            //markup goes down smoothly from x5 to x4.5 while the cost grows from 200 to 300 ILS,
+            //so a bigger quantity is never cheaper than a smaller one (audit 12.12, item 5)
+            decimal markup = costWithWaste <= MarkupThresholdIls ? MarkupLow
+                : costWithWaste >= MarkupSmoothEndIls ? MarkupHigh
+                : MarkupLow - (MarkupLow - MarkupHigh) * (costWithWaste - MarkupThresholdIls) / (MarkupSmoothEndIls - MarkupThresholdIls);
             decimal calculatedPrice = Math.Round(costWithWaste * markup, 2, MidpointRounding.AwayFromZero);
             bool minApplied = calculatedPrice < MinOrderIls;
             decimal priceExVat = minApplied ? MinOrderIls : calculatedPrice;

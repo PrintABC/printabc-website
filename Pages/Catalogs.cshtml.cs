@@ -117,7 +117,12 @@ namespace PrintABC.Pages
             if (response!.Status == ValidationStatus.ManualQuote)
                 sb.Append(L["msg_ask"]);
             else
-                sb.Append($"{L["msg_price"]}: {response.PriceIncVatIls}₪ {L["msg_with_vat"]}");
+            {
+                //preliminary sum + confirmation after the file check (audit 12.12, item 6)
+                sb.Append(string.Format(L["msg_price_line"], response.PriceIncVatIls));
+                sb.Append(newline);
+                sb.Append(L["msg_confirm"]);
+            }
             sb.Append(newline);
             sb.Append(L["msg_file_whatsapp"]);
             WhatsappMessage = sb.ToString();
