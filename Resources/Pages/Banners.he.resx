@@ -286,10 +286,10 @@
     <value>ללא (חיתוך בלבד)</value>
   </data>
   <data name="wa_price_one" xml:space="preserve">
-    <value>מחיר: {total} ₪ כולל מע״מ</value>
+    <value>סכום משוער כולל מע״מ: ₪ {total}%0aההזמנה תאושר לאחר בדיקת הקובץ.</value>
   </data>
   <data name="wa_price_many" xml:space="preserve">
-    <value>מחיר: {unit} ₪ ליחידה, סה״כ {total} ₪ כולל מע״מ</value>
+    <value>סכום משוער כולל מע״מ: ₪ {unit} ליחידה, סה״כ ₪ {total}%0aההזמנה תאושר לאחר בדיקת הקובץ.</value>
   </data>
   <data name="wa_more" xml:space="preserve">
     <value>שלום! יש צורך ביותר מ-10 באנרים PVC. כמה זה יעלה?</value>

@@ -242,6 +242,9 @@
             }
 
             let addText = adds.join(', ');
+            //no finish chosen: drop the whole "finish" line instead of sending an empty "Отделка:" (audit 12.12, item 7)
+            if (!addText)
+                template = template.replace(/[^\n]*\{adds\}[^\n]*\n?/, '');
             let sides = priceButtons[getSelectedPriceId()].dataset.sides == "one" ? onesideText.value : twosideText.value;
             data = {
                 qty: getSelectedQuantity(),

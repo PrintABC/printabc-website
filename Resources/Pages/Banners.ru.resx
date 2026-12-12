@@ -286,10 +286,10 @@
     <value>без обработки (обрезка)</value>
   </data>
   <data name="wa_price_one" xml:space="preserve">
-    <value>Цена: {total} ₪ с НДС</value>
+    <value>Предварительная сумма с НДС: {total} ₪%0aЗаказ подтверждается после проверки файла.</value>
   </data>
   <data name="wa_price_many" xml:space="preserve">
-    <value>Цена: {unit} ₪ за шт., итого {total} ₪ с НДС</value>
+    <value>Предварительная сумма с НДС: {unit} ₪ за шт., итого {total} ₪%0aЗаказ подтверждается после проверки файла.</value>
   </data>
   <data name="wa_more" xml:space="preserve">
     <value>Здравствуйте! Нужно больше 10 баннеров PVC. Сколько будет стоить?</value>
