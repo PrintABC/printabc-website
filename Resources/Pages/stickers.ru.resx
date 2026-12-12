@@ -313,7 +313,7 @@
     <value>Нарезка: {0}</value>
   </data>
   <data name="msg_price" xml:space="preserve">
-    <value>Цена: {0} ₪ с НДС</value>
+    <value>Предварительная сумма с НДС: {0} ₪</value>
   </data>
   <data name="msg_file_whatsapp" xml:space="preserve">
     <value>Файл макета пришлю следом через %0a %F0%9F%93%8E%20 → «Документ» (не «Галерея»).</value>
@@ -323,5 +323,14 @@
   </data>
   <data name="mail_subject" xml:space="preserve">
     <value>Заказ наклеек</value>
+  </data>
+  <data name="msg_confirm" xml:space="preserve">
+    <value>Заказ подтверждается после проверки файла.</value>
+  </data>
+  <data name="msg_ask" xml:space="preserve">
+    <value>Хочу индивидуальный расчёт цены.</value>
+  </data>
+  <data name="error_size_step" xml:space="preserve">
+    <value>Размер указывается с шагом 0,1 см, например 5 или 5,5.</value>
   </data>
 </root>

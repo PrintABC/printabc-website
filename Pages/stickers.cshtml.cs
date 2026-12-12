@@ -72,6 +72,19 @@ namespace PrintABC.Pages
                 });
             }
 
+            //size must be entered with a 0.1 cm step: check the original value, never round it (audit 12.12, item 3)
+            bool badStep = Shape == ShapeType.Circle
+                ? BadStep(DiameterCm)
+                : BadStep(WidthCm) || BadStep(HeightCm);
+            if (badStep)
+            {
+                return new JsonResult(new
+                {
+                    success = false,
+                    data = new StickerQuoteResponse { Status = ValidationStatus.ValidationError, ErrorCode = "size_step" }
+                });
+            }
+
             var quoteRequest = BuildQuoteRequest();
             response = stickerCalculatorService.Calculate(quoteRequest);
             CreateMessage();
@@ -84,13 +97,15 @@ namespace PrintABC.Pages
             return new StickerQuoteRequest(
                 Material,
                 Shape,
-                DiameterMm: Math.Round(DiameterCm, 1) * 10,
-                WidthMm: Math.Round(WidthCm, 1) * 10m,
-                HeightMm: Math.Round(HeightCm, 1) * 10m,
+                DiameterMm: DiameterCm * 10m,
+                WidthMm: WidthCm * 10m,
+                HeightMm: HeightCm * 10m,
                 Quantity,
                 CutMode
             );
         }
+        private static bool BadStep(decimal value) => value != Math.Round(value, 1);
+
         public void CreateMessage()
         {
             string size = Shape == ShapeType.Circle ? $"{L["size_diameter"]} {DiameterCm.ToInvariantString()}" : $"{WidthCm.ToInvariantString()}x{HeightCm.ToInvariantString()}";
@@ -107,7 +122,17 @@ namespace PrintABC.Pages
             sb.Append(newline);
             sb.Append(string.Format(L["msg_cut"], L[$"cutting_{CutMode.ToString().ToLower()}"]));
             sb.Append(newline);
-            sb.Append(string.Format(L["msg_price"], response!.PriceIncVatIls));
+            if (response!.Status == ValidationStatus.ManualQuote)
+            {
+                //above the auto-price limit: send the parameters without a price (audit 12.12, item 4)
+                sb.Append(L["msg_ask"]);
+            }
+            else
+            {
+                sb.Append(string.Format(L["msg_price"], response.PriceIncVatIls));
+                sb.Append(newline);
+                sb.Append(L["msg_confirm"]);
+            }
             sb.Append(newline);
             sb.Append(L["msg_file_whatsapp"]);
             WhatsappMessage = sb.ToString();
