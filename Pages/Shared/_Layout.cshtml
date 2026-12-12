@@ -4,6 +4,12 @@
     var currentCulture = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
     var isRtl = CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft;
     var dir = isRtl ? "rtl" : "ltr";
+
+    //one canonical address per page + he/ru alternates (audit 12.12, item 16)
+    var noIndex = ViewData["NoIndex"] is true;
+    var seoBase = PrintABC.Utils.SeoUrls.BaseUrl(Context.Request);
+    var seoHe = PrintABC.Utils.SeoUrls.HebrewPath(Context.Request.Path.Value);
+    var seoRu = PrintABC.Utils.SeoUrls.RussianPath(seoHe);
 }
 
 <!DOCTYPE html>
@@ -13,6 +19,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>@(ViewData["Title"]?? "PrintABC")</title>
     <meta name="description" content="@(ViewData["MetaDescription"] ?? "PrintABC")" />
+    @if (noIndex)
+    {
+        <meta name="robots" content="noindex" />
+    }
+    else
+    {
+        <link rel="canonical" href="@(seoBase + (currentCulture == "ru" ? seoRu : seoHe))" />
+        <link rel="alternate" hreflang="he" href="@(seoBase + seoHe)" />
+        <link rel="alternate" hreflang="ru" href="@(seoBase + seoRu)" />
+        <link rel="alternate" hreflang="x-default" href="@(seoBase + seoHe)" />
+    }
     <link rel="stylesheet" href="~/PrintABC.styles.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/css/tokens.css">
     <link rel="stylesheet" href="~/css/base.css">

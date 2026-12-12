@@ -16,6 +16,9 @@ namespace PrintABC.Pages
         {
             RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier;
         }
+
+        //errors of POST handlers (calculators) are re-executed as POST
+        public void OnPost() => OnGet();
     }
 
 }

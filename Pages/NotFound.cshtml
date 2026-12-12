@@ -1,0 +1,15 @@
+@page "/NotFound"
+@model NotFoundModel
+@{
+    ViewData["Title"] = L["title"];
+    ViewData["NoIndex"] = true;
+}
+
+<div class="container page-head">
+    <h1>@L["title"]</h1>
+    <p>@L["text"]</p>
+    <p>
+        <a class="btn btn--primary" href="/">@L["home"]</a>
+        <a class="btn btn--secondary" href="@(WHATSAPP_URL)" target="_blank" rel="noopener noreferrer">@L["write_us"]</a>
+    </p>
+</div>
