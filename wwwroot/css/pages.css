@@ -514,7 +514,6 @@
     scroll-margin-top: calc(var(--header-h) + 16px);
 }
 
-/* Bottom bar "calculate" button scrolls here (audit 12.12, item 1) */
 #calc-price {
     scroll-margin-top: calc(var(--header-h) + 16px);
 }
@@ -1724,7 +1723,7 @@
 }
 
 /* Business cards on phones: quantity and both print prices fit without side scrolling,
-   surcharges are shown next to the finish options (audit 12.12, item 13) */
+surcharges are shown next to the finish options  */
 .addon-price {
     color: var(--c-muted);
     font-size: .9em;
@@ -1741,14 +1740,14 @@
         min-width: 0;
     }
 
-    #price-table th,
-    #price-table td {
-        padding-inline: 4px;
-    }
+        #price-table th,
+        #price-table td {
+            padding-inline: 4px;
+        }
 
-    #price-table thead th {
-        font-size: .85em;
-        hyphens: auto;
-        overflow-wrap: anywhere;
-    }
+        #price-table thead th {
+            font-size: .85em;
+            hyphens: auto;
+            overflow-wrap: anywhere;
+        }
 }

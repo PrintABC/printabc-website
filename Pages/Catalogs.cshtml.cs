@@ -118,7 +118,6 @@ namespace PrintABC.Pages
                 sb.Append(L["msg_ask"]);
             else
             {
-                //preliminary sum + confirmation after the file check (audit 12.12, item 6)
                 sb.Append(string.Format(L["msg_price_line"], response.PriceIncVatIls));
                 sb.Append(newline);
                 sb.Append(L["msg_confirm"]);

@@ -72,7 +72,7 @@ namespace PrintABC.Pages
                 });
             }
 
-            //size must be entered with a 0.1 cm step: check the original value, never round it (audit 12.12, item 3)
+            //size must be entered with a 0.1 cm step
             bool badStep = Shape == ShapeType.Circle
                 ? BadStep(DiameterCm)
                 : BadStep(WidthCm) || BadStep(HeightCm);
@@ -104,6 +104,7 @@ namespace PrintABC.Pages
                 CutMode
             );
         }
+
         private static bool BadStep(decimal value) => value != Math.Round(value, 1);
 
         public void CreateMessage()
@@ -124,7 +125,7 @@ namespace PrintABC.Pages
             sb.Append(newline);
             if (response!.Status == ValidationStatus.ManualQuote)
             {
-                //above the auto-price limit: send the parameters without a price (audit 12.12, item 4)
+                //above the auto-price limit: send the parameters without a price
                 sb.Append(L["msg_ask"]);
             }
             else

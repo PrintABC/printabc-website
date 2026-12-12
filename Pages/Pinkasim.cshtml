@@ -204,7 +204,6 @@
         const sumText = document.getElementById("pk-sum-text");
         const totalPrice = document.getElementById("pk-total");
         const whatsappButton = document.getElementById("pk-next");
-        //where the print file comes from: last line of the WhatsApp message (audit 12.12, item 9)
         const fileTexts = {
             own: @Json.Serialize(L["wa_file_own"]),
             template: @Json.Serialize(L["wa_file_template"]),
@@ -323,12 +322,11 @@
             saveToUrl(sel);
         }
 
-        //keep the chosen parameters in the address, so that switching the language keeps them (audit 12.12, item 2).
-        //Only product parameters: no price, no personal data, no cookies.
         function saveToUrl(sel) {
             const params = new URLSearchParams({ kind: sel.kind, qty: sel.qty, copies: sel.copies, file: getCheckedFile() });
             history.replaceState(history.state, '', location.pathname + '?' + params.toString());
         }
+
         function restoreFromUrl() {
             const params = new URLSearchParams(location.search);
             const kindRadio = document.querySelector(`#pk-calc input[name="kind"][value="${CSS.escape(params.get('kind') || '')}"]`);

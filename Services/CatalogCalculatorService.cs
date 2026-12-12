@@ -92,8 +92,6 @@ namespace PrintABC.Services
             if (pagesError != null)
                 return CatalogQuoteResponse.Error(pagesError);
 
-            //unknown paper from a forged request must not crash the page with 500 (audit 12.12, item 22);
-            //the form offers only 250/300 g for the cover. "input" falls back to the generic error message.
             if (req.InnerPaper is not (80 or 130 or 170 or 250 or 300))
                 return CatalogQuoteResponse.Error("input");
             if (req.HasCover && req.CoverPaper is not (250 or 300))
@@ -150,8 +148,6 @@ namespace PrintABC.Services
 
             decimal costWithWaste = productionCost * (1 + WasteRate);
 
-            //markup goes down smoothly from x5 to x4.5 while the cost grows from 200 to 300 ILS,
-            //so a bigger quantity is never cheaper than a smaller one (audit 12.12, item 5)
             decimal markup = costWithWaste <= MarkupThresholdIls ? MarkupLow
                 : costWithWaste >= MarkupSmoothEndIls ? MarkupHigh
                 : MarkupLow - (MarkupLow - MarkupHigh) * (costWithWaste - MarkupThresholdIls) / (MarkupSmoothEndIls - MarkupThresholdIls);

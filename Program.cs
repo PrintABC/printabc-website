@@ -75,7 +75,8 @@ namespace PrintABC
                 o.KnownIPNetworks.Clear();
                 o.KnownProxies.Clear();
             });
-            
+
+            builder.Services.AddHsts(o => o.MaxAge = TimeSpan.FromDays(365));
 
             //HSTS for one year on the production domain (audit 12.12, item 26)
             builder.Services.AddHsts(o => o.MaxAge = TimeSpan.FromDays(365));
@@ -84,8 +85,6 @@ namespace PrintABC
 
             app.UseForwardedHeaders();
 
-            //one address per page: lowercase and without a trailing slash, 301 for GET/HEAD (audit 12.12, items 16, 23).
-            //Placed before the error handlers so that their internal re-execution is not redirected.
             app.Use(async (ctx, next) =>
             {
                 var path = ctx.Request.Path.Value ?? "/";
@@ -109,7 +108,6 @@ namespace PrintABC
                 app.UseHsts();
             }
 
-            //friendly 404 page in the language of the requested address (audit 12.12, item 24)
             app.UseStatusCodePagesWithReExecute("/NotFound");
 
             app.UseHttpsRedirection();
@@ -136,7 +134,6 @@ namespace PrintABC
             app.MapRazorPages()
                .WithStaticAssets();
 
-            //robots.txt and sitemap.xml for the production domain; the test host is closed (audit 12.12, item 17)
             app.MapGet("/robots.txt", (HttpRequest req) =>
             {
                 var text = IsTestHost(req)

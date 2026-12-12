@@ -15,7 +15,6 @@ namespace PrintABC.Utils
                 return Task.FromResult<ProviderCultureResult?>(new ProviderCultureResult("ru"));
             }
 
-            //404 and error pages are re-executed on their own path: take the language of the original address (audit 12.12, items 24–25)
             var originalPath = httpContext.Features.Get<IStatusCodeReExecuteFeature>()?.OriginalPath
                 ?? httpContext.Features.Get<IExceptionHandlerPathFeature>()?.Path;
             if (originalPath != null && (originalPath.Equals("/ru", StringComparison.OrdinalIgnoreCase)

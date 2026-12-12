@@ -297,12 +297,11 @@
             saveToUrl(sel);
         }
 
-        //keep the chosen parameters in the address, so that switching the language keeps them (audit 12.12, item 2).
-        //Only product parameters: no price, no personal data, no cookies.
         function saveToUrl(sel) {
             const params = new URLSearchParams({ size: sel.size, qty: sel.qty, print: sel.print });
             history.replaceState(history.state, '', location.pathname + '?' + params.toString());
         }
+
         function restoreFromUrl() {
             const params = new URLSearchParams(location.search);
             const radio = document.querySelector(`#env-calc input[name="size"][value="${CSS.escape(params.get('size') || '')}"]`);
@@ -314,7 +313,6 @@
             activeTable = table;
         }
         if (location.search) restoreFromUrl();
-
         switchSize(getCheckedSize());
     </script>
 }

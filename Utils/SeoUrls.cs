@@ -1,7 +1,7 @@
-namespace PrintABC.Utils
+﻿namespace PrintABC.Utils
 {
     /// <summary>
-    /// One address per page for search engines (audit 12.12, items 16–17):
+    /// One address per page for search engines
     /// lowercase, no trailing slash, Hebrew without prefix and Russian under /ru.
     /// </summary>
     public static class SeoUrls

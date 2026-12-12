@@ -4,8 +4,6 @@
     var currentCulture = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
     var isRtl = CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft;
     var dir = isRtl ? "rtl" : "ltr";
-
-    //one canonical address per page + he/ru alternates (audit 12.12, item 16)
     var noIndex = ViewData["NoIndex"] is true;
     var seoBase = PrintABC.Utils.SeoUrls.BaseUrl(Context.Request);
     var seoHe = PrintABC.Utils.SeoUrls.HebrewPath(Context.Request.Path.Value);

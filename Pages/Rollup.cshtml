@@ -154,7 +154,7 @@
             history.replaceState(history.state, '', location.pathname + '?' + new URLSearchParams({ qty: sel.qty }).toString());
         }
 
-        //keep the chosen quantity in the address, so that switching the language keeps it (audit 12.12, item 2)
+        //keep the chosen quantity in the address, so that switching the language keeps it
         if (location.search) {
             const radio = document.querySelector(`#ru-calc input[name="qty"][value="${CSS.escape(new URLSearchParams(location.search).get('qty') || '')}"]`);
             if (radio) radio.checked = true;

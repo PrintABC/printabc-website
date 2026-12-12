@@ -242,7 +242,7 @@
             }
 
             let addText = adds.join(', ');
-            //no finish chosen: drop the whole "finish" line instead of sending an empty "Отделка:" (audit 12.12, item 7)
+            //no finish chosen: drop the whole "finish" line
             if (!addText)
                 template = template.replace(/[^\n]*\{adds\}[^\n]*\n?/, '');
             let sides = priceButtons[getSelectedPriceId()].dataset.sides == "one" ? onesideText.value : twosideText.value;
@@ -263,7 +263,7 @@
             totalPrice.innerText = price + " ₪";
             updateWhatsappLink(price);
             saveToUrl();
-            //surcharges for the chosen quantity next to the options: on phones the table hides these columns (audit 12.12, item 13)
+            //surcharges for the chosen quantity next to the options: on phones the table hides these columns
             const id = getSelectedPriceId();
             if (id >= 0) {
                 document.querySelectorAll('.addon-price[data-addon="lam"]').forEach(x => x.textContent = "+" + lams[id] + " ₪");
@@ -271,8 +271,6 @@
             }
         }
 
-        //keep the chosen parameters in the address, so that switching the language keeps them (audit 12.12, item 2).
-        //Only product parameters: no price, no personal data, no cookies.
         function saveToUrl() {
             const id = getSelectedPriceId();
             if (id < 0) return;
