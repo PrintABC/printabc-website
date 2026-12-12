@@ -127,7 +127,7 @@
     <value>מדבקות בכל צורה — עם מחיר מיידי אונליין</value>
   </data>
   <data name="hero_lead" xml:space="preserve">
-    <value>בוחרים חומר, צורה, גודל וכמות — ורואים מחיר כולל מע״מ מיד. הזמנה באתר 24/7.</value>
+    <value>בוחרים חומר, צורה, גודל וכמות — ורואים מחיר כולל מע״מ מיד. חישוב מחיר ושליחת בקשה – 24/7.</value>
   </data>
   <data name="proof" xml:space="preserve">
     <value>לפני ההדפסה — צילום או וידאו של הדפסת ניסיון לאישורכם</value>
@@ -160,7 +160,7 @@
     <value>חינם, מרח׳ שטמפפר 5 בנתניה — בשעות הפעילות.</value>
   </data>
   <data name="order_site" xml:space="preserve">
-    <value>הזמנה באתר 24/7</value>
+    <value>חישוב מחיר ושליחת בקשה – 24/7</value>
   </data>
   <data name="order_description" xml:space="preserve">
     <value>מחשבים ושולחים הזמנה וקובץ בוואטסאפ — גם מחוץ לשעות הפעילות.</value>
@@ -208,7 +208,7 @@
     <value>מעטפות</value>
   </data>
   <data name="envelopes_description" xml:space="preserve">
-    <value>מעטפות ממותגות עם לוגו וכתובת, בכל הגדלים.</value>
+    <value>מחירים לשלושה גדלים של מעטפות. החל מ-100 יחידות.</value>
   </data>
   <data name="catalogs" xml:space="preserve">
     <value>קטלוגים</value>
@@ -235,7 +235,7 @@
     <value>מאשרים את ההזמנה</value>
   </data>
   <data name="approve_sample_description" xml:space="preserve">
-    <value>נבדוק את הקובץ ונשלח ב-WhatsApp מחיר סופי. חשוב לכם לראות איך ייראה הדפוס? נדפיס ניסיון ללא תשלום ונשלח צילום. מדפיסים רק אחרי שתשלחו „מאשר/ת".</value>
+    <value>נבדוק את הקובץ ונשלח ב-WhatsApp מחיר סופי. רוצים לראות איך תיראה ההדפסה? נדפיס הגהה ללא תשלום ונשלח צילום. מדפיסים רק אחרי שתשלחו „מאשר/ת".</value>
   </data>
   <data name="collect_order" xml:space="preserve">
     <value>אוספים מבית הדפוס</value>
@@ -253,10 +253,10 @@
     <value>שולחים את הקובץ בוואטסאפ</value>
   </data>
   <data name="send_file_description" xml:space="preserve">
-    <value>הכפתור „להזמנה ב-WhatsApp" פותח צ'אט עם הודעת הזמנה מוכנה. שלחו אותה וצרפו את הקובץ דרך 📎 ← "מסמך" (PDF, PNG או JPEG).</value>
+    <value>הכפתור „להזמנה ב-WhatsApp" פותח צ'אט עם הודעת הזמנה מוכנה. שלחו אותה וצרפו את הקובץ דרך 📎 ← "מסמך". את הפורמט המתאים למוצר שלכם תמצאו &lt;a href="/file-requirements"&gt;בדרישות לקבצים&lt;/a&gt;.</value>
   </data>
   <data name="pay_line" xml:space="preserve">
-    <value>התשלום מחוץ לאתר: מזומן, כרטיס אשראי, Bit או העברה בנקאית.</value>
+    <value>התשלום מחוץ לאתר: מזומן, כרטיס אשראי, Bit, PayBox או העברה בנקאית.</value>
   </data>
   <data name="what_clients_say" xml:space="preserve">
     <value>מה הלקוחות אומרים</value>
@@ -334,7 +334,7 @@
     <value>א׳–ה׳ </value>
   </data>
   <data name="hours_sub" xml:space="preserve">
-    <value>הזמנה באתר — 24/7</value>
+    <value>חישוב מחיר ושליחת בקשה – 24/7</value>
   </data>
   <data name="phone_label" xml:space="preserve">
     <value>טלפון</value>
@@ -397,7 +397,7 @@
     <value>דפוס איי.בי.סי — מדבקות ודפוס בנתניה</value>
   </data>
   <data name="meta_description" xml:space="preserve">
-    <value>בוחרים חומר, צורה, גודל וכמות — ורואים מחיר כולל מע״מ מיד. הזמנה באתר 24/7.</value>
+    <value>בוחרים חומר, צורה, גודל וכמות — ורואים מחיר כולל מע״מ מיד. חישוב מחיר ושליחת בקשה – 24/7.</value>
   </data>
   <data name="map_open" xml:space="preserve">
     <value>פתיחה ב-Google Maps</value>

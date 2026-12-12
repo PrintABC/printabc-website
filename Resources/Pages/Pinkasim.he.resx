@@ -127,7 +127,7 @@
     <value>פנקסי קבלות וחשבוניות ממוספרים על נייר כימי, 50 סטים. A5 או 6 בדף A4. החל מ-72 ₪ כולל מע״מ, 1-7 ימי עבודה.</value>
   </data>
   <data name="meta_title" xml:space="preserve">
-    <value>הדפסת פנקסים בנתניה — דפוס ABC</value>
+    <value>הדפסת פנקסים בנתניה — דפוס איי.בי.סי</value>
   </data>
   <data name="pinkasim_description" xml:space="preserve">
     <value>קבלות, חשבוניות, הזמנות עבודה · נייר כימי · מספור · מחירים כולל מע״מ</value>
@@ -255,7 +255,7 @@
     <value>איסוף עצמי בלבד: רח׳ שטמפפר 5, נתניה — ללא תשלום. אין משלוחים.</value>
   </data>
   <data name="pay" xml:space="preserve">
-    <value>תשלום באיסוף: מזומן, אשראי, Bit או העברה בנקאית</value>
+    <value>תשלום באיסוף: מזומן, אשראי, Bit, PayBox או העברה בנקאית</value>
   </data>
   <data name="after_order" xml:space="preserve">
     <value>מה קורה אחרי ההזמנה</value>

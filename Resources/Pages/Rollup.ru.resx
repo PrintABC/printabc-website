@@ -184,10 +184,10 @@
     <value>Требования к файлу</value>
   </data>
   <data name="file_1" xml:space="preserve">
-    <value>PDF в размер 85 × 200 см, от 150 dpi в полный размер</value>
+    <value>Готовый размер — 85 × 200 см. PDF, от 150 dpi в натуральную величину</value>
   </data>
   <data name="file_2" xml:space="preserve">
-    <value>Вылет 3 мм с каждой стороны: файл 856 × 2006 мм</value>
+    <value>Размер PDF с вылетами по 3 мм — 856 × 2006 мм</value>
   </data>
   <data name="file_3" xml:space="preserve">
     <value>Нижние 10 см — без текста: они уходят в стенд</value>
