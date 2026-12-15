@@ -90,6 +90,16 @@ namespace PrintABC
 
             var app = builder.Build();
 
+            //Firebase Hosting may pass the requested domain as X-Fh-Requested-Host (seen in its Vary header);
+            //copy it to X-Forwarded-Host so the forwarded headers middleware (with AllowedHosts) applies it
+            app.Use(async (ctx, next) =>
+            {
+                if (!ctx.Request.Headers.ContainsKey("X-Forwarded-Host")
+                    && ctx.Request.Headers.TryGetValue("X-Fh-Requested-Host", out var fhHost))
+                    ctx.Request.Headers["X-Forwarded-Host"] = fhHost;
+                await next();
+            });
+
             app.UseForwardedHeaders();
 
             app.Use(async (ctx, next) =>
