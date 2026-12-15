@@ -29,3 +29,12 @@ C. Перенести сервис в europe-west1 и Domain mapping (Preview): 
 - 104.37.191.176/180 в SPF — что это (старый сервер, сервис рассылок?).
 - Есть ли Google Search Console на домене?
 - Что со страницами Cards/WeddingCards/Contact на новом сайте?
+
+## SEO: чек-лист переноса (не потерять индексацию)
+- [x] 1. 301 со всех старых URL одним редиректом (этот PR, `Utils/LegacyUrls.cs`).
+- [ ] 2. Смена адреса в поисковиках не нужна — домен тот же (printabc.co.il).
+- [ ] 3. В день переноса отправить https://printabc.co.il/sitemap.xml в Google Search Console, Bing Webmaster Tools, Yandex Webmaster (Bing и Yandex подтверждений на домене сейчас нет — подтвердить заранее TXT-записью). — Andriy
+- [x] 4. На printabc.co.il нет noindex, на *.run.app / *.web.app / *.firebaseapp.com / *.azurewebsites.net есть (этот PR). После переноса проверить вживую. — разработчик
+- [ ] 5. Старый сайт (Azure) не удалять 30 дней — откат. — Andriy
+- [ ] 6. Обновить ссылки со старыми /Category/… в Google Business Profile (Карты), Facebook, Instagram, Zap. — Andriy
+- [ ] 7. 2–4 недели после переноса: раз в неделю отчёт «Страницы» в Search Console — нет ли 404 со старых адресов; найденные добавить в LegacyUrls. — Andriy / разработчик
