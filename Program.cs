@@ -46,6 +46,8 @@ namespace PrintABC
                 new JsonStringEnumConverter(JsonNamingPolicy.SnakeCaseLower)))
             .AddViewLocalization(LanguageViewLocationExpanderFormat.Suffix)
             .AddDataAnnotationsLocalization();
+			
+			builder.Services.AddAntiforgery(o => o.Cookie.Name = "__session");
 
             builder.Services.AddSingleton<StickerCalculatorService>();
             builder.Services.AddSingleton<CatalogCalculatorService>();
@@ -71,7 +73,12 @@ namespace PrintABC
 
             builder.Services.Configure<ForwardedHeadersOptions>(o =>
             {
-                o.ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto;
+                o.ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto | ForwardedHeaders.XForwardedHost;
+                o.AllowedHosts = new List<string>
+                {
+                    "printabc.co.il", "www.printabc.co.il",
+                    "*.run.app", "*.web.app", "*.firebaseapp.com", "*.azurewebsites.net", "localhost"
+                };
                 o.KnownIPNetworks.Clear();
                 o.KnownProxies.Clear();
             });
@@ -87,7 +94,7 @@ namespace PrintABC
                 var path = ctx.Request.Path.Value ?? "/";
                 if ((HttpMethods.IsGet(ctx.Request.Method) || HttpMethods.IsHead(ctx.Request.Method)) && !Path.HasExtension(path))
                 {
-                    var normalized = SeoUrls.Normalize(path);
+                    var normalized = LegacyUrls.Target(path) ?? SeoUrls.Normalize(path);
                     if (normalized != path)
                     {
                         ctx.Response.Redirect(normalized + ctx.Request.QueryString, permanent: true);
@@ -166,6 +173,8 @@ namespace PrintABC
 
         private static bool IsTestHost(HttpRequest req) =>
             req.Host.Host.EndsWith(".run.app", StringComparison.OrdinalIgnoreCase)
-            || req.Host.Host.EndsWith(".azurewebsites.net", StringComparison.OrdinalIgnoreCase);
+            || req.Host.Host.EndsWith(".azurewebsites.net", StringComparison.OrdinalIgnoreCase)
+            || req.Host.Host.EndsWith(".web.app", StringComparison.OrdinalIgnoreCase)
+            || req.Host.Host.EndsWith(".firebaseapp.com", StringComparison.OrdinalIgnoreCase);
     }
 }
