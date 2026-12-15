@@ -17,18 +17,24 @@ C. Перенести сервис в europe-west1 и Domain mapping (Preview): 
 2. Скриншот всех DNS-записей в edomain до изменений.
 3. Редиректы 301 (разработчик, Program.cs): /Category/Stickers→/stickers, /Category/BusinessCards→/business-cards, /Category/Envelopes→/envelopes, /Category/Pinkasim→/pinkasim, /Category/Cards и /Category/WeddingCards→/events, /Home/About→/about, /Home/Terms→/terms, /Home/Contact→/ (или страница контактов), /RU и /ru/…→/ru/… аналогично. Без учёта регистра.
 4. Боевой домен: убрать noindex (только *.run.app закрыт), canonical/hreflang/sitemap на https://printabc.co.il. Решить основной: printabc.co.il или www (второй → 301).
-5. Подключить домен по выбранному варианту (A/B/C), получить записи для DNS.
+5. Firebase → Hosting → Add custom domain для printabc.co.il и www. Выбрать «Advanced/Quick setup» с предварительной проверкой: сначала добавить в edomain только TXT (подтверждение владения) и запись ACME-challenge, дождаться выпуска SSL, и только потом менять A. Так сайт не останется без HTTPS на время выпуска сертификата (до 24 ч).
+5a. До переключения проверить на https://printabc-website.web.app: страницы, калькуляторы наклеек и каталогов (POST), заголовок X-Robots-Tag есть, редиректы 301.
 6. Заранее снизить TTL A-записей до 300 с (за сутки).
-7. Переключение: в edomain менять ТОЛЬКО A/AAAA/CNAME для @ и www. MX, SPF, MS=, google-site-verification — не трогать.
+7. Переключение: в edomain заменить A для @ и www на адреса, которые даст Firebase. TXT Firebase ДОБАВИТЬ рядом с существующими (не заменять). MX, SPF, MS=, google-site-verification — не трогать.
 8. Проверка после: SSL, обе версии адреса, старые URL дают 301, письмо туда/обратно, Google Search Console (новый sitemap).
 9. Откат: вернуть A 20.86.110.57 для @ и www (при TTL 300 — минуты).
+
+## Важно про Firebase (найдено при пересмотре 15.12)
+- Firebase передаёт в Cloud Run только cookie с именем `__session`, остальные вырезает. Калькуляторы наклеек и каталогов делают POST с защитой antiforgery (нужен cookie) → без исправления давали бы ошибку 400. Исправлено в PR #45: cookie antiforgery переименован в `__session`, проверено локально (с cookie 200, без — 400).
+- Если в политике конфиденциальности указано имя cookie `.AspNetCore.Antiforgery` — заменить на `__session`.
 
 ## Неизвестно — спросить Andriy
 - Доступ к edomain.co.il (логин) — у кого?
 - Старый сайт в Azure: в чьей подписке (у Andriy есть только printaspreact)?
 - 104.37.191.176/180 в SPF — что это (старый сервер, сервис рассылок?).
 - Есть ли Google Search Console на домене?
-- Что со страницами Cards/WeddingCards/Contact на новом сайте?
+- Что со страницами Cards/WeddingCards/Contact на новом сайте? (в PR пока: Cards и WeddingCards → /events, Contact → главная)
+- Основной адрес: printabc.co.il или www.printabc.co.il?
 
 ## SEO: чек-лист переноса (не потерять индексацию)
 - [x] 1. 301 со всех старых URL одним редиректом (этот PR, `Utils/LegacyUrls.cs`).

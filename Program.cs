@@ -47,6 +47,10 @@ namespace PrintABC
             .AddViewLocalization(LanguageViewLocationExpanderFormat.Suffix)
             .AddDataAnnotationsLocalization();
 
+            //Firebase Hosting passes only the cookie named "__session" to Cloud Run and strips all others,
+            //so the antiforgery cookie must use that name or the calculators' POST fails with 400
+            builder.Services.AddAntiforgery(o => o.Cookie.Name = "__session");
+
             builder.Services.AddSingleton<StickerCalculatorService>();
             builder.Services.AddSingleton<CatalogCalculatorService>();
 
