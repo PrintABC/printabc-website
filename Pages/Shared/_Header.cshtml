@@ -27,24 +27,24 @@
                 {
                     targetUrl = currentPath == "/" ? "/ru" : $"/ru{currentPath}";
                     <span aria-current="page">עב</span>
-                    <a href="@targetUrl" lang="ru" hreflang="ru" aria-label="Русская версия">RU</a>
+                    <a href="@targetUrl" lang="ru" hreflang="ru" aria-label="RU – Русская версия">RU</a>
                 }
                 else
                 {
                     targetUrl = currentPath.StartsWith("/ru/", StringComparison.OrdinalIgnoreCase)
                     ? currentPath.Substring(3)
                     : (currentPath.Equals("/ru", StringComparison.OrdinalIgnoreCase) ? "/" : currentPath);
-                    <a href="@targetUrl" lang="he" hreflang="he" aria-label="גרסה בעברית">עב</a>
+                    <a href="@targetUrl" lang="he" hreflang="he" aria-label="עב – גרסה בעברית">עב</a>
                     <span aria-current="page">RU</span>
                 }
             </div>
             @if (isRtl)
             {
-                <a class="btn-icon lang-short" href="@targetUrl" lang="ru" hreflang="ru" aria-label="Русская версия">RU</a>
+                <a class="btn-icon lang-short" href="@targetUrl" lang="ru" hreflang="ru" aria-label="RU – Русская версия">RU</a>
             }
             else
             {
-                <a class="btn-icon lang-short" href="@targetUrl" lang="he" hreflang="he" aria-label="גרסה בעברית">עב</a>
+                <a class="btn-icon lang-short" href="@targetUrl" lang="he" hreflang="he" aria-label="עב – גרסה בעברית">עב</a>
             }
             @{
                 //on a product page the button leads to this page's calculator, elsewhere to stickers

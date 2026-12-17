@@ -689,6 +689,12 @@ textarea.field__input {
     color: #C9CDD3;
 }
 
+    /* links in the dark "how to order" block: accent pink on #14161A is only 3:1 */
+    .on-dark .step__text a {
+        color: var(--c-white);
+        text-decoration: underline;
+    }
+
 /* Crop marks around a photo (brand motif) */
 .crop {
     position: relative;
