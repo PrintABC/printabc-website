@@ -83,7 +83,7 @@ namespace PrintABC
                 o.KnownProxies.Clear();
             });
 
-            //gzip/br for HTML, JSON, CSS, JS (Lighthouse: Enable text compression)
+            //gzip/br for HTML, JSON, CSS, JS
             builder.Services.AddResponseCompression(o => o.EnableForHttps = true);
 
             builder.Services.AddHsts(o => o.MaxAge = TimeSpan.FromDays(365));
