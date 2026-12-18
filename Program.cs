@@ -83,9 +83,14 @@ namespace PrintABC
                 o.KnownProxies.Clear();
             });
 
+            //gzip/br for HTML, JSON, CSS, JS
+            builder.Services.AddResponseCompression(o => o.EnableForHttps = true);
+
             builder.Services.AddHsts(o => o.MaxAge = TimeSpan.FromDays(365));
 
             var app = builder.Build();
+
+            app.UseResponseCompression();
 
             app.UseForwardedHeaders();
 
@@ -97,7 +102,8 @@ namespace PrintABC
                     var normalized = LegacyUrls.Target(path) ?? SeoUrls.Normalize(path);
                     if (normalized != path)
                     {
-                        ctx.Response.Redirect(normalized + ctx.Request.QueryString, permanent: true);
+                        //Location must be ASCII: percent-encode Hebrew/Cyrillic (otherwise Kestrel throws -> 500)
+                        ctx.Response.Redirect(new PathString(normalized).ToUriComponent() + ctx.Request.QueryString.ToUriComponent(), permanent: true);
                         return;
                     }
                 }
