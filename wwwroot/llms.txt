@@ -1,0 +1,49 @@
+# PrintABC (דפוס איי.בי.סי)
+
+> PrintABC (Hebrew: דפוס איי.בי.סי) is a family-run print shop in Netanya, Israel, operating since 2001. It prints stickers, business cards, catalogs, receipt and invoice books, envelopes, event invitations, roll-ups and banners for freelancers, businesses and private customers. The website has instant price calculators (prices include VAT); orders and files are sent via WhatsApp, and finished orders are picked up free of charge at the shop.
+
+The site is in Hebrew (default, no URL prefix) and Russian (under /ru). Customers are served in Hebrew and Russian.
+
+Contact details:
+
+- Address: Shtampfer St 5, Netanya, Israel (רח׳ שטמפפר 5, נתניה)
+- Opening hours: Sunday–Thursday, 9:00–14:00; online price calculation and order requests 24/7
+- Phone: +972-9-887-4680
+- WhatsApp: +972-50-849-4172
+- Email: print@printabc.co.il
+- Payment is made outside the website: cash, credit card, Bit, PayBox or bank transfer
+
+## Products (Hebrew)
+
+- [Custom stickers](https://printabc.co.il/stickers): paper or plastic, round, rectangular or any shape, from 1×1 cm; instant price calculator
+- [Business cards](https://printabc.co.il/business-cards): 9×5 cm, single or double-sided, lamination and rounded corners
+- [Catalogs and magazines](https://printabc.co.il/catalogs): A4, A5, A6, stapled or spiral binding
+- [Receipt and invoice books](https://printabc.co.il/pinkasim): numbered books on carbonless paper
+- [Envelopes](https://printabc.co.il/envelopes): printing on 11×23, 18×25 and 24×34 cm envelopes, from 100 pcs
+- [Event printing](https://printabc.co.il/events): invitations, postcards and menus for weddings, bar/bat mitzvahs and other events
+- [Roll-ups](https://printabc.co.il/rollup): 85×200 cm roll-up banner stand with print and bag
+- [PVC banners](https://printabc.co.il/banners): custom size, with or without grommets
+
+## Products (Russian)
+
+- [Наклейки на заказ](https://printabc.co.il/ru/stickers)
+- [Визитки](https://printabc.co.il/ru/business-cards)
+- [Каталоги и журналы](https://printabc.co.il/ru/catalogs)
+- [Бухгалтерские книжки](https://printabc.co.il/ru/pinkasim)
+- [Конверты](https://printabc.co.il/ru/envelopes)
+- [Печать для мероприятий](https://printabc.co.il/ru/events)
+- [Ролл-апы](https://printabc.co.il/ru/rollup)
+- [Баннеры](https://printabc.co.il/ru/banners)
+
+## Ordering information
+
+- [File requirements](https://printabc.co.il/file-requirements): PDF, PNG or JPEG, size and bleed, 300 dpi, CMYK ([Russian](https://printabc.co.il/ru/file-requirements))
+- [Order terms](https://printabc.co.il/order-terms): files, price, production times, pickup, payment, cancellation ([Russian](https://printabc.co.il/ru/order-terms))
+- [About](https://printabc.co.il/about): digital printing on sheets up to 33×48.8 cm and wide-format printing up to 1.5 m wide ([Russian](https://printabc.co.il/ru/about))
+
+## Optional
+
+- [Home page](https://printabc.co.il/) ([Russian](https://printabc.co.il/ru))
+- [Terms of use](https://printabc.co.il/terms) ([Russian](https://printabc.co.il/ru/terms))
+- [Privacy policy](https://printabc.co.il/privacy) ([Russian](https://printabc.co.il/ru/privacy))
+- [Accessibility statement](https://printabc.co.il/accessibility) ([Russian](https://printabc.co.il/ru/accessibility))

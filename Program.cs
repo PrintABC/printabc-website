@@ -94,6 +94,24 @@ namespace PrintABC
 
             app.UseForwardedHeaders();
 
+            //www.printabc.co.il -> https://printabc.co.il (same path and query), one hop together with path normalization
+            app.Use(async (ctx, next) =>
+            {
+                if (SeoUrls.IsWwwHost(ctx.Request))
+                {
+                    var path = ctx.Request.Path.Value ?? "/";
+                    var isRead = HttpMethods.IsGet(ctx.Request.Method) || HttpMethods.IsHead(ctx.Request.Method);
+                    if (isRead && !Path.HasExtension(path))
+                        path = LegacyUrls.Target(path) ?? SeoUrls.Normalize(path);
+                    var url = "https://" + SeoUrls.CanonicalHost + ctx.Request.PathBase.ToUriComponent()
+                        + new PathString(path).ToUriComponent() + ctx.Request.QueryString.ToUriComponent();
+                    //308 keeps the method and body for non-GET requests
+                    ctx.Response.Redirect(url, permanent: true, preserveMethod: !isRead);
+                    return;
+                }
+                await next();
+            });
+
             app.Use(async (ctx, next) =>
             {
                 var path = ctx.Request.Path.Value ?? "/";
@@ -131,6 +149,13 @@ namespace PrintABC
                 ctx.Response.Headers["Referrer-Policy"] = "strict-origin-when-cross-origin";
                 ctx.Response.Headers["X-Frame-Options"] = "DENY";
                 ctx.Response.Headers["Permissions-Policy"] = "camera=(), microphone=(), geolocation=(), payment=()";
+                //static .txt (llms.txt) is served as bare "text/plain": declare UTF-8 for the Hebrew/Russian text
+                ctx.Response.OnStarting(() =>
+                {
+                    if (ctx.Response.ContentType == "text/plain")
+                        ctx.Response.ContentType = "text/plain; charset=utf-8";
+                    return Task.CompletedTask;
+                });
                 await next();
             });
 
