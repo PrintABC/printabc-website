@@ -15,6 +15,25 @@
 
         public static string BaseUrl(HttpRequest request) => $"{request.Scheme}://{request.Host}";
 
+        public const string CanonicalHost = "printabc.co.il";
+
+        /// <summary>
+        /// True when the visitor came to www.printabc.co.il (such requests get a 301 to the domain without www).
+        /// Behind Firebase Hosting the original host is in X-Forwarded-Host (already applied to Request.Host
+        /// by UseForwardedHeaders); x-fh-requested-host is checked as a fallback.
+        /// </summary>
+        public static bool IsWwwHost(HttpRequest request)
+        {
+            const string www = "www." + CanonicalHost;
+            if (string.Equals(request.Host.Host, www, StringComparison.OrdinalIgnoreCase)) return true;
+            var fh = request.Headers["x-fh-requested-host"].ToString();
+            if (string.IsNullOrEmpty(fh)) return false;
+            var host = fh.Split(',')[0].Trim();
+            var colon = host.IndexOf(':');
+            if (colon >= 0) host = host.Substring(0, colon);
+            return string.Equals(host, www, StringComparison.OrdinalIgnoreCase);
+        }
+
         /// <summary>
         /// Normalized path: lowercase and without a trailing slash ("/" stays "/").
         /// </summary>

@@ -1,0 +1,119 @@
+@using System.Globalization
+@using System.Text.Encodings.Web
+@using System.Text.Json
+@using System.Text.Unicode
+@using Microsoft.Extensions.Localization
+@inject IStringLocalizerFactory LocalizerFactory
+
+@*
+    Open Graph / Twitter card and schema.org JSON-LD (LocalBusiness, WebSite, BreadcrumbList).
+    Business data comes only from what the site already shows (footer, contacts on the home page).
+    Rendered in <head> for indexable pages only.
+*@
+@{
+    var isRu = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName == "ru";
+    var seoBase = PrintABC.Utils.SeoUrls.BaseUrl(Context.Request);
+    var seoHe = PrintABC.Utils.SeoUrls.HebrewPath(Context.Request.Path.Value);
+    var seoRu = PrintABC.Utils.SeoUrls.RussianPath(seoHe);
+    var canonical = seoBase + (isRu ? seoRu : seoHe);
+    var homeUrl = seoBase + (isRu ? "/ru" : "/");
+
+    //same strings as in the footer and breadcrumbs, so the markup matches what the visitor sees
+    var footer = LocalizerFactory.Create("Pages.Shared._Footer", "PrintABC");
+    var crumbs = LocalizerFactory.Create("Pages.Shared._Breadcrumbs", "PrintABC");
+
+    //page photo for link previews (existing images of the product pages)
+    var images = new Dictionary<string, string>
+    {
+        ["/business-cards"] = "/img/business-cards.jpg",
+        ["/catalogs"] = "/img/catalogs.jpg",
+        ["/pinkasim"] = "/img/receipt-books.jpg",
+        ["/envelopes"] = "/img/envelopes.jpg",
+        ["/events"] = "/img/event-printing.jpg",
+        ["/rollup"] = "/img/roll-ups.jpg",
+        ["/banners"] = "/img/banners.jpg",
+    };
+    var image = seoBase + (images.TryGetValue(seoHe, out var img) ? img : "/img/stickers-hero.jpg");
+
+    var businessId = seoBase + "/#business";
+    var graph = new List<object>
+    {
+        new Dictionary<string, object>
+        {
+            ["@type"] = "LocalBusiness",
+            ["@id"] = businessId,
+            ["name"] = footer["printabc"].Value,
+            ["alternateName"] = isRu ? new[] { "דפוס איי.בי.סי" } : new[] { "PrintABC" },
+            ["description"] = footer["family_print"].Value,
+            ["url"] = seoBase + "/",
+            ["image"] = seoBase + "/img/stickers-hero.jpg",
+            ["telephone"] = "+972-9-887-4680",
+            ["email"] = "print@printabc.co.il",
+            ["foundingDate"] = "2001",
+            ["address"] = new Dictionary<string, object>
+            {
+                ["@type"] = "PostalAddress",
+                ["streetAddress"] = isRu ? "ул. Штампфер 5" : "רח׳ שטמפפר 5",
+                ["addressLocality"] = isRu ? "Нетания" : "נתניה",
+                ["addressCountry"] = "IL",
+            },
+            ["hasMap"] = "https://www.google.com/maps/search/?api=1&query=" + Uri.EscapeDataString("PrintABC Yehoshu'a Shtampfer St 5, Netanya, Israel"),
+            ["openingHoursSpecification"] = new Dictionary<string, object>
+            {
+                ["@type"] = "OpeningHoursSpecification",
+                ["dayOfWeek"] = new[] { "Sunday", "Monday", "Tuesday", "Wednesday", "Thursday" },
+                ["opens"] = "09:00",
+                ["closes"] = "14:00",
+            },
+            ["contactPoint"] = new Dictionary<string, object>
+            {
+                ["@type"] = "ContactPoint",
+                ["contactType"] = "customer service",
+                ["telephone"] = "+972-50-849-4172",
+                ["availableLanguage"] = new[] { "he", "ru" },
+            },
+        },
+        new Dictionary<string, object>
+        {
+            ["@type"] = "WebSite",
+            ["@id"] = seoBase + "/#website",
+            ["url"] = homeUrl,
+            ["name"] = footer["printabc"].Value,
+            ["inLanguage"] = isRu ? "ru" : "he",
+            ["publisher"] = new Dictionary<string, object> { ["@id"] = businessId },
+        },
+    };
+
+    //breadcrumbs: same pages and names as the visible _Breadcrumbs partial
+    var crumbName = crumbs[seoHe.TrimStart('/')];
+    if (seoHe != "/" && !crumbName.ResourceNotFound)
+    {
+        graph.Add(new Dictionary<string, object>
+        {
+            ["@type"] = "BreadcrumbList",
+            ["itemListElement"] = new object[]
+            {
+                new Dictionary<string, object> { ["@type"] = "ListItem", ["position"] = 1, ["name"] = crumbs["home"].Value, ["item"] = homeUrl },
+                new Dictionary<string, object> { ["@type"] = "ListItem", ["position"] = 2, ["name"] = crumbName.Value, ["item"] = canonical },
+            },
+        });
+    }
+
+    //default encoder still escapes < > & ' so the JSON cannot close the script tag; Hebrew/Cyrillic stay readable
+    var jsonLd = JsonSerializer.Serialize(new Dictionary<string, object>
+    {
+        ["@context"] = "https://schema.org",
+        ["@graph"] = graph,
+    }, new JsonSerializerOptions { Encoder = JavaScriptEncoder.Create(UnicodeRanges.All) });
+}
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="@footer["printabc"]" />
+<meta property="og:title" content="@(ViewData["Title"] ?? "PrintABC")" />
+<meta property="og:description" content="@(ViewData["MetaDescription"] ?? "PrintABC")" />
+<meta property="og:url" content="@canonical" />
+<meta property="og:locale" content="@(isRu ? "ru_RU" : "he_IL")" />
+<meta property="og:locale:alternate" content="@(isRu ? "he_IL" : "ru_RU")" />
+<meta property="og:image" content="@image" />
+<meta name="twitter:card" content="summary_large_image" />
+@* "!" opts out of tag helpers, otherwise "+" in the type attribute gets HTML-encoded *@
+<!script type="application/ld+json">@Html.Raw(jsonLd)</!script>
