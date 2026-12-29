@@ -520,6 +520,25 @@ textarea.field__input {
     background: var(--c-surface-2);
 }
 
+/* Flyers: drawn A5 and A6 sheets instead of a photo */
+.tile__img--flyers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    background: var(--c-surface);
+}
+
+    .tile__img--flyers svg {
+        height: 62%;
+        border-radius: 2px;
+        box-shadow: 0 10px 22px rgba(20, 22, 26, .16);
+    }
+
+    .tile__img--flyers svg + svg {
+        height: 44%;
+    }
+
 .tile__body {
     display: flex;
     flex-direction: column;

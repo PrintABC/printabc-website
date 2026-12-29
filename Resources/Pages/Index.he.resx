@@ -426,4 +426,10 @@
   <data name="map_show" xml:space="preserve">
     <value>הצגת המפה (Google)</value>
   </data>
+  <data name="flyers" xml:space="preserve">
+    <value>פליירים</value>
+  </data>
+  <data name="flyers_description" xml:space="preserve">
+    <value>A5 ו-A6 על כרומו מט 135 גר׳, צד אחד או דו-צדדי.</value>
+  </data>
 </root>
