@@ -426,4 +426,10 @@
   <data name="map_show" xml:space="preserve">
     <value>Показать карту (Google)</value>
   </data>
+  <data name="flyers" xml:space="preserve">
+    <value>Флаеры</value>
+  </data>
+  <data name="flyers_description" xml:space="preserve">
+    <value>A5 и A6 на хромо-мат 135 г, с одной или двух сторон.</value>
+  </data>
 </root>

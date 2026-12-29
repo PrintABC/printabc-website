@@ -1,6 +1,6 @@
 # PrintABC (דפוס איי.בי.סי)
 
-> PrintABC (Hebrew: דפוס איי.בי.סי) is a family-run print shop in Netanya, Israel, operating since 2001. It prints stickers, business cards, catalogs, receipt and invoice books, envelopes, event invitations, roll-ups and banners for freelancers, businesses and private customers. The website has instant price calculators (prices include VAT); orders and files are sent via WhatsApp, and finished orders are picked up free of charge at the shop.
+> PrintABC (Hebrew: דפוס איי.בי.סי) is a family-run print shop in Netanya, Israel, operating since 2001. It prints stickers, business cards, catalogs, flyers, receipt and invoice books, envelopes, event invitations, roll-ups and banners for freelancers, businesses and private customers. The website has instant price calculators (prices include VAT); orders and files are sent via WhatsApp, and finished orders are picked up free of charge at the shop.
 
 The site is in Hebrew (default, no URL prefix) and Russian (under /ru). Customers are served in Hebrew and Russian.
 
@@ -18,6 +18,7 @@ Contact details:
 - [Custom stickers](https://printabc.co.il/stickers): paper or plastic, round, rectangular or any shape, from 1×1 cm; instant price calculator
 - [Business cards](https://printabc.co.il/business-cards): 9×5 cm, single or double-sided, lamination and rounded corners
 - [Catalogs and magazines](https://printabc.co.il/catalogs): A4, A5, A6, stapled or spiral binding
+- [Flyers](https://printabc.co.il/flyers): A5 and A6, 135 g matte coated paper, single or double-sided
 - [Receipt and invoice books](https://printabc.co.il/pinkasim): numbered books on carbonless paper
 - [Envelopes](https://printabc.co.il/envelopes): printing on 11×23, 18×25 and 24×34 cm envelopes, from 100 pcs
 - [Event printing](https://printabc.co.il/events): invitations, postcards and menus for weddings, bar/bat mitzvahs and other events
@@ -29,6 +30,7 @@ Contact details:
 - [Наклейки на заказ](https://printabc.co.il/ru/stickers)
 - [Визитки](https://printabc.co.il/ru/business-cards)
 - [Каталоги и журналы](https://printabc.co.il/ru/catalogs)
+- [Флаеры](https://printabc.co.il/ru/flyers)
 - [Бухгалтерские книжки](https://printabc.co.il/ru/pinkasim)
 - [Конверты](https://printabc.co.il/ru/envelopes)
 - [Печать для мероприятий](https://printabc.co.il/ru/events)

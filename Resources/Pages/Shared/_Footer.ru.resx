@@ -189,4 +189,7 @@
   <data name="tos" xml:space="preserve">
     <value>Условия использования</value>
   </data>
+  <data name="flyers" xml:space="preserve">
+    <value>Флаеры</value>
+  </data>
 </root>
