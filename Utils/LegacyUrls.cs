@@ -18,6 +18,7 @@ namespace PrintABC.Utils
             ["/home/about"] = "/about",
             ["/home/terms"] = "/terms",
             ["/home/contact"] = "/",
+            ["/home/price"] = "/",
             ["/home"] = "/",
             ["/home/index"] = "/",
         };
