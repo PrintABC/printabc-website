@@ -9,7 +9,7 @@
         //public pages that go into sitemap.xml (Hebrew paths; Russian = "/ru" + path)
         public static readonly string[] Pages =
         {
-            "/", "/stickers", "/business-cards", "/catalogs", "/pinkasim", "/envelopes", "/events",
+            "/", "/stickers", "/business-cards", "/catalogs", "/flyers", "/pinkasim", "/envelopes", "/events",
             "/rollup", "/banners", "/about", "/file-requirements", "/order-terms", "/terms", "/privacy", "/accessibility"
         };
 

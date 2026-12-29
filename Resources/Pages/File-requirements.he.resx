@@ -345,4 +345,19 @@
   <data name="s7_pinkasim" xml:space="preserve">
     <value>חריג: בפנקסים אפשר לשלוח לוגו ופרטי העסק, ונכניס אותם בחינם לתבנית הסטנדרטית שלנו.</value>
   </data>
+  <data name="r9_name" xml:space="preserve">
+    <value>פליירים</value>
+  </data>
+  <data name="r9_format" xml:space="preserve">
+    <value>PDF, PNG, JPEG</value>
+  </data>
+  <data name="r9_bleed" xml:space="preserve">
+    <value>2 מ״מ</value>
+  </data>
+  <data name="r9_dpi" xml:space="preserve">
+    <value>300</value>
+  </data>
+  <data name="r9_note" xml:space="preserve">
+    <value>דו-צדדי — 2 עמודים ב-PDF אחד או 2 קבצים</value>
+  </data>
 </root>

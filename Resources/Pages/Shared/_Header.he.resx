@@ -198,4 +198,7 @@
   <data name="banners" xml:space="preserve">
     <value>באנרים</value>
   </data>
+  <data name="flyers" xml:space="preserve">
+    <value>פליירים</value>
+  </data>
 </root>

@@ -1,0 +1,209 @@
+﻿@page "/Flyers"
+@model PrintABC.Pages.FlyersModel
+@{
+    ViewData["Title"] = L["meta_title"];
+    ViewData["MetaDescription"] = L["meta_description"];
+
+    //price for the whole run, VAT included: A5 quantity, 1 side, 2 sides
+    //A6 is printed on the same sheet: twice the quantity for the same price
+    var prices = new (int Qty, int Side1, int Side2)[]
+    {
+        (100, 135, 150), (200, 175, 230), (300, 210, 275), (400, 235, 320), (500, 260, 365),
+        (600, 290, 400), (700, 310, 440), (800, 340, 480), (900, 360, 520), (1000, 380, 550)
+    };
+    var sizes = new (string Key, string Name, int Multiplier)[] { ("a5", "A5", 1), ("a6", "A6", 2) };
+}
+
+<div class="container page-head">
+    <h1>@L["flyers_header"]</h1>
+    <p>@L["flyers_description"]</p>
+</div>
+
+<div class="container product-layout" id="fl-calc">
+    <div class="product-layout__main product-layout__main--wide">
+        <div class="fl-stage" role="img" aria-label="@L["flyers_img_alt"]">
+            <span class="fl-sheet is-selected" data-sheet="a5"><svg viewBox="0 0 148 210" aria-hidden="true" focusable="false"><path fill="#fff" d="M0 0h148v210H0z"></path><path fill="#14161A" d="M18 18h78v13H18z"></path><path fill="#C9CDD3" d="M18 45h100v5H18zM18 64h67v5H18z"></path><path fill="#C2006B" d="M0 139h37v71H0z"></path><path fill="#0090C8" d="M37 139h37v71H37z"></path><path fill="#F5C400" d="M74 139h37v71H74z"></path><path fill="#14161A" d="M111 139h37v71h-37z"></path></svg>A5</span>
+            <span class="fl-sheet" data-sheet="a6"><svg viewBox="0 0 148 210" aria-hidden="true" focusable="false"><path fill="#fff" d="M0 0h148v210H0z"></path><path fill="#14161A" d="M18 18h78v13H18z"></path><path fill="#C9CDD3" d="M18 45h100v5H18zM18 64h67v5H18z"></path><path fill="#C2006B" d="M0 139h37v71H0z"></path><path fill="#0090C8" d="M37 139h37v71H37z"></path><path fill="#F5C400" d="M74 139h37v71H74z"></path><path fill="#14161A" d="M111 139h37v71h-37z"></path></svg>A6</span>
+        </div>
+        <fieldset class="opt-group">
+            <legend>@L["size_title"]</legend>
+            <div class="opt-list">
+                <label class="pill ev-size">
+                    <input autocomplete="off" type="radio" name="size" value="a5" checked>
+                    <span>@L["tab_a5"]</span>
+                </label>
+                <label class="pill ev-size">
+                    <input autocomplete="off" type="radio" name="size" value="a6">
+                    <span>@L["tab_a6"]</span>
+                </label>
+            </div>
+            <p class="field__hint">@L["size_note"]</p>
+        </fieldset>
+        <section class="section__stack section__stack--tight" aria-labelledby="tbl-h">
+            <div class="section-head"><h2 id="tbl-h">@L["price_title"] · <span id="fl-kind-name">A5</span></h2><p>@L["select_from_table"]</p></div>
+            <div class="price-table-wrap">
+                @foreach (var size in sizes)
+                {
+                    <table class="price-table ev-table fl-table" data-size="@size.Key" hidden="@(size.Key != "a5")">
+                        <caption class="visually-hidden">@L["price_title"] · @size.Name — @L["select_from_table"]</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">@L["col_qty"]</th>
+                                <th scope="col">@L["col_1"]</th>
+                                <th scope="col">@L["col_2"]</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var row in prices)
+                            {
+                                var qty = row.Qty * size.Multiplier;
+                                <tr data-qty="@qty">
+                                    <th scope="row">@qty</th>
+                                    <td><button class="price-btn" type="button" data-sides="1" data-price="@row.Side1" aria-pressed="false" aria-label="@qty @L["units"] · @L["col_1"] · @row.Side1 ₪">@row.Side1 ₪</button></td>
+                                    <td><button class="price-btn" type="button" data-sides="2" data-price="@row.Side2" aria-pressed="false" aria-label="@qty @L["units"] · @L["col_2"] · @row.Side2 ₪">@row.Side2 ₪</button></td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+            </div>
+            <a class="calc__ask" href="@(WHATSAPP_URL + Uri.EscapeDataString(L["more_message"].Value))" target="_blank" rel="noopener noreferrer"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg>@L["more"]</a>
+        </section>
+        <section class="info-card" aria-labelledby="incl-h">
+            <h2 id="incl-h">@L["what_included"]</h2>
+            <ul class="check-list">
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>@L["incl_1"]</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>@L["incl_2"]</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>@L["incl_3"]</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>@L["incl_4"]</span></li>
+            </ul>
+        </section>
+    </div>
+    <section class="product-layout__side product-layout__side--narrow panel panel--raised summary-panel is-sticky" aria-labelledby="sum-h">
+        <h2 id="sum-h">@L["your_order"]</h2>
+        <div class="price-box">
+            <p class="cat-summary"><strong id="fl-sum-text"></strong></p>
+            <div class="price-box__row price-box__row--total"><span>@L["total"]</span><output class="price-box__total" id="fl-total" aria-live="polite">135 ₪</output></div>
+            <p class="field__hint">@L["inc_vat"]</p>
+            <div class="price-box__row"><span>@L["price_ready"]</span><span>@L["prep_time"]</span></div>
+        </div>
+        <a class="btn btn--whatsapp btn--lg" id="fl-next" href="#" target="_blank" rel="noopener noreferrer"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg><span>@L["next_load_file"]</span></a>
+        <partial name="_OrderNote" />
+        <a class="calc__ask" href="https://wa.me/@(PHONE_NUMBER)"><svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 20.5l1.3-4.3A8.6 8.6 0 1 1 7.9 19.3z"></path><path d="M9 8.3c-.2 3.3 3.4 6.9 6.7 6.7l1.1-1.7-2.1-1-1 .9c-1.2-.5-2.3-1.6-2.8-2.8l.9-1-1-2.1z" stroke-width="1.6"></path></svg>@L["question_write_us"]</a>
+    </section>
+</div>
+
+<section class="section--surface">
+    <div class="container info-cards">
+        <div class="info-card">
+            <h2>@L["file_requirements"]</h2>
+            <ul class="check-list">
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>@L["file_1"]</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>@L["file_2"]</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>@L["file_3"]</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>@L["file_4"]</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>@L["file_5"]</span></li>
+            </ul>
+            <a class="link-more" href="/file-requirements">@L["file_more"]</a>
+        </div>
+        <div class="info-card">
+            <h2>@L["pickup_payment"]</h2>
+            <ul class="check-list">
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>@L["pickup"]</span></li>
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg><span>@L["pay"]</span></li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section" aria-labelledby="after-h">
+    <div class="container section__stack">
+        <div class="section-head"><h2 id="after-h">@L["after_order"]</h2></div>
+        <ol class="steps">
+            <li class="step"><span class="step__num" aria-hidden="true">01</span><h3>@L["after_1"]</h3></li>
+            <li class="step"><span class="step__num" aria-hidden="true">02</span><h3>@L["after_2"]</h3></li>
+            <li class="step"><span class="step__num" aria-hidden="true">03</span><h3>@L["after_3"]</h3></li>
+            <li class="step"><span class="step__num" aria-hidden="true">04</span><h3>@L["after_4"]</h3></li>
+        </ol>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        const messageTemplate = @Json.Serialize(L["whatsapp_template"].Value);
+        const summaryLine = @Json.Serialize(L["summary_line"].Value);
+        const waSides = { "1": @Json.Serialize(L["wa_sides_1"].Value), "2": @Json.Serialize(L["wa_sides_2"].Value) };
+        const sumSides = { "1": @Json.Serialize(L["sum_sides_1"].Value), "2": @Json.Serialize(L["sum_sides_2"].Value) };
+        const whatsappUrl = @Json.Serialize(WHATSAPP_URL);
+
+        const sizeRadios = document.querySelectorAll('#fl-calc input[name="size"]');
+        const tables = document.querySelectorAll(".fl-table");
+        const sheets = document.querySelectorAll(".fl-sheet");
+        const kindName = document.getElementById("fl-kind-name");
+        const sumText = document.getElementById("fl-sum-text");
+        const totalPrice = document.getElementById("fl-total");
+        const whatsappButton = document.getElementById("fl-next");
+
+        //default choice: A5, 1 side, first row; both tables have the same rows in the same order
+        let selected = { size: "a5", row: 0, sides: "1" };
+
+        document.querySelectorAll(".fl-table .price-btn").forEach(btn =>
+            btn.addEventListener("click", () => {
+                selected.row = btn.closest("tr").sectionRowIndex;
+                selected.sides = btn.dataset.sides;
+                update();
+            }));
+
+        sizeRadios.forEach(radio =>
+            radio.addEventListener("change", () => {
+                selected.size = radio.value;
+                update();
+            }));
+
+        function getTable(size) {
+            return document.querySelector(`.fl-table[data-size="${size}"]`);
+        }
+
+        function fill(template, data) {
+            for (const [key, value] of Object.entries(data)) {
+                template = template.replaceAll(`{${key}}`, value);
+            }
+            return template;
+        }
+
+        function update() {
+            const table = getTable(selected.size);
+            const row = table.tBodies[0].rows[selected.row];
+            const btn = row.querySelector(`.price-btn[data-sides="${selected.sides}"]`);
+            const size = selected.size.toUpperCase();
+            const qty = row.dataset.qty;
+            const price = btn.dataset.price;
+
+            tables.forEach(t => t.hidden = t !== table);
+            sheets.forEach(s => s.classList.toggle("is-selected", s.dataset.sheet === selected.size));
+            table.querySelectorAll("tbody tr").forEach(r => r.classList.toggle("is-selected", r === row));
+            table.querySelectorAll(".price-btn").forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+
+            kindName.textContent = size;
+            totalPrice.textContent = price + " ₪";
+            sumText.textContent = fill(summaryLine, { size, qty, sides: sumSides[selected.sides] });
+            whatsappButton.href = whatsappUrl + fill(messageTemplate, { size, qty, price, sides: waSides[selected.sides] });
+
+            const params = new URLSearchParams({ size: selected.size, qty, sides: selected.sides });
+            history.replaceState(history.state, "", location.pathname + "?" + params.toString());
+        }
+
+        //the choice is kept in the address, so the language switch does not lose it
+        function restoreFromUrl() {
+            const params = new URLSearchParams(location.search);
+            if (params.get("size") === "a6") selected.size = "a6";
+            if (params.get("sides") === "2") selected.sides = "2";
+            const rows = Array.from(getTable(selected.size).tBodies[0].rows);
+            selected.row = Math.max(0, rows.findIndex(r => r.dataset.qty === params.get("qty")));
+        }
+
+        restoreFromUrl();
+        sizeRadios.forEach(radio => radio.checked = radio.value === selected.size);
+        update();
+    </script>
+}

@@ -1255,6 +1255,63 @@
     }
 }
 
+/* ---- Flyers (A5 / A6) ---- */
+.fl-stage {
+    height: clamp(280px, 26vw, 340px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(28px, 6vw, 64px);
+    border-radius: 14px;
+    background: var(--c-surface);
+}
+
+.fl-sheet {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-head);
+    font-weight: 700;
+}
+
+    .fl-sheet svg {
+        display: block;
+        width: 148px;
+        border-radius: 3px;
+        box-shadow: 0 14px 30px rgba(20, 22, 26, .16);
+        outline: 3px solid transparent;
+        outline-offset: 4px;
+        opacity: .55;
+    }
+
+    .fl-sheet[data-sheet="a6"] svg {
+        width: 105px;
+    }
+
+    .fl-sheet.is-selected svg {
+        outline-color: var(--c-accent);
+        opacity: 1;
+    }
+
+@media (max-width: 767px) {
+    #fl-calc .summary-panel {
+        order: -1;
+    }
+
+    .fl-stage {
+        height: 280px;
+    }
+
+    .fl-sheet svg {
+        width: 115px;
+    }
+
+    .fl-sheet[data-sheet="a6"] svg {
+        width: 82px;
+    }
+}
+
 /* ---- Banners (PVC, custom size) ---- */
 .bn-hero {
     width: 100%;

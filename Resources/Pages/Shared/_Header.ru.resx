@@ -198,4 +198,7 @@
   <data name="banners" xml:space="preserve">
     <value>Баннеры</value>
   </data>
+  <data name="flyers" xml:space="preserve">
+    <value>Флаеры</value>
+  </data>
 </root>
